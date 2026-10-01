@@ -1,0 +1,243 @@
+#!/usr/bin/env python3
+"""Curated log of Myanmar's post-coup foreign relations, Feb 2021 – Sep 2026.
+Emits data/diplomacy.json. Edit this file to add events; keep entries short and sourced.
+
+Fields: d date (YYYY-MM-DD, or YYYY-MM when only the month is firm) · who actor (SAC, NUG, INTL)
+        cp counterparts · k kind (visit, meeting, multilateral, recognition, sanction, legal,
+        statement, aid, arms, election, conflict) · t title · n note · s source(s) as named outlets.
+"""
+import json, os, sys
+
+E = []
+def ev(d, who, cp, k, t, n="", s=""):
+    E.append({"d": d, "who": who, "cp": cp if isinstance(cp, list) else [cp], "k": k, "t": t, "n": n, "s": s})
+
+# ---------------------------------------------------------------- 2021
+ev("2021-02-01","SAC","ASEAN","statement","Coup; ASEAN chair calls for dialogue and a return to normalcy","Brunei chair statement invokes ASEAN Charter principles; no suspension.","ASEAN Chairman's Statement")
+ev("2021-02-10","INTL","United States","sanction","US Executive Order 14014 opens Burma sanctions programme","First designations the next day: Min Aung Hlaing, Soe Win and other SAC members.","US Treasury/OFAC")
+ev("2021-02-26","NUG","United Nations","statement","Ambassador Kyaw Moe Tun breaks with the junta at the UN General Assembly","Three-finger salute at the podium; he stays in post and becomes the resistance's UN voice.","UN Web TV; Reuters")
+ev("2021-03-10","INTL","United Nations","multilateral","UN Security Council presidential statement condemns violence","Consensus text softened by China and Russia; no reference to a coup.","UN Security Council S/PRST/2021/5")
+ev("2021-03-22","INTL","European Union","sanction","EU adopts first post-coup sanctions on 11 individuals","Followed by MEHL and MEC listings in April.","Council of the EU")
+ev("2021-03-25","INTL",["United States","United Kingdom"],"sanction","US and UK sanction military conglomerates MEHL and MEC","Targets the military's business empire; Canada follows.","OFAC; UK FCDO")
+ev("2021-04-16","NUG",[],"statement","National Unity Government formed by the CRPH","Includes ethnic representatives; seeks recognition as Myanmar's legitimate government.","CRPH announcement")
+ev("2021-04-24","SAC","ASEAN","multilateral","ASEAN Leaders' Meeting in Jakarta adopts the Five-Point Consensus","Min Aung Hlaing attends in person; consensus calls for end to violence, dialogue, envoy, aid, envoy visit.","ASEAN Chairman's Statement")
+ev("2021-06-03","NUG","Rohingya","statement","NUG issues Rohingya policy pledging citizenship and repatriation","Diplomatic pivot aimed at Western and Muslim-majority governments.","NUG statement")
+ev("2021-06-18","INTL","United Nations","multilateral","UN General Assembly resolution calls on states to prevent arms flows to Myanmar","119 in favour, Belarus against, 36 abstentions including China, Russia, India and several ASEAN members.","UNGA A/RES/75/287")
+ev("2021-06-22","SAC","Russia","visit","Min Aung Hlaing's first foreign trip since the coup: Moscow security conference","Meets Security Council secretary Patrushev; no Putin meeting.","Russian MoD; Irrawaddy")
+ev("2021-08-04","INTL","ASEAN","multilateral","ASEAN appoints Brunei's Erywan Yusof as first Special Envoy","Junta later denies him a meeting with Aung San Suu Kyi; he cancels his visit.","ASEAN Foreign Ministers")
+ev("2021-10-05","NUG","France","recognition","French Senate unanimously passes resolution recognising the NUG","First national legislature to do so; European Parliament follows on 7 Oct.","Sénat; European Parliament")
+ev("2021-10-15","SAC","ASEAN","multilateral","ASEAN bars Min Aung Hlaing from the summit; invites a 'non-political representative'","Precedent that holds through 2025; Myanmar sends nobody.","ASEAN Emergency FM Meeting")
+ev("2021-12-01","NUG","United Nations","recognition","UN Credentials Committee defers Myanmar's seat, leaving Kyaw Moe Tun in place","Deferral renewed every year through 2025.","UN Credentials Committee report")
+# ---------------------------------------------------------------- 2022
+ev("2022-01-07","SAC","Cambodia","visit","Cambodian PM Hun Sen visits Naypyitaw, meets Min Aung Hlaing","First head-of-government visit since the coup; other ASEAN members object.","Khmer Times; Reuters")
+ev("2022-02","NUG","Czech Republic","recognition","NUG opens its first European representative office in Prague","Further offices follow in Washington, Paris, London, Canberra, Seoul and Oslo by 2023.","NUG MOFA; Irrawaddy")
+ev("2022-03-21","INTL","ASEAN","visit","ASEAN Special Envoy Prak Sokhonn's first visit to Myanmar","Denied access to Aung San Suu Kyi; meets junta-aligned parties only.","Cambodian MFA")
+ev("2022-05","NUG","United States","meeting","NUG Foreign Minister Zin Mar Aung meets State Department officials in Washington","Counselor Derek Chollet leads the US channel to the NUG.","US State Department")
+ev("2022-07-11","SAC","Russia","visit","Min Aung Hlaing's second Russia trip: Rosatom, defence industry, Buddhist diplomacy","Nuclear cooperation roadmap signed; still no Putin meeting.","Rosatom; Irrawaddy")
+ev("2022-07-22","INTL","ICJ","legal","ICJ rejects Myanmar's preliminary objections in The Gambia v. Myanmar","Genocide case proceeds to the merits; junta lawyers represent Myanmar.","International Court of Justice")
+ev("2022-07-25","SAC","ASEAN","statement","Execution of four activists draws ASEAN and UN condemnation","Cambodia as chair calls it 'highly reprehensible'.","ASEAN Chair statement; OHCHR")
+ev("2022-08-03","SAC","Russia","visit","Russian FM Sergei Lavrov visits Naypyitaw","Backs the junta's election roadmap; Myanmar buys Russian oil.","Russian MFA")
+ev("2022-09-07","SAC","Russia","meeting","Min Aung Hlaing meets Putin at the Eastern Economic Forum, Vladivostok","First bilateral with Putin.","Kremlin")
+ev("2022-11-11","SAC","ASEAN","multilateral","ASEAN summit in Phnom Penh keeps Myanmar excluded and orders a Five-Point Consensus review","Leaders ask for 'concrete, practical and measurable indicators'.","ASEAN Leaders' Review")
+ev("2022-12-21","INTL","United Nations","multilateral","UN Security Council adopts Resolution 2669, its first ever on Myanmar","12 in favour; China, Russia and India abstain. Demands release of Suu Kyi and end to violence.","UN Security Council")
+ev("2022-12-22","SAC","Thailand","meeting","Thailand hosts informal ministerial talks with the junta's foreign minister","Indonesia, Malaysia and Singapore stay away; start of Bangkok's parallel track.","Thai MFA; Bangkok Post")
+ev("2022-12-23","NUG","United States","recognition","US BURMA Act becomes law in the FY2023 NDAA","Authorises non-lethal assistance to the NUG, EROs and PDFs and sanctions targeting the junta.","US Congress")
+# ---------------------------------------------------------------- 2023
+ev("2023-01-31","INTL","United States","sanction","Second-anniversary sanctions: Union Election Commission, mining and energy officials","US, UK, Canada and Australia act together; Australia's first post-coup sanctions.","OFAC; DFAT")
+ev("2023-02","INTL","Germany","legal","Fortify Rights files universal-jurisdiction complaint in Germany","Alleges genocide, war crimes and crimes against humanity.","Fortify Rights")
+ev("2023-05-07","INTL","ASEAN","aid","ASEAN humanitarian convoy attacked in southern Shan State","Indonesian chair Jokowi condemns; undermines AHA Centre delivery model.","ASEAN; Jakarta Post")
+ev("2023-05","NUG","Indonesia","meeting","Indonesia's 'quiet diplomacy' engages the NUG, EROs and the junta","FM Retno Marsudi reports over 145 engagements with all stakeholders during the chair year.","Indonesian MFA")
+ev("2023-06-19","SAC","Thailand","meeting","Thailand convenes 'informal talks' in Pattaya with the junta's foreign minister","Laos, Cambodia, Vietnam, Brunei, India and China attend; Indonesia declines.","Thai MFA; Reuters")
+ev("2023-06-21","INTL","United States","sanction","US sanctions state banks MFTB and MICB and the Ministry of Defence","Aims at foreign-currency access for arms purchases.","OFAC")
+ev("2023-07-12","SAC","Thailand","meeting","Thai FM Don Pramudwinai says he met Aung San Suu Kyi in prison","First foreign official to see her since the coup.","Thai MFA; AP")
+ev("2023-08-23","INTL","United States","sanction","US sanctions jet-fuel suppliers to the Myanmar military","EU and UK also add jet-fuel-linked entities in 2023–24.","OFAC; Council of the EU")
+ev("2023-09-05","SAC","ASEAN","multilateral","ASEAN summit in Jakarta: Philippines to chair in 2026 in Myanmar's place","Leaders also create an informal 'troika' of past, present and next chairs on Myanmar.","ASEAN Leaders' Review")
+ev("2023-10-27","INTL","China","conflict","Operation 1027 by the Three Brotherhood Alliance reshapes the northern front","China's border interests (scam centres, trade) become the decisive external variable.","ISP-Myanmar; Irrawaddy")
+ev("2023-11","INTL","ICJ","legal","Canada, Netherlands, UK, Germany, France, Denmark and Maldives intervene in The Gambia v. Myanmar","Joint declarations of intervention accepted by the Court in 2024.","International Court of Justice")
+ev("2023-12","SAC","China","meeting","China hosts junta and Three Brotherhood Alliance talks in Kunming","Beijing's first open brokering role since the coup.","Chinese MFA; Irrawaddy")
+# ---------------------------------------------------------------- 2024
+ev("2024-01-11","SAC","China","meeting","Haigeng ceasefire agreed in Kunming under Chinese mediation","Halts fighting in northern Shan; breaks down by mid-2024.","Chinese MFA")
+ev("2024-01","SAC","ASEAN","visit","Laos' Special Envoy Alounkeo Kittikhoun meets Min Aung Hlaing","Laos chair year keeps the non-political-representative formula.","Lao MFA")
+ev("2024-02-10","SAC",[],"statement","Junta activates conscription law","Triggers outflows to Thailand and Malaysia and a surge in visa demand at foreign embassies.","Myanmar Now; DVB")
+ev("2024-03-25","INTL","Thailand","aid","Thailand opens a humanitarian corridor at Mae Sot with the AHA Centre","Aid routed through the Myanmar Red Cross; criticised as junta-controlled.","Thai MFA; Frontier Myanmar")
+ev("2024-04-05","INTL","United Nations","statement","Julie Bishop appointed UN Special Envoy on Myanmar","Succeeds Noeleen Heyzer; post had been vacant since June 2023.","UN Secretary-General")
+ev("2024-04-23","INTL","Thailand","visit","Thai PM Srettha visits Mae Sot as Myawaddy changes hands","Thailand signals readiness to host displaced and to engage all sides.","Bangkok Post")
+ev("2024-08-14","SAC","China","visit","Chinese FM Wang Yi visits Naypyitaw, meets Min Aung Hlaing","First foreign-minister-level Chinese visit since the coup; backs the election plan.","Chinese MFA")
+ev("2024-09-26","SAC",[],"statement","Junta invites resistance groups to 'peace talks' and party politics","Rejected by the NUG and major EROs; framed for the election roadmap.","Myanmar Now")
+ev("2024-10","INTL","China","conflict","MNDAA leader Peng Daxun held in China; Beijing squeezes the northern alliance","Border closures and pressure lead to the 2025 MNDAA ceasefire and Lashio handover.","Irrawaddy; ISP-Myanmar")
+ev("2024-11-06","SAC","China","visit","Min Aung Hlaing attends the GMS summit in Kunming, meets Premier Li Qiang","First China trip since the coup.","Chinese MFA; Xinhua")
+ev("2024-11","SAC","India","meeting","India hosts junta officials at a Track 1.5 seminar in New Delhi","New Delhi's working-level engagement continues alongside border fencing plans.","Irrawaddy")
+ev("2024-11-27","INTL","ICC","legal","ICC Prosecutor requests an arrest warrant for Min Aung Hlaing","Over the deportation of Rohingya to Bangladesh in 2017; decision pending.","International Criminal Court")
+ev("2024-12-19","SAC","Thailand","meeting","Thailand hosts 'extended informal consultation' with Myanmar's neighbours","China, India, Bangladesh, Laos and the junta's FM attend; ASEAN informal meeting follows.","Thai MFA")
+# ---------------------------------------------------------------- 2025
+ev("2025-01-18","SAC","China","meeting","MNDAA–junta ceasefire signed in Kunming","MNDAA later withdraws from Lashio (April) under Chinese pressure.","Chinese MFA; Irrawaddy")
+ev("2025-01-24","INTL","United States","aid","US foreign-aid freeze cuts Myanmar humanitarian, media and border programmes","RFA and VOA Burmese services gutted in March; cross-border health funding collapses.","Reuters; RFA")
+ev("2025-02-13","INTL","Argentina","legal","Argentine court issues arrest warrants for Min Aung Hlaing and 24 others","Universal-jurisdiction case on Rohingya atrocities.","BROUK; Al Jazeera")
+ev("2025-03-04","SAC","Russia","visit","Min Aung Hlaing meets Putin in Moscow; nuclear SMR agreement signed","Also agreements on Dawei port and tourism.","Kremlin; Rosatom")
+ev("2025-03-28","INTL",["China","Russia","India","ASEAN"],"aid","Sagaing earthquake: China, Russia, India (Operation Brahma), ASEAN and others send teams","Junta continues airstrikes; NUG announces a partial ceasefire; junta follows on 2 April.","OCHA; DVB")
+ev("2025-04-03","SAC",["Thailand","India","Bangladesh"],"multilateral","Min Aung Hlaing attends the BIMSTEC summit in Bangkok","First multilateral summit in an ASEAN capital since 2021; meets Modi, Paetongtarn and Yunus.","Thai MFA; Indian MEA")
+ev("2025-04-17","SAC","Malaysia","meeting","ASEAN chair Anwar Ibrahim meets Min Aung Hlaing in Bangkok","Presses for a ceasefire extension and aid access.","Malaysian PMO")
+ev("2025-04-18","NUG","Malaysia","meeting","Anwar Ibrahim holds a video call with NUG leaders","First ASEAN chair to engage both sides publicly.","Malaysian PMO; Reuters")
+ev("2025-05-09","SAC",["Russia","China"],"visit","Min Aung Hlaing at Moscow's Victory Day parade; first meeting with Xi Jinping","Xi pledges support for 'stability' and the election.","Kremlin; Xinhua")
+ev("2025-05-26","SAC","ASEAN","multilateral","ASEAN summit in Kuala Lumpur: election 'not a priority', ceasefire and aid first","Malaysia's envoy Othman Hashim shuttles between Naypyitaw and opposition groups.","ASEAN Chairman's Statement")
+ev("2025-07-11","SAC","United States","statement","Min Aung Hlaing writes to President Trump praising him after a 40% tariff notice","Asks for sanctions relief; first direct junta–White House correspondence.","Global New Light of Myanmar; AP")
+ev("2025-07-24","INTL","United States","sanction","US removes several junta-linked businessmen and firms from the sanctions list","Read in Naypyitaw as a thaw; State Department says policy unchanged.","OFAC; Reuters")
+ev("2025-07-31","SAC",[],"election","Junta ends the state of emergency and forms a caretaker administration for elections","Min Aung Hlaing chairs a new State Security and Peace Commission and becomes acting president.","Global New Light of Myanmar")
+ev("2025-08-31","SAC",["China","Russia"],"visit","Min Aung Hlaing attends the SCO summit in Tianjin and Beijing's 3 September parade","Meets Xi and Putin; highest-profile Chinese reception since the coup.","Xinhua; Irrawaddy")
+ev("2025-09","SAC",[],"election","Election dates set: 28 December 2025, 11 and 25 January 2026","NUG, NUCC and major EROs reject the vote; ASEAN declines to observe as a bloc.","Union Election Commission; Myanmar Now")
+ev("2025-10-26","SAC","ASEAN","multilateral","ASEAN summit in Kuala Lumpur again seats a non-political Myanmar representative","Leaders repeat that the Five-Point Consensus remains the reference.","ASEAN Chairman's Statement")
+ev("2025-12-28","SAC",["China","Russia","India","Belarus"],"election","First phase of the junta's election","Observers mainly from Russia, China, Belarus, India and some ASEAN neighbours; low turnout in conflict areas; polling only where the military holds ground.","DVB; Irrawaddy")
+# ---------------------------------------------------------------- 2026
+ev("2026-01-11","SAC",[],"election","Second and third phases of the election (11 and 25 January)","USDP declares a majority; resistance groups call it a sham.","Myanmar Now; Frontier Myanmar")
+ev("2026-01","INTL","ASEAN","multilateral","Philippines takes the ASEAN chair; Myanmar seat formula under review","Members split on whether an elected government ends the exclusion.","ASEAN; The Diplomat")
+ev("2026-04","SAC",[],"election","Post-election government installed; General Ye Win Oo becomes commander-in-chief","Min Aung Hlaing moves to the presidency; the new C-in-C oversees more than 1,500 airstrikes in five months.","ISP-Myanmar; Irrawaddy")
+ev("2026-09-18","INTL","Norway","legal","Norwegian authorities open a probe into Telenor over alleged complicity in Myanmar crimes","Concerns the 2022 sale and data handover.","Frontier Myanmar")
+ev("2026-09-23","SAC","United States","statement","Min Aung Hlaing tells TIME Myanmar is a democracy and urges the US to drop sanctions","First interview with a Western outlet since 2021.","TIME; Irrawaddy; Myanmar Now")
+ev("2026-09-24","SAC","China","meeting","MNDAA delegation joins talks in Naypyitaw on joining the legislature and sharing border-trade revenue","Under Chinese pressure; Kokang follows the path Beijing set for northern EAOs.","Irrawaddy")
+ev("2026-09-25","INTL","China","conflict","Chinese forces fire warning shots as junta aircraft approach the KIA's Laiza headquarters","Beijing enforces its border while backing Naypyitaw politically.","Irrawaddy")
+ev("2026-09-25","NUG","China","meeting","Reports of NUG outreach to Beijing surface alongside the regime's own China messaging","Signals the NUG's belated attempt to open a China channel.","Irrawaddy China Briefing")
+ev("2026-09-28","INTL","United Nations","statement","UN Special Envoy Julie Bishop and new Special Rapporteur Kelley Currie address the Rohingya crisis at UNGA","Both say conditions for safe return do not exist.","DVB")
+ev("2026-09-28","INTL",["Bangladesh","United Nations"],"conflict","Airstrikes on a market and bridge in Kyauktaw, Rakhine, kill at least 49","Deadliest single attack on civilians since 2023; near the Bangladesh border, in Arakan Army-held territory.","DVB; Al Jazeera; Frontier Myanmar")
+ev("2026-09-29","INTL","Malaysia","aid","Malaysia begins sending home some 1,500 Myanmar nationals under a 'voluntary' return programme","UN and rights groups warn of refoulement; number of Rohingya included undisclosed.","Myanmar Now; DVB")
+
+
+# ---------------------------------------------------------------- additional NUG and sanctions entries
+ev("2021-09-07","NUG",[],"statement","NUG declares a 'people's defensive war'","Ends any prospect of Western-backed dialogue on the junta's terms; frames the PDFs as a national force.","NUG statement")
+ev("2024-01-31","INTL",["United States","United Kingdom","European Union","Canada"],"sanction","Third-anniversary sanctions on fuel, arms and revenue networks","Includes Shwe Byain Phyu and Asia Sun (jet fuel); EU and UK add arms brokers.","OFAC; Council of the EU; UK FCDO")
+ev("2024-06","INTL","European Union","sanction","EU's eighth sanctions round targets arms and jet-fuel supply chains","Cumulative EU listings exceed 100 individuals and 20 entities.","Council of the EU")
+ev("2024-09-27","NUG",[],"statement","NUG rejects the junta's invitation to peace talks","Says talks are possible only after the military leaves politics; major EROs concur.","Myanmar Now; Irrawaddy")
+ev("2024-10","INTL","United States","sanction","US sanctions arms-procurement network supplying the air force","Sky Aviator and associated brokers listed for aircraft parts.","OFAC")
+ev("2025-03-29","NUG",[],"statement","NUG announces a two-week partial ceasefire for earthquake relief","Pledges cooperation with the UN and NGOs in resistance-held areas; junta continues strikes.","NUG statement; DVB")
+ev("2025-09","NUG",[],"statement","NUG, NUCC and allied EROs reject the election and call for non-participation","Warn foreign governments that recognition of the result would legitimise the coup.","NUG MOFA; Myanmar Now")
+ev("2026-02","NUG",[],"statement","NUG and NUCC declare the post-election parliament illegitimate","Appeal to ASEAN and Western partners not to seat the new government.","NUG MOFA; Frontier Myanmar")
+
+# ---------------------------------------------------------------- country positions (as of Sep 2026)
+# sac / nug: 0 none · 1 working-level or informal · 2 ministerial or official · 3 head of state/government
+P = [
+ {"c":"China","sac":3,"nug":1,"sanc":False,"arms":True,"trend":"deepening",
+  "pos":"Stability and border interests first. Brokered the 2024–25 northern ceasefires, pressed MNDAA and TNLA to the table, hosted Min Aung Hlaing twice in 2025 and backed the election. Enforces its border by force when needed (Laiza, Sep 2026)."},
+ {"c":"Russia","sac":3,"nug":0,"sanc":False,"arms":True,"trend":"deepening",
+  "pos":"Closest partner: arms, aviation, nuclear SMR deal (2025), Dawei port. Putin–Min Aung Hlaing meetings in 2022, 2025 (twice)."},
+ {"c":"Thailand","sac":3,"nug":1,"sanc":False,"arms":False,"trend":"normalising",
+  "pos":"Border security, migrants and trade drive policy. Ran a parallel informal track from Dec 2022, opened the Mae Sot corridor (2024), hosted BIMSTEC with Min Aung Hlaing (2025). Quiet contacts with EROs and the NUG."},
+ {"c":"India","sac":3,"nug":1,"sanc":False,"arms":True,"trend":"normalising",
+  "pos":"Act East, Kaladan project and Manipur–Chin border security. Modi met Min Aung Hlaing at BIMSTEC (2025); observers sent to the election. Working-level contact with the Arakan Army and Chin groups."},
+ {"c":"Bangladesh","sac":2,"nug":0,"sanc":False,"arms":False,"trend":"pragmatic",
+  "pos":"Rohingya return is the single lens. Yunus met Min Aung Hlaing (2025); Dhaka also deals de facto with the Arakan Army, which holds the border."},
+ {"c":"ASEAN","sac":2,"nug":2,"sanc":False,"arms":False,"trend":"eroding consensus",
+  "pos":"Five-Point Consensus plus leader-level exclusion since Oct 2021. Envoys meet the junta each year; Indonesia and Malaysia have also engaged the NUG. The 2026 'elected' government tests whether exclusion holds."},
+ {"c":"Malaysia","sac":2,"nug":2,"sanc":False,"arms":False,"trend":"dual-track",
+  "pos":"As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks."},
+ {"c":"Indonesia","sac":1,"nug":2,"sanc":False,"arms":False,"trend":"steady",
+  "pos":"Architect of inclusive 'quiet diplomacy' in 2023, engaging the NUG and EROs. Keeps the junta at arm's length."},
+ {"c":"Cambodia","sac":3,"nug":0,"sanc":False,"arms":False,"trend":"steady",
+  "pos":"Hun Sen's 2022 visit broke ASEAN's line; Phnom Penh consistently favours re-engagement."},
+ {"c":"Laos","sac":2,"nug":0,"sanc":False,"arms":False,"trend":"steady","pos":"2024 chair; envoy met Min Aung Hlaing; leans to engagement."},
+ {"c":"Vietnam","sac":2,"nug":0,"sanc":False,"arms":False,"trend":"steady","pos":"Non-interference; attends Thai-led informal tracks."},
+ {"c":"Singapore","sac":1,"nug":0,"sanc":False,"arms":False,"trend":"steady","pos":"Upholds exclusion; tightened banking that had channelled arms purchases (2023)."},
+ {"c":"Philippines","sac":1,"nug":0,"sanc":False,"arms":False,"trend":"watch","pos":"2026 chair in Myanmar's place; will decide how ASEAN treats the post-election government."},
+ {"c":"Japan","sac":2,"nug":1,"sanc":False,"arms":False,"trend":"steady",
+  "pos":"No sanctions but new ODA frozen. Keeps channels to the junta (Sasakawa mediation) and to EROs; Diet caucus hosts NUG visits."},
+ {"c":"South Korea","sac":1,"nug":2,"sanc":False,"arms":False,"trend":"steady","pos":"Hosts an NUG representative office; suspended defence exchanges in 2021."},
+ {"c":"United States","sac":1,"nug":2,"sanc":True,"arms":False,"trend":"retrenching",
+  "pos":"Broadest sanctions programme (2021–24) and the BURMA Act. Since 2025: aid freeze, RFA/VOA cuts, selective delistings, tariff-driven correspondence with the junta, and the Min Zin detention case with China."},
+ {"c":"European Union","sac":0,"nug":2,"sanc":True,"arms":False,"trend":"steady",
+  "pos":"Multiple sanctions rounds including jet fuel and arms-procurement networks; Parliament resolutions back the NUG; funds cross-border aid."},
+ {"c":"United Kingdom","sac":0,"nug":2,"sanc":True,"arms":False,"trend":"steady","pos":"UNSC penholder on Myanmar; steady sanctions; hosts an NUG office; ICJ intervener."},
+ {"c":"Australia","sac":0,"nug":2,"sanc":True,"arms":False,"trend":"steady","pos":"First sanctions Feb 2023; hosts NUG office in Canberra."},
+ {"c":"Canada","sac":0,"nug":2,"sanc":True,"arms":False,"trend":"steady","pos":"Coordinated sanctions with US/UK; leads ICJ intervention group."},
+ {"c":"Norway","sac":0,"nug":1,"sanc":False,"arms":False,"trend":"watch","pos":"Peace-process legacy donor; Telenor probe opened Sep 2026."},
+ {"c":"Belarus","sac":3,"nug":0,"sanc":False,"arms":True,"trend":"steady","pos":"Sole vote against the 2021 UNGA resolution; arms and election observers."},
+ {"c":"United Nations","sac":1,"nug":2,"sanc":False,"arms":False,"trend":"stalled",
+  "pos":"Kyaw Moe Tun keeps Myanmar's seat by annual deferral. Resolution 2669 (2022) was the high point; Special Envoy Bishop and Special Rapporteur Currie now focus on Rohingya return conditions and airstrikes."},
+]
+
+TRENDS = [
+ {"h":"The junta's diplomatic map has widened since 2024","p":"From 2021 to 2023 Min Aung Hlaing's only hosts were Russia, Belarus and Cambodia, and ASEAN kept him out of its summits. China's decision to broker the northern ceasefires (Dec 2023) opened the door: Wang Yi in Naypyitaw (Aug 2024), Kunming (Nov 2024), two Xi meetings in 2025. Disaster diplomacy after the March 2025 earthquake produced the BIMSTEC breakthrough in Bangkok, the first Modi meeting and the first ASEAN-chair meeting. The 2025–26 election gives neighbours a pretext to normalise further."},
+ {"h":"ASEAN's exclusion formula is eroding rather than breaking","p":"The non-political-representative rule has held at every summit since October 2021, but the substance moved elsewhere: Thailand's informal ministerial track (from Dec 2022), the Mae Sot corridor, Malaysia's dual engagement, and the Philippine chair's 2026 review. Watch whether the post-election government is seated at the 2026 summits."},
+ {"h":"The NUG won legislatures, not governments","p":"Parliamentary recognitions (French Senate, European Parliament, US BURMA Act), a dozen representative offices and a retained UN seat are real assets, but no state has recognised the NUG and only Indonesia and Malaysia have engaged it at leader or ministerial level. As the war became EAO-led (Arakan Army, KIA, TNLA), foreign capitals increasingly deal with armed groups directly, and the NUG only began serious China outreach in 2026."},
+ {"h":"China has become the arbiter of the north","p":"Beijing's tools are visible in sequence: Kunming talks, the Haigeng ceasefire, detaining MNDAA's leader, closing border gates, forcing the Lashio handover, and now steering MNDAA into the junta's legislature (Sep 2026), while firing warning shots to keep the war away from its border at Laiza."},
+ {"h":"Sanctions plateaued in 2024 and the US pulled back in 2025","p":"Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe."},
+ {"h":"Humanitarian policy is now border policy","p":"Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs."},
+]
+
+
+# ---------------------------------------------------------------- geography for the map stories
+NPT = [96.13, 19.75]  # Naypyitaw
+GEO = {
+ "capital": {"name": "Naypyitaw", "ll": NPT},
+ # Min Aung Hlaing's trips abroad (as head of the junta, then president)
+ "trips": [
+  {"d":"2021-04","city":"Jakarta","ll":[106.85,-6.21],"what":"ASEAN Leaders' Meeting; Five-Point Consensus"},
+  {"d":"2021-06","city":"Moscow","ll":[37.62,55.75],"what":"Moscow security conference; no Putin meeting"},
+  {"d":"2022-07","city":"Moscow","ll":[37.62,55.75],"what":"Rosatom and defence-industry visit"},
+  {"d":"2022-09","city":"Vladivostok","ll":[131.89,43.12],"what":"Eastern Economic Forum; first meeting with Putin"},
+  {"d":"2024-11","city":"Kunming","ll":[102.71,25.04],"what":"GMS summit; meets Premier Li Qiang"},
+  {"d":"2025-03","city":"Moscow","ll":[37.62,55.75],"what":"Putin meeting; nuclear SMR agreement"},
+  {"d":"2025-03","city":"Minsk","ll":[27.56,53.9],"what":"Visit to Belarus after Moscow"},
+  {"d":"2025-04","city":"Bangkok","ll":[100.5,13.75],"what":"BIMSTEC summit; meets Modi, Paetongtarn, Yunus, Anwar"},
+  {"d":"2025-05","city":"Moscow","ll":[37.62,55.75],"what":"Victory Day parade; first meeting with Xi Jinping"},
+  {"d":"2025-08","city":"Tianjin & Beijing","ll":[116.4,39.9],"what":"SCO summit and 3 September parade; meets Xi and Putin"},
+ ],
+ # Senior foreign visitors received in Naypyitaw
+ "visitors": [
+  {"d":"2022-01","who":"Hun Sen, Cambodian PM","from":"Phnom Penh","ll":[104.92,11.56]},
+  {"d":"2022-03","who":"Prak Sokhonn, ASEAN Special Envoy","from":"Phnom Penh","ll":[104.92,11.56]},
+  {"d":"2022-08","who":"Sergei Lavrov, Russian FM","from":"Moscow","ll":[37.62,55.75]},
+  {"d":"2023-07","who":"Don Pramudwinai, Thai FM (also met Suu Kyi)","from":"Bangkok","ll":[100.5,13.75]},
+  {"d":"2024-01","who":"Alounkeo Kittikhoun, ASEAN Special Envoy","from":"Vientiane","ll":[102.63,17.97]},
+  {"d":"2024-08","who":"Wang Yi, Chinese FM","from":"Beijing","ll":[116.4,39.9]},
+  {"d":"2025","who":"Othman Hashim, ASEAN Special Envoy","from":"Kuala Lumpur","ll":[101.69,3.14]},
+ ],
+ # NUG's external network
+ "nug": [
+  {"city":"Washington","ll":[-77.04,38.9],"type":"office","what":"Representative office; State Department channel; BURMA Act"},
+  {"city":"New York","ll":[-74.0,40.71],"type":"engagement","what":"Kyaw Moe Tun holds Myanmar's UN seat"},
+  {"city":"Prague","ll":[14.42,50.09],"type":"office","what":"First European representative office (2022)"},
+  {"city":"Paris","ll":[2.35,48.86],"type":"office","what":"Office; French Senate recognition (2021)"},
+  {"city":"London","ll":[-0.13,51.51],"type":"office","what":"Office; UK is UNSC penholder on Myanmar"},
+  {"city":"Brussels","ll":[4.35,50.85],"type":"engagement","what":"European Parliament resolutions backing the NUG"},
+  {"city":"Oslo","ll":[10.75,59.91],"type":"office","what":"Representative office"},
+  {"city":"Canberra","ll":[149.13,-35.28],"type":"office","what":"Representative office; Australian sanctions since 2023"},
+  {"city":"Seoul","ll":[126.98,37.57],"type":"office","what":"Representative office"},
+  {"city":"Tokyo","ll":[139.69,35.69],"type":"engagement","what":"Diet caucus meetings with NUG ministers"},
+  {"city":"Jakarta","ll":[106.85,-6.21],"type":"engagement","what":"Indonesia's inclusive quiet diplomacy (2023)"},
+  {"city":"Kuala Lumpur","ll":[101.69,3.14],"type":"engagement","what":"Anwar Ibrahim video call with NUG (Apr 2025)"},
+ ],
+ # Border geography: the places where foreign policy is made on the ground.
+ # s = border stability, Sep 2026: 0 stable · 1 tense · 2 contested · 3 active conflict
+ "border": [
+  {"n":1,"s":3,"name":"Laiza","ll":[97.9,24.72],"what":"KIA headquarters on the Chinese border. Chinese troops fired warning shots at approaching junta aircraft (Sep 2026)."},
+  {"n":2,"s":1,"name":"Muse – Ruili","ll":[97.9,24.0],"what":"Main China trade gate. Beijing opens and closes it to discipline both the junta and the northern EAOs."},
+  {"n":3,"s":1,"name":"Lashio","ll":[97.75,22.95],"what":"Taken by the MNDAA in Aug 2024, returned to the junta in Apr 2025 under Chinese pressure."},
+  {"n":4,"s":0,"name":"Kunming","ll":[102.71,25.04],"what":"Venue of every China-brokered round: Dec 2023, Haigeng Jan 2024, MNDAA ceasefire Jan 2025."},
+  {"n":5,"s":2,"name":"Kyaukphyu","ll":[93.55,19.43],"what":"China's deep-sea port and pipeline terminus; surrounded by Arakan Army territory."},
+  {"n":6,"s":2,"name":"Sittwe","ll":[92.9,20.15],"what":"India's Kaladan port project; last junta foothold on the Rakhine coast."},
+  {"n":7,"s":3,"name":"Kyauktaw","ll":[93.5,20.85],"what":"Airstrikes on a market and bridge killed at least 49 (28 Sep 2026), the deadliest attack on civilians since 2023."},
+  {"n":8,"s":1,"name":"Cox's Bazar","ll":[92.0,21.43],"what":"About a million Rohingya refugees; Bangladesh now deals with the Arakan Army across the Naf river."},
+  {"n":9,"s":1,"name":"Mizoram border","ll":[93.3,23.45],"what":"Chin refugees in India; New Delhi plans fencing and scrapped free movement."},
+  {"n":10,"s":2,"name":"Mae Sot – Myawaddy","ll":[98.55,16.7],"what":"Thailand's humanitarian corridor (2024), scam-compound crackdowns and the KNU front."},
+  {"n":11,"s":0,"name":"Tachileik – Mae Sai","ll":[99.88,20.45],"what":"Rare-earth mining pollution flowing into Thailand's Kok and Sai rivers."},
+  {"n":12,"s":1,"name":"Dawei","ll":[98.2,14.08],"what":"Russian-backed port plans; Sep 2026 floods killed at least 13 in resistance-held areas."},
+ ],
+ # World stance classes for the choropleth. Class ids: junta, hedge, distance, sanction
+ "stance": {
+  "junta": ["Russia","Belarus","Cambodia","Laos","Vietnam","Bangladesh"],
+  "hedge": ["China","India","Thailand","Japan","Malaysia","Pakistan","Sri Lanka","Nepal","Bhutan","Brunei","Philippines","Singapore"],
+  "distance": ["Indonesia","South Korea","Norway","Switzerland","New Zealand","Timor-Leste"],
+  "sanction": ["United States of America","United Kingdom","Canada","Australia","Austria","Belgium","Bulgaria","Croatia","Cyprus","Czechia","Denmark","Estonia","Finland","France","Germany","Greece","Hungary","Ireland","Italy","Latvia","Lithuania","Luxembourg","Malta","Netherlands","Poland","Portugal","Romania","Slovakia","Slovenia","Spain","Sweden"],
+ },
+ "stability_labels": ["Stable: no fighting, functioning crossings","Tense: ceasefire or standoff, closures and pressure","Contested: control disputed, intermittent clashes","Active conflict: fighting or airstrikes in the past month"],
+ "stance_labels": {
+  "junta": "Aligned with the junta (leader-level ties, no NUG contact)",
+  "hedge": "Engages the junta but hedges (working contacts with the NUG or EROs)",
+  "distance": "Keeps the junta at arm's length; engages the NUG",
+  "sanction": "Sanctions the junta; supports the NUG politically",
+ },
+}
+
+out = {"as_of":"2026-09-29","events":sorted(E,key=lambda e:e["d"]),"positions":P,"trends":TRENDS,"geo":GEO,
+       "note":"Curated from public reporting through September 2026. Dates given to the month where the day is not firmly established. Verify against the cited source before quoting."}
+dst = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),"..","data","diplomacy.json")
+json.dump(out, open(dst,"w"), ensure_ascii=False, indent=1)
+print(len(E),"events,",len(P),"positions ->",dst)

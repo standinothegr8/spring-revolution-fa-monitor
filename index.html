@@ -1,0 +1,1152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>html{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif;background:#f9f9f7}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Spring Revolution Foreign Affairs Monitor</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Serif+Myanmar:wght@500;600;700&display=swap">
+<style>
+/* Layout: a monitoring desk. One filter rail on top, summary strip, then a two-column body —
+   the dated wire on the left, the source directory and method on the right; stacks on phones. */
+:root {
+  --bg: #f3f4f2;          /* cool paper, slight green-grey bias */
+  --panel: #fbfbfa;
+  --fg: #16181a;
+  --fg-2: #4b5157;
+  --fg-3: #7c838a;
+  --line: #d9dcd8;
+  --line-2: #e8eae6;
+  --accent: #a9231b;      /* Spring Revolution red, used sparingly */
+  --accent-ink: #ffffff;
+  --chip: #e9ebe7;
+  --chip-on: #16181a;
+  --chip-on-ink: #ffffff;
+  --t1: #2a78d6;  --t2: #eb6834;  --t3: #1baf7a;  --t4: #eda100;  --t5: #898781; /* theme series, validated order */
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --shadow: 0 1px 2px rgba(22,24,26,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131516; --panel: #1b1e20; --fg: #eceeea; --fg-2: #b6bcbf; --fg-3: #858c91;
+    --line: #2d3134; --line-2: #24282a; --accent: #e0574d; --accent-ink: #131516;
+    --chip: #262a2d; --chip-on: #eceeea; --chip-on-ink: #131516;
+    --t1: #3987e5; --t2: #d95926; --t3: #199e70; --t4: #c98500; --t5: #898781;
+    --shadow: none; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131516; --panel: #1b1e20; --fg: #eceeea; --fg-2: #b6bcbf; --fg-3: #858c91;
+  --line: #2d3134; --line-2: #24282a; --accent: #e0574d; --accent-ink: #131516;
+  --chip: #262a2d; --chip-on: #eceeea; --chip-on-ink: #131516;
+  --t1: #3987e5; --t2: #d95926; --t3: #199e70; --t4: #c98500; --t5: #898781;
+  --shadow: none; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html[lang="my"] { --font-display: "Noto Serif Myanmar", "Padauk", "Myanmar Text", serif; --font-body: "Noto Sans Myanmar", "Padauk", "Myanmar Text", system-ui, sans-serif; }
+html[lang="my"] body { line-height: 1.75; }
+html[lang="my"] .masthead h1 { font-size: clamp(22px, 2.8vw, 32px); line-height: 1.35; }
+html[lang="my"] .item .title, html[lang="my"] .evt .t { line-height: 1.5; }
+html[lang="my"] .eyebrow, html[lang="my"] .day h3, html[lang="my"] .matrix th, html[lang="my"] .pb h4, html[lang="my"] .story-side h4, html[lang="my"] .fn-col h4 { letter-spacing: 0; text-transform: none; font-size: 12px; }
+.lang { font: inherit; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; align-self: center; }
+#theme-btn { margin-left: auto; margin-right: 6px; min-width: 38px; }
+#theme-btn small { font-weight: 500; margin-left: 5px; }
+.lang:hover { border-color: var(--fg); }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+  padding-inline: clamp(16px, 4vw, 40px); padding-block: 20px 56px; max-width: 1280px; margin-inline: auto; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; font-family: var(--font-display); font-weight: 600; }
+.eyebrow { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-2); font-weight: 600; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* Header */
+.masthead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; padding-bottom: 16px; border-bottom: 2px solid var(--fg); }
+.masthead h1 { font-size: clamp(26px, 3.4vw, 38px); line-height: 1.1; }
+.masthead .sub { color: var(--fg-2); max-width: 62ch; margin-top: 6px; }
+.stamp { text-align: right; font-size: 13px; color: var(--fg-2); }
+.stamp .mono { color: var(--fg); }
+.stamp .live { display: inline-flex; align-items: center; gap: 6px; }
+.byline { margin-top: 6px; font-size: 12.5px; color: var(--fg-2); }
+.byline .mono { color: var(--fg); }
+.stamp .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+
+/* Filter rail */
+.rail { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding-block: 14px; border-bottom: 1px solid var(--line); }
+.group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.group .eyebrow { margin-right: 4px; }
+.chip { border: 1px solid transparent; background: var(--chip); color: var(--fg); border-radius: 999px; padding: 4px 11px; font: inherit; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; line-height: 1.3; }
+.chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--dot, var(--fg-3)); flex: none; }
+.chip[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-ink); }
+.chip[aria-pressed="true"] .dot { outline: 2px solid var(--chip-on-ink); outline-offset: -1px; }
+.chip .n { color: inherit; opacity: .65; font-size: 12px; }
+.rail input[type=search], .rail select { font: inherit; font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--fg); min-width: 0; }
+.rail input[type=search] { width: 200px; }
+.toggle { display: inline-flex; gap: 8px; align-items: center; font-size: 13px; color: var(--fg-2); cursor: pointer; }
+.toggle input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+.rail .spacer { flex: 1; }
+
+/* Summary strip */
+.strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; padding-block: 18px; }
+.tile { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 12px 14px; box-shadow: var(--shadow); min-width: 0; }
+.tile .eyebrow { color: var(--fg-3); }
+.tile .val { font-family: var(--font-display); font-size: 30px; line-height: 1.1; margin-top: 4px; font-weight: 600; }
+.tile .val small { font-family: var(--font-body); font-size: 13px; color: var(--fg-2); font-weight: 400; margin-left: 6px; }
+.tile .note { font-size: 12.5px; color: var(--fg-2); margin-top: 4px; overflow-wrap: anywhere; }
+
+/* Body columns */
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 28px; align-items: start; }
+@media (max-width: 900px) { .cols { grid-template-columns: minmax(0, 1fr); } }
+section > h2 { font-size: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--fg); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+section > h2 .mono { font-size: 12px; color: var(--fg-2); font-weight: 400; }
+
+/* Charts */
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.chart { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 12px 14px 8px; box-shadow: var(--shadow); min-width: 0; position: relative; }
+.chart .eyebrow { color: var(--fg-3); }
+.chart svg { width: 100%; height: auto; display: block; margin-top: 6px; overflow: visible; }
+.chart text { font-family: var(--font-body); font-size: 11px; fill: var(--fg-2); }
+.chart .val-lbl { fill: var(--fg); font-weight: 500; }
+.chart .grid { stroke: var(--line-2); stroke-width: 1; }
+.chart .base { stroke: var(--line); stroke-width: 1; }
+.chart .bar { rx: 3; }
+.chart .hit { fill: transparent; cursor: default; }
+.chart .hit:hover + .bar, .chart .bar:hover { filter: brightness(1.12); }
+.tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); font-size: 12px; padding: 5px 8px; border-radius: 5px; white-space: nowrap; transform: translate(-50%, calc(-100% - 8px)); opacity: 0; transition: opacity .1s; z-index: 2; }
+.tip.on { opacity: 1; }
+
+/* Wire */
+.day { margin-bottom: 18px; }
+.day h3 { font-family: var(--font-body); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-2); font-weight: 600; margin: 0 0 6px; position: sticky; top: env(safe-area-inset-top, 0px); background: var(--bg); padding-block: 6px; z-index: 1; }
+.item { display: grid; grid-template-columns: 4px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line-2); }
+.item .bar { background: var(--tcol, var(--t5)); border-radius: 2px; margin-block: 3px; }
+.item .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 12px; color: var(--fg-2); align-items: center; }
+.item .meta .src { font-weight: 600; color: var(--fg); }
+.item .meta .tag { color: var(--fg-2); }
+.item .meta .tag::before { content: "·"; margin-right: 8px; color: var(--fg-3); }
+.item .title { font-family: var(--font-display); font-size: 17.5px; line-height: 1.3; font-weight: 500; margin: 2px 0 3px; }
+.item .title a { text-decoration: none; }
+.item .title a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.item .sum { color: var(--fg-2); font-size: 14px; max-width: 72ch; }
+.item .actors { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.item .actors span { font-size: 11.5px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 4px; color: var(--fg-2); }
+.empty { padding: 28px 0; color: var(--fg-2); }
+.empty b { color: var(--fg); }
+
+/* Directory */
+.dir { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 14px 16px; box-shadow: var(--shadow); }
+.dir h2 { font-size: 18px; border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 10px; }
+.dir .eyebrow { margin: 12px 0 6px; color: var(--fg-3); }
+.dir ul { list-style: none; margin: 0; padding: 0; }
+.dir li { padding: 7px 0; border-bottom: 1px solid var(--line-2); font-size: 13.5px; }
+.dir li:last-child { border-bottom: 0; }
+.dir li .row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.dir li a { font-weight: 600; text-decoration: none; }
+.dir li a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.dir li .kind { font-size: 11px; color: var(--fg-3); text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+.dir li .about { color: var(--fg-2); font-size: 12.5px; margin-top: 2px; }
+.dir li .cnt { font-size: 12px; color: var(--fg-2); }
+.dir details { margin-top: 8px; }
+.dir summary { cursor: pointer; font-weight: 600; font-size: 13.5px; }
+.method { margin-top: 16px; font-size: 13px; color: var(--fg-2); }
+.method p { margin: 0 0 8px; }
+.method b { color: var(--fg); font-weight: 600; }
+
+/* Tabs */
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 4px; }
+.tab { font: inherit; font-size: 14px; font-weight: 600; padding: 10px 14px; border: 0; background: none; color: var(--fg-2); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tab[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); }
+
+/* Analysis */
+.an-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 28px; padding-block: 18px 6px; align-items: start; }
+@media (max-width: 900px) { .an-intro { grid-template-columns: minmax(0, 1fr); } }
+.an-intro h2 { font-size: 24px; margin-bottom: 8px; }
+.an-intro p { margin: 0; color: var(--fg-2); max-width: 66ch; }
+.caveat { background: var(--panel); border: 1px solid var(--line-2); border-left: 3px solid var(--accent); border-radius: 6px; padding: 10px 14px; font-size: 13px; color: var(--fg-2); }
+.caveat b { color: var(--fg); }
+.trends { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; margin-block: 18px; }
+.trend { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 14px 16px; box-shadow: var(--shadow); min-width: 0; }
+.trend h3 { font-size: 17px; margin-bottom: 6px; }
+.trend p { margin: 0; font-size: 13.5px; color: var(--fg-2); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--fg-2); margin-top: 6px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 2px; background: var(--c); display: inline-block; }
+.matrix-wrap { overflow-x: auto; }
+table.matrix { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 640px; }
+.matrix th { text-align: left; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-3); font-weight: 600; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--fg); white-space: nowrap; }
+.matrix td { padding: 9px 10px 9px 0; border-bottom: 1px solid var(--line-2); vertical-align: top; }
+.matrix td.c { font-weight: 600; white-space: nowrap; }
+.matrix td.pos { color: var(--fg-2); font-size: 13px; min-width: 260px; }
+.lvl { display: inline-flex; gap: 3px; vertical-align: middle; }
+.lvl i { width: 14px; height: 8px; border-radius: 2px; background: var(--line); display: inline-block; }
+.lvl i.on { background: var(--c); }
+.lvl + small { margin-left: 6px; color: var(--fg-3); font-size: 11.5px; }
+.yes { color: var(--fg); font-weight: 600; }
+.no { color: var(--fg-3); }
+.trendtag { font-size: 11.5px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 4px; color: var(--fg-2); white-space: nowrap; }
+.log-rail { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding-block: 10px; border-bottom: 1px solid var(--line-2); margin-bottom: 8px; }
+.log-rail input[type=search] { font: inherit; font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--fg); width: 200px; }
+.year { margin-bottom: 14px; }
+.year h3 { font-family: var(--font-display); font-size: 22px; padding: 6px 0 4px; border-bottom: 1px solid var(--line); margin-bottom: 4px; display: flex; justify-content: space-between; align-items: baseline; }
+.year h3 small { font-family: var(--font-body); font-size: 12px; color: var(--fg-2); font-weight: 400; }
+.evt { display: grid; grid-template-columns: 78px 4px minmax(0, 1fr); gap: 0 12px; padding: 9px 0; border-bottom: 1px solid var(--line-2); }
+.evt .d { font-family: var(--font-mono); font-size: 12px; color: var(--fg-2); padding-top: 3px; }
+.evt .bar { background: var(--c); border-radius: 2px; margin-block: 3px; }
+.evt .t { font-family: var(--font-display); font-size: 16.5px; font-weight: 500; line-height: 1.3; }
+.evt .n { color: var(--fg-2); font-size: 13.5px; max-width: 74ch; margin-top: 2px; }
+.evt .m { display: flex; flex-wrap: wrap; gap: 4px 8px; margin-top: 5px; font-size: 11.5px; color: var(--fg-2); align-items: center; }
+.evt .m .who { font-weight: 600; color: var(--fg); }
+.evt .m .k { text-transform: uppercase; letter-spacing: .06em; font-size: 10.5px; }
+.evt .m .cp { padding: 0 6px; border: 1px solid var(--line); border-radius: 4px; }
+.evt .m .s { color: var(--fg-3); }
+@media (max-width: 520px) { .evt { grid-template-columns: 4px minmax(0, 1fr); } .evt .d { grid-column: 2; order: -1; padding: 0; } .evt .bar { grid-row: 1 / span 2; } }
+
+/* Stories */
+.story { margin-top: 30px; padding-top: 22px; border-top: 2px solid var(--fg); }
+.story-head { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 14px; }
+.story-n { font-family: var(--font-display); font-size: 40px; line-height: 1; color: var(--accent); font-weight: 600; min-width: 58px; font-variant-numeric: tabular-nums; }
+.story-head h2 { font-size: clamp(22px, 2.6vw, 30px); margin-bottom: 6px; }
+.lede { margin: 0; color: var(--fg-2); max-width: 78ch; font-size: 15.5px; }
+.story-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 320px); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .story-body { grid-template-columns: minmax(0, 1fr); } }
+.story-side { font-size: 13.5px; color: var(--fg-2); min-width: 0; }
+.story-side h4 { font-family: var(--font-body); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-3); margin: 0 0 8px; }
+.story-side .fact { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line-2); }
+.story-side .fact .k { font-family: var(--font-display); font-size: 22px; line-height: 1.1; color: var(--fg); font-weight: 600; }
+.story-side .fact .k small { font-family: var(--font-body); font-size: 11px; color: var(--fg-3); display: block; font-weight: 400; }
+.story-side .fact .v b { color: var(--fg); font-weight: 600; }
+.story-side p { margin: 0 0 8px; }
+.map-card { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 12px 14px; box-shadow: var(--shadow); min-width: 0; position: relative; }
+.map-toolbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.map-note { font-size: 12px; color: var(--fg-3); }
+.map svg { width: 100%; height: auto; display: block; }
+.map .land { fill: var(--map-land); stroke: var(--map-line); stroke-width: .5; }
+.map .land.mm { fill: var(--map-mm); stroke: var(--fg); stroke-width: .8; }
+.map .graticule { stroke: var(--line-2); stroke-width: .4; fill: none; }
+.map .arc { fill: none; stroke: var(--t1); stroke-width: 1.6; stroke-linecap: round; opacity: .85; }
+.map .arc.v { stroke: var(--t2); }
+.map .node { fill: var(--t1); stroke: var(--panel); stroke-width: 1.5; }
+.map .node.v { fill: var(--t2); }
+.map .node.home { fill: var(--accent); }
+.map .node.office { fill: var(--t3); }
+.map .node.engagement { fill: var(--panel); stroke: var(--t3); stroke-width: 2; }
+.map text { font-family: var(--font-body); font-size: 11px; fill: var(--fg-2); paint-order: stroke; stroke: var(--panel); stroke-width: 3px; stroke-linejoin: round; }
+.map text.big { font-size: 12px; fill: var(--fg); font-weight: 600; }
+.map .pin { cursor: default; }
+.map .pin circle { fill: var(--pc, var(--accent)); stroke: var(--panel); stroke-width: 1.5; }
+.map .pin text { fill: var(--pink, #fff); stroke: none; font-size: 10px; font-weight: 600; text-anchor: middle; }
+.map .pin.on circle:not(.halo), .map .pin:hover circle:not(.halo) { stroke: var(--fg); stroke-width: 2.5; }
+.map .halo { fill: var(--pc, var(--accent)); opacity: .22; }
+:root { --map-land: #e3e6e1; --map-line: #f3f4f2; --map-mm: #c9cfc6; --s0: #0ca30c; --s1: #fab219; --s2: #ec835a; --s3: #d03b3b; --s1-ink: #1a1a19; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --map-land: #2a2f32; --map-line: #131516; --map-mm: #3d454a; } }
+:root[data-theme="dark"] { --map-land: #2a2f32; --map-line: #131516; --map-mm: #3d454a; }
+.callouts { margin: 0; padding: 0; list-style: none; max-height: 560px; overflow: auto; }
+.callouts li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line-2); font-size: 13px; color: var(--fg-2); cursor: default; }
+.callouts li b { color: var(--fg); display: block; font-weight: 600; }
+.callouts li .stab { font-size: 11px; padding: 0 6px; border-radius: 4px; border: 1px solid var(--pc); color: var(--fg-2); margin-left: 6px; font-weight: 500; vertical-align: middle; }
+.stab-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--fg-2); padding: 8px 0 0; }
+.stab-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.stab-legend i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); display: inline-block; flex: none; }
+.callouts li .num { width: 22px; height: 22px; border-radius: 50%; background: var(--pc, var(--accent)); color: var(--pink, #fff); font-size: 11px; font-weight: 600; display: grid; place-items: center; }
+.callouts li.on, .callouts li:hover { background: var(--chip); border-radius: 6px; }
+.matrix-details { margin-top: 16px; }
+.matrix-details summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 8px 0; }
+.legend .sw { width: 12px; height: 12px; border-radius: 2px; display: inline-block; background: var(--c); }
+
+/* Workshop */
+.tbc { font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; padding: 1px 6px; border: 1px solid var(--line); border-radius: 4px; color: var(--fg-2); vertical-align: middle; }
+.work-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; margin-top: 14px; }
+@media (max-width: 900px) { .work-grid { grid-template-columns: minmax(0, 1fr); } }
+.wk > h2 { font-size: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--fg); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.wk > h2 .mono { font-size: 12px; color: var(--fg-2); font-weight: 400; }
+.cal { list-style: none; margin: 0; padding: 0; }
+.cal li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line-2); font-size: 13.5px; }
+.cal .w { font-family: var(--font-mono); font-size: 12px; color: var(--fg); padding-top: 2px; }
+.cal b { display: block; color: var(--fg); font-weight: 600; }
+.cal span.why { color: var(--fg-2); }
+.gloss { margin: 0; font-size: 13.5px; }
+.gloss dt { font-weight: 600; margin-top: 8px; }
+.gloss dd { margin: 2px 0 0; color: var(--fg-2); }
+.playbook { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 28px; }
+@media (max-width: 900px) { .playbook { grid-template-columns: minmax(0, 1fr); } }
+.playbook h3 { font-size: 24px; grid-column: 1 / -1; margin-bottom: 2px; }
+.pb h4 { font-family: var(--font-body); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-3); margin: 0 0 6px; }
+.pb p { margin: 0; font-size: 14px; color: var(--fg-2); }
+.pb ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--fg-2); }
+.pb li { margin-bottom: 4px; }
+.pb.moved { grid-column: 1 / -1; border-top: 1px solid var(--line-2); padding-top: 10px; }
+.pb.moved p { color: var(--fg); }
+.scen { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.sc { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 14px 16px; box-shadow: var(--shadow); min-width: 0; }
+.sc h3 { font-size: 17px; margin-bottom: 6px; }
+.sc p { margin: 0 0 8px; font-size: 13.5px; color: var(--fg-2); }
+.sc h5 { font-family: var(--font-body); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-3); margin: 10px 0 6px; }
+.sc ol { margin: 0; padding-left: 18px; font-size: 13.5px; }
+.sc li { margin-bottom: 4px; }
+.canvas { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); }
+.canvas-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.canvas-form label { display: grid; gap: 4px; font-size: 12px; color: var(--fg-2); font-weight: 600; }
+.canvas-form label small { font-weight: 400; color: var(--fg-3); }
+.canvas-form input, .canvas-form textarea { font: inherit; font-size: 13.5px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); width: 100%; min-width: 0; }
+.canvas-form textarea { min-height: 58px; resize: vertical; }
+.canvas-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+.btn { font: inherit; font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--chip); color: var(--fg); cursor: pointer; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.plan-row { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line-2); margin-top: 10px; font-size: 13.5px; }
+.plan-row .idx { font-family: var(--font-display); font-size: 20px; color: var(--accent); font-weight: 600; }
+.plan-row dl { margin: 0; display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 2px 10px; }
+.plan-row dt { color: var(--fg-3); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding-top: 3px; }
+.plan-row dd { margin: 0; color: var(--fg); }
+.plan-row .rm { font: inherit; font-size: 12px; background: none; border: 0; color: var(--fg-3); cursor: pointer; text-decoration: underline; }
+
+.fed-table td.c { white-space: normal; }
+.fed-table td { font-size: 13px; color: var(--fg-2); }
+.fed-table td.c { color: var(--fg); }
+.fed-table td.lesson { color: var(--fg); }
+.fed-now { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 28px; margin-top: 16px; background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; padding: 14px 18px; }
+@media (max-width: 760px) { .fed-now { grid-template-columns: minmax(0, 1fr); } }
+.fn-col h4 { font-family: var(--font-body); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-3); margin: 0 0 6px; }
+.fn-col p { margin: 0 0 8px; font-size: 13.5px; color: var(--fg-2); }
+.fn-col ul { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--fg-2); }
+.fn-col li { margin-bottom: 5px; }
+
+footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--fg-2); display: flex; flex-wrap: wrap; gap: 6px 20px; justify-content: space-between; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<header class="masthead">
+  <div>
+    <h1 data-i18n="title">Spring Revolution Foreign Affairs Monitor</h1>
+    <p class="sub" data-i18n="sub">How the world is responding to Myanmar's post-coup crisis: foreign government positions, sanctions and accountability, resistance diplomacy, and humanitarian and border developments, drawn from vetted Myanmar and international sources.</p>
+  </div>
+  <div class="stamp">
+    <div class="live"><span data-i18n="feed_updated">Feed updated</span> <span class="mono" id="stamp">…</span></div>
+    <div id="stamp-note" data-i18n="times_note">All times Myanmar Standard Time (UTC+6:30)</div>
+    <div class="byline"><span data-i18n="by">by Stan</span> · <span class="mono">v1.0</span></div>
+  </div>
+</header>
+
+<div class="tabs" role="tablist">
+  <button class="tab" role="tab" id="tab-btn-live" aria-selected="true" aria-controls="tab-live" data-i18n="tab_live">Live wire</button>
+  <button class="tab" role="tab" id="tab-btn-since" aria-selected="false" aria-controls="tab-since" data-i18n="tab_since">Since 2021</button>
+  <button class="tab" role="tab" id="tab-btn-work" aria-selected="false" aria-controls="tab-work" data-i18n="tab_work">Outlook</button>
+  <button class="lang" type="button" id="theme-btn" aria-label="Switch light or dark view" title="Light / dark view">◐</button>
+  <button class="lang" type="button" id="lang-btn" aria-label="Switch language">မြန်မာ</button>
+</div>
+
+<div id="tab-live" role="tabpanel">
+<nav class="rail" aria-label="Filters">
+  <div class="group" id="theme-chips"><span class="eyebrow" data-i18n="theme">Theme</span></div>
+  <div class="group" id="actor-chips"><span class="eyebrow" data-i18n="actor">Actor</span></div>
+  <span class="spacer"></span>
+  <div class="group">
+    <select id="source-sel" aria-label="Source"><option value="" data-i18n="all_sources">All sources</option></select>
+    <select id="range-sel" aria-label="Time range">
+      <option value="7" data-i18n="r7">Last 7 days</option>
+      <option value="14" selected data-i18n="r14">Last 14 days</option>
+      <option value="30" data-i18n="r30">Last 30 days</option>
+      <option value="0" data-i18n="r0">Everything loaded</option>
+    </select>
+    <input type="search" id="q" placeholder="Search headlines…" aria-label="Search headlines" data-i18n-ph="search">
+    <label class="toggle"><input type="checkbox" id="domestic"> <span data-i18n="domestic">Include domestic conflict reporting</span></label>
+  </div>
+</nav>
+
+<div class="strip" id="strip"></div>
+
+<div class="cols">
+  <section>
+    <div class="charts">
+      <div class="chart" id="chart-themes"><div class="eyebrow" data-i18n="chart_theme">Items by theme, selected range</div></div>
+      <div class="chart" id="chart-days"><div class="eyebrow" data-i18n="chart_days">Items per day, last 14 days</div></div>
+    </div>
+    <h2><span data-i18n="wire">The wire</span> <span class="mono" id="count"></span></h2>
+    <div id="wire"><div class="empty" data-i18n="loading">Loading the latest items from the source list…</div></div>
+  </section>
+
+  <aside>
+    <div class="dir">
+      <h2 data-i18n="dir">Source directory</h2>
+      <div class="eyebrow" data-i18n="dir_fetched">Fetched on each refresh</div>
+      <ul id="dir-fetched"></ul>
+      <details>
+        <summary data-i18n="dir_manual">Reliable outlets to monitor by hand</summary>
+        <p class="about" style="color:var(--fg-2);font-size:12.5px;margin:6px 0 4px" data-i18n="dir_manual_note">These publish authoritative Myanmar coverage but block automated readers (paywall, robots.txt or geo-restriction), so they are linked rather than pulled.</p>
+        <ul id="dir-manual"></ul>
+      </details>
+      <div class="method">
+        <p data-i18n-html="method1"><b>How items are classified.</b> Each headline and summary is matched against keyword rules for the four foreign-affairs themes and for named external actors (China, ASEAN, Thailand, the UN and so on). Items that match none are labelled <b>domestic conflict</b> and hidden unless you switch them on. Rules are transparent and imperfect; read the source, not the tag.</p>
+        <p data-i18n-html="method2"><b>Refresh.</b> The feed file behind this page is rebuilt from the sources above and republished on a schedule. The timestamp at the top shows the last successful rebuild.</p>
+      </div>
+    </div>
+  </aside>
+</div>
+</div><!-- /tab-live -->
+
+<div id="tab-since" role="tabpanel" hidden>
+  <div class="an-intro">
+    <div>
+      <div class="eyebrow" data-i18n="an_eyebrow">Four data stories · February 2021 to today</div>
+      <h2 data-i18n="an_title">Five years of diplomacy around the Spring Revolution</h2>
+      <p data-i18n="an_sub">Who has engaged whom since the coup, told in maps and charts: where the junta chief has been allowed to travel, which capitals recognise which government, how sanctions and summits have traded places, and why Myanmar's foreign policy is now written along its borders. Each story draws on the curated milestone log at the bottom of the page.</p>
+    </div>
+    <div class="caveat" id="an-caveat"><b>Curated, not exhaustive.</b> Compiled from public reporting through <span id="an-asof"></span>. Where only the month is firm the day is omitted. Coverage is thinnest for February to August 2026 and for the NUG's own diplomacy; both are being filled in later versions. Check the named source before quoting a date or figure. Country boundaries are for orientation only.</div>
+  </div>
+
+  <article class="story" id="story-travel">
+    <div class="story-head"><span class="story-n">01</span><div><h2 data-i18n="st1">Where the junta chief has been allowed to go</h2><p class="lede" id="lede-travel"></p></div></div>
+    <div class="story-body">
+      <div class="map-card">
+        <div class="map-toolbar"><div class="group" id="travel-mode"><button class="chip" type="button" data-mode="trips" aria-pressed="true" data-i18n="trips_btn">Min Aung Hlaing's trips abroad</button><button class="chip" type="button" data-mode="visitors" aria-pressed="false" data-i18n="visitors_btn">Senior visitors to Naypyitaw</button></div><span class="map-note" id="travel-note"></span></div>
+        <div class="map" id="map-travel"></div>
+      </div>
+      <aside class="story-side" id="travel-side"></aside>
+    </div>
+  </article>
+
+  <article class="story" id="story-networks">
+    <div class="story-head"><span class="story-n">02</span><div><h2 data-i18n="st2">Two governments, two networks</h2><p class="lede" id="lede-networks"></p></div></div>
+    <div class="story-body">
+      <div class="map-card">
+        <div class="map-toolbar"><div class="group" id="net-mode"><button class="chip" type="button" data-mode="stance" aria-pressed="true" data-i18n="stance_btn">Where capitals stand</button><button class="chip" type="button" data-mode="nug" aria-pressed="false" data-i18n="nug_btn">The NUG's network</button></div></div>
+        <div class="map" id="map-world"></div>
+        <div class="legend" id="world-legend"></div>
+      </div>
+      <aside class="story-side" id="networks-side"></aside>
+    </div>
+    <details class="matrix-details"><summary data-i18n="matrix_sum">Country-by-country engagement matrix (23 actors)</summary>
+      <div class="legend" style="margin:10px 0 8px"><span data-i18n="lvl_label">Engagement level:</span><span><span class="lvl" style="--c:var(--t1)"><i class="on"></i><i></i><i></i></span> <span data-i18n="lvl1">working-level or informal</span></span><span><span class="lvl" style="--c:var(--t1)"><i class="on"></i><i class="on"></i><i></i></span> <span data-i18n="lvl2">ministerial or official</span></span><span><span class="lvl" style="--c:var(--t1)"><i class="on"></i><i class="on"></i><i class="on"></i></span> <span data-i18n="lvl3">head of state or government</span></span></div>
+      <div class="matrix-wrap"><table class="matrix" id="matrix"><thead><tr><th data-i18n="th_actor">Actor</th><th data-i18n="th_sac">With the junta</th><th data-i18n="th_nug">With the NUG</th><th data-i18n="th_sanc">Sanctions</th><th data-i18n="th_arms">Arms</th><th data-i18n="th_trend">Trend</th><th data-i18n="th_pos">Position</th></tr></thead><tbody></tbody></table></div>
+    </details>
+  </article>
+
+  <article class="story" id="story-pressure">
+    <div class="story-head"><span class="story-n">03</span><div><h2 data-i18n="st3">Sanctions and summits traded places</h2><p class="lede" id="lede-pressure"></p></div></div>
+    <div class="story-body">
+      <div class="chart" id="chart-halfyear">
+        <div class="eyebrow" data-i18n="chart_half">Logged diplomatic activity by half-year</div>
+        <div class="legend"><span><i style="--c:var(--t1)"></i><span data-i18n="leg_sac">Junta engagements (visits, meetings, summits)</span></span><span><i style="--c:var(--t3)"></i><span data-i18n="leg_nug">NUG engagements and recognitions</span></span><span><i style="--c:var(--t2)"></i><span data-i18n="leg_law">Sanctions and legal actions</span></span></div>
+      </div>
+      <aside class="story-side" id="pressure-side"></aside>
+    </div>
+  </article>
+
+  <article class="story" id="story-border">
+    <div class="story-head"><span class="story-n">04</span><div><h2 data-i18n="st4">The border is the policy</h2><p class="lede" id="lede-border"></p></div></div>
+    <div class="story-body">
+      <div class="map-card"><div class="map" id="map-border"></div><div class="stab-legend" id="stab-legend"></div><div class="map-note" style="padding:6px 0 0" data-i18n="border_hint">Hover or tap a number for the story behind each place.</div></div>
+      <aside class="story-side"><ol class="callouts" id="border-list"></ol></aside>
+    </div>
+  </article>
+
+  <section style="margin-top:28px">
+    <h2><span data-i18n="log">Milestone log</span> <span class="mono" id="log-count"></span></h2>
+    <div class="log-rail">
+      <div class="group" id="who-chips"><span class="eyebrow" data-i18n="actor">Actor</span></div>
+      <div class="group" id="kind-chips"><span class="eyebrow" data-i18n="type">Type</span></div>
+      <span class="spacer" style="flex:1"></span>
+      <input type="search" id="log-q" placeholder="Search the log…" aria-label="Search the log" data-i18n-ph="log_search">
+    </div>
+    <div id="log"></div>
+  </section>
+</div><!-- /tab-since -->
+
+<div id="tab-work" role="tabpanel" hidden>
+  <div class="an-intro">
+    <div>
+      <div class="eyebrow" data-i18n="wk_eyebrow_g">Outlook · actors, moments, scenarios</div>
+      <h2 data-i18n="wk_title_g">What comes next, and who can move it</h2>
+      <p data-i18n="wk_sub_g">The forward view: the diplomatic moments of the coming year, how federations handle foreign relations and what Myanmar's interim councils can already do, a profile of each foreign actor (what it wants, where it can be reached, what it has responded to before), five scenarios that would change the picture, and a planner for sketching an approach to any of them.</p>
+    </div>
+    <div class="caveat" data-i18n-html="wk_caveat"><b>Analysis, not reporting.</b> The actor profiles are interpretations, open to challenge. Calendar items marked <span class="tbc">TBC</span> have no confirmed date. Nothing typed into the planner leaves your browser.</div>
+  </div>
+
+  <section class="wk" id="fed" style="margin-top:26px">
+    <h2 data-i18n="fed_h">Federalism and foreign relations</h2>
+    <p class="lede" id="fed-intro" style="margin-bottom:12px"></p>
+    <div class="matrix-wrap"><table class="matrix fed-table" id="fed-table"><thead><tr><th data-i18n="fth_c">Federation</th><th data-i18n="fth_who">Who may act externally</th><th data-i18n="fth_how">How it works</th><th data-i18n="fth_lesson">Lesson for Myanmar</th></tr></thead><tbody></tbody></table></div>
+    <div class="fed-now">
+      <div class="fn-col"><h4 data-i18n="fn_can">What an interim council can do now</h4><p class="fn-intro" id="fn-intro"></p><ul id="fn-can"></ul></div>
+      <div class="fn-col"><h4 data-i18n="fn_avoid">What to avoid</h4><ul id="fn-avoid"></ul><h4 style="margin-top:14px" data-i18n="fn_charter">The charter question</h4><p id="fn-charter"></p></div>
+    </div>
+  </section>
+
+  <div class="work-grid">
+    <section class="wk">
+      <h2><span data-i18n="cal_h">The year ahead</span> <span class="mono" data-i18n="cal_when">Oct 2026 – Sep 2027</span></h2>
+      <ol class="cal" id="cal"></ol>
+    </section>
+    <section class="wk">
+      <h2 data-i18n="gloss_h">Instruments glossary</h2>
+      <dl class="gloss" id="gloss"></dl>
+    </section>
+  </div>
+
+  <section class="wk" style="margin-top:26px">
+    <h2><span data-i18n="pb_h">Actor profiles</span> <span class="mono" id="pb-count"></span></h2>
+    <div class="group" id="pb-chips" style="margin-bottom:12px"></div>
+    <div class="playbook" id="playbook"></div>
+  </section>
+
+  <section class="wk" style="margin-top:26px">
+    <h2 data-i18n="scen_h">Scenarios that would change the picture</h2>
+    <div class="scen" id="scen"></div>
+  </section>
+
+  <section class="wk" style="margin-top:26px">
+    <h2><span data-i18n="canvas_h">Engagement planner</span> <span class="mono" id="plan-count"></span></h2>
+    <div class="canvas">
+      <form id="canvas-form" class="canvas-form" autocomplete="off"></form>
+      <div class="canvas-actions"><button type="button" class="btn primary" id="plan-add" data-i18n="add">Add to plan</button><button type="button" class="btn" id="plan-copy" data-i18n="copy">Copy plan as text</button><button type="button" class="btn" id="plan-clear" data-i18n="clear">Clear plan</button><span class="map-note" id="plan-msg"></span></div>
+      <div id="plan"></div>
+    </div>
+  </section>
+</div><!-- /tab-work -->
+
+<footer>
+  <span data-i18n="foot">Compiled from public reporting; each item links to its original publisher. Tags are automated.</span>
+  <span><span data-i18n="by">by Stan</span> · <span class="mono">v1.0</span> · <span id="foot-src"></span></span>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+(function () {
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // --- Language ------------------------------------------------------------------------------------------
+  let LANG = "en", MY = null;
+  try { LANG = localStorage.getItem("srfam-lang") || "en"; } catch (e) { /* default */ }
+  if (location.hash === "#burmese") LANG = "my";
+  const T = (key, vars) => { let s = (LANG === "my" && MY?.ui?.[key]) || null; if (s == null) return null; if (vars) for (const [k, v] of Object.entries(vars)) s = s.replace("{" + k + "}", v); return s; };
+  const t = (key, fallback, vars) => T(key, vars) ?? (vars ? Object.entries(vars).reduce((a, [k, v]) => a.replace("{" + k + "}", v), fallback) : fallback);
+  const LOC = () => LANG === "my" ? "my-MM" : "en-GB";
+  const cn = name => (LANG === "my" && MY?.country?.[name]) || name;
+  const city = name => (LANG === "my" && MY?.geo?.cities?.[name]) || name;
+  // --- Theme: auto (system) → light → dark, remembered per viewer ------------------------------------------
+  const THEMES_CYCLE = ["auto", "light", "dark"];
+  let THEME = "auto"; try { THEME = localStorage.getItem("srfam-theme") || "auto"; } catch (e) { /* default */ }
+  function applyTheme() {
+    const root = document.documentElement;
+    if (THEME === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", THEME);
+    const b = $("#theme-btn"); if (!b) return;
+    const label = THEME === "light" ? t("theme_light", "Light") : THEME === "dark" ? t("theme_dark", "Dark") : t("theme_auto", "Auto");
+    b.innerHTML = `${THEME === "light" ? "☀" : THEME === "dark" ? "☾" : "◐"}<small>${esc(label)}</small>`;
+    b.onclick = () => { THEME = THEMES_CYCLE[(THEMES_CYCLE.indexOf(THEME) + 1) % 3]; try { localStorage.setItem("srfam-theme", THEME); } catch (e) { /* ignore */ } applyTheme(); };
+  }
+  function applyStaticUI() {
+    document.documentElement.lang = LANG;
+    applyTheme();
+    document.querySelectorAll("[data-i18n]").forEach(el => { const v = T(el.dataset.i18n); if (v != null) el.textContent = v; });
+    document.querySelectorAll("[data-i18n-html]").forEach(el => { const v = T(el.dataset.i18nHtml); if (v != null) el.innerHTML = v; });
+    document.querySelectorAll("[data-i18n-ph]").forEach(el => { const v = T(el.dataset.i18nPh); if (v != null) el.placeholder = v; });
+    $("#lang-btn").textContent = LANG === "my" ? "English" : "မြန်မာ";
+    $("#lang-btn").onclick = () => { try { localStorage.setItem("srfam-lang", LANG === "my" ? "en" : "my"); } catch (e) { /* ignore */ } location.hash = LANG === "my" ? "#live" : "#burmese"; location.reload(); };
+  }
+  function localiseData() {
+    if (LANG !== "my" || !MY) return;
+    if (DIP) {
+      DIP.trends.forEach((tr, i) => { if (MY.trends[i]) Object.assign(tr, MY.trends[i]); });
+      DIP.positions.forEach(p => { const m = MY.positions[p.c]; if (m) { p.pos = m.pos; p.trend = m.trend; } p.c = cn(p.c); });
+      DIP.events.forEach(e => { const m = MY.events[e.t]; if (m) { e.t = m[0]; e.n = m[1]; } e.cp = e.cp.map(cn); });
+      const g = DIP.geo, gm = MY.geo;
+      g.capital.name = gm.capital;
+      g.trips.forEach((x, i) => { if (gm.trips[i]) x.what = gm.trips[i]; x.city = city(x.city); });
+      g.visitors.forEach((x, i) => { if (gm.visitors[i]) x.who = gm.visitors[i]; x.from = city(x.from); });
+      g.nug.forEach((x, i) => { if (gm.nug[i]) x.what = gm.nug[i]; x.city = city(x.city); });
+      g.border.forEach((x, i) => { if (gm.border[i]) { x.name = gm.border[i][0]; x.what = gm.border[i][1]; } });
+      g.stance_labels = MY.stance_labels;
+    }
+    if (WK) {
+      const F = WK.federalism, fm = MY.federalism;
+      F.intro = fm.intro; F.models.forEach((mo, i) => { const r = fm.models[i]; if (r) { mo.c = r[0]; mo.who = r[1]; mo.how = r[2]; mo.lesson = r[3]; } });
+      F.now.intro = fm.now_intro; F.now.can = fm.can; F.now.avoid = fm.avoid; F.now.charter = fm.charter;
+      WK.playbooks.forEach(pb => { const m = MY.playbooks[pb.actor]; if (m) { pb.actor_en = pb.actor; Object.assign(pb, m); } });
+      WK.calendar.forEach((c, i) => { const r = MY.calendar[i]; if (r) { c.when = r[0]; c.what = r[1]; c.why = r[2]; } });
+      WK.scenarios.forEach((sc, i) => { const r = MY.scenarios[i]; if (r) { sc.t = r[0]; sc.p = r[1]; sc.q = r[2]; } });
+      WK.prompts = MY.prompts;
+      WK.glossary.forEach(gl => { const m = MY.glossary[gl.k]; if (m) { gl.k = m[0]; gl.v = m[1]; } });
+      WK.canvas.fields.forEach(f => { const m = MY.canvas[f.id]; if (m) { f.label = m[0]; f.hint = m[1]; } });
+    }
+    Object.values(SOURCES).forEach(src => { if (MY.sources[src.id]) src.about = MY.sources[src.id]; if (MY.source_names[src.id]) src.name = MY.source_names[src.id]; src.type = MY.source_types[src.type] || src.type; });
+  }
+
+  // --- Classification rules -----------------------------------------------------------------
+  const THEMES = [
+    { id: "gov", name: "Foreign government positions", short: "Government positions", col: "var(--t1)",
+      re: /\b(china|chinese|beijing|xi jinping|united states|u\.s\.|washington|white house|trump|state department|thailand|thai\b|bangkok|india\b|indian government|new delhi|bangladesh|dhaka|japan|tokyo|russia|moscow|kremlin|european union|\beu\b|brussels|asean|special envoy|five-point|malaysia|kuala lumpur|indonesia|jakarta|singapore|australia|canberra|britain|\buk\b|london|norway|foreign minister|ambassador|embassy|envoy|summit|western outlet|geneva|general assembly|security council)\b/i },
+    { id: "acct", name: "Sanctions & accountability", short: "Sanctions & accountability", col: "var(--t2)",
+      re: /\b(sanction|ofac|designat|embargo|jet fuel|aviation fuel|icj|icc\b|international court|international criminal|iimm|war crime|genocide|crimes against humanity|accountab|universal jurisdiction|probe|prosecut|indict|tribunal|human rights council|special rapporteur|fact-finding|telenor)\b/i },
+    { id: "nug", name: "NUG & resistance diplomacy", short: "Resistance diplomacy", col: "var(--t3)",
+      re: /\b(nug\b|national unity government|nucc|shadow government|representative office|kyaw moe tun|un envoy|ethnic armed|eao|knu\b|kia\b|kio\b|arakan army|ula\/aa|ula\b|mndaa|tnla|uwsa|peace talks|talks with|ceasefire|nationwide ceasefire|nca\b|recognition|recogni[sz]e|delegation|diaspora|advocacy|congress|parliamentar|caucus|de facto government|federal)\b/i },
+    { id: "hum", name: "Humanitarian & border", short: "Humanitarian & border", col: "var(--t4)",
+      re: /\b(refugee|migrant|repatriat|deport|displaced|idp|humanitarian|aid\b|ocha|unhcr|\bwfp\b|border|mae sot|cross-border|flood|landslide|cyclone|earthquake|scam|trafficking|conscript|rohingya|cox'?s bazar|camp\b|shelter|returnee|asylum)\b/i },
+    { id: "dom", name: "Domestic conflict", short: "Domestic conflict", col: "var(--t5)", re: /.^/ },
+  ];
+  const ACTORS = [
+    ["China", /\b(china|chinese|beijing|xi jinping|yunnan)\b/i],
+    ["United States", /\b(united states|u\.s\.|\bus\b|washington|white house|trump|state department|congress|ofac|treasury)\b/i],
+    ["ASEAN", /\b(asean|five-point|special envoy|kao kim hourn)\b/i],
+    ["Thailand", /\b(thailand|thai\b|bangkok|mae sot|tak province)\b/i],
+    ["United Nations", /\b(united nations|\bun\b|u\.n\.|unhcr|ocha|security council|general assembly|special rapporteur|julie bishop|kelley currie|iimm|\bwfp\b)\b/i],
+    ["Malaysia", /\b(malaysia|kuala lumpur|anwar)\b/i],
+    ["India", /\b(india\b|indian\b|new delhi|mizoram|manipur)\b/i],
+    ["Bangladesh", /\b(bangladesh|dhaka|cox'?s bazar)\b/i],
+    ["Japan", /\b(japan|tokyo|nippon)\b/i],
+    ["Russia", /\b(russia|moscow|kremlin)\b/i],
+    ["European Union", /\b(european union|\beu\b|brussels|european parliament)\b/i],
+    ["United Kingdom", /\b(britain|british|\buk\b|london|westminster)\b/i],
+    ["Norway", /\b(norway|norwegian|telenor)\b/i],
+    ["Indonesia", /\b(indonesia|jakarta)\b/i],
+    ["Australia", /\b(australia|canberra)\b/i],
+  ];
+  function localiseRules() {
+    if (LANG !== "my" || !MY) return;
+    THEMES.forEach(th => { th.name = T("t_" + th.id) || th.name; th.short = T("s_" + th.id) || th.short; });
+    ACTORS.forEach(a => { a[2] = MY.actors[a[0]] || a[0]; });
+    Object.assign(WHO.SAC, { name: T("who_SAC") }); Object.assign(WHO.NUG, { name: T("who_NUG") }); Object.assign(WHO.INTL, { name: T("who_INTL") });
+    Object.keys(KINDS).forEach(k => { KINDS[k] = T("k_" + k) || KINDS[k]; });
+  }
+  const an_ = a => a[2] || a[0];
+  function classify(it) {
+    const text = it.title + " " + (it.summary || "");
+    const themes = THEMES.slice(0, 4).filter(t => t.re.test(text)).map(t => t.id);
+    const actors = ACTORS.filter(a => a[1].test(text)).map(a => a[0]);
+    if (!themes.length && actors.length) themes.push("gov");
+    if (!themes.length) themes.push("dom");
+    return { themes, actors };
+  }
+
+  // --- State ---------------------------------------------------------------------------------
+  const state = { themes: new Set(), actors: new Set(), source: "", days: 14, q: "", domestic: false };
+  try {
+    const saved = JSON.parse(localStorage.getItem("srfam-filters") || "null");
+    if (saved) { state.days = saved.days ?? 14; state.domestic = !!saved.domestic; }
+  } catch (e) { /* storage unavailable: defaults */ }
+  let DATA = null, SOURCES = {};
+
+  const mkf = o => ({ format: d => new Intl.DateTimeFormat(LOC(), o).format(d) });
+  const fmtDay = mkf({ weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Yangon" });
+  const fmtDayShort = mkf({ day: "numeric", month: "short", timeZone: "Asia/Yangon" });
+  const fmtTime = mkf({ hour: "2-digit", minute: "2-digit", timeZone: "Asia/Yangon" });
+  const fmtStamp = mkf({ day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Yangon" });
+  const dayKey = d => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Yangon", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+
+  // --- Filtering -------------------------------------------------------------------------------
+  function visible() {
+    const now = Date.now();
+    const q = state.q.trim().toLowerCase();
+    return DATA.items.filter(it => {
+      if (state.days && it.ts && now - it.ts > state.days * 864e5) return false;
+      if (!state.domestic && it.themes.length === 1 && it.themes[0] === "dom") return false;
+      if (state.themes.size && !it.themes.some(t => state.themes.has(t))) return false;
+      if (state.actors.size && !it.actors.some(a => state.actors.has(a))) return false;
+      if (state.source && it.source !== state.source) return false;
+      if (q && !(it.title + " " + it.summary + " " + (SOURCES[it.source]?.name || "")).toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }
+
+  // --- Render: chips ---------------------------------------------------------------------------
+  function renderChips() {
+    const tc = $("#theme-chips");
+    tc.querySelectorAll(".chip").forEach(c => c.remove());
+    THEMES.forEach(t => {
+      if (t.id === "dom" && !state.domestic) return;
+      const n = DATA.items.filter(it => it.themes.includes(t.id) && (state.domestic || t.id !== "dom")).length;
+      const b = document.createElement("button");
+      b.className = "chip"; b.type = "button"; b.setAttribute("aria-pressed", state.themes.has(t.id));
+      b.style.setProperty("--dot", t.col);
+      b.innerHTML = `<span class="dot"></span>${esc(t.name)} <span class="n">${n}</span>`;
+      b.onclick = () => { state.themes.has(t.id) ? state.themes.delete(t.id) : state.themes.add(t.id); update(); };
+      tc.appendChild(b);
+    });
+    const ac = $("#actor-chips");
+    ac.querySelectorAll(".chip").forEach(c => c.remove());
+    const counts = {};
+    DATA.items.forEach(it => it.actors.forEach(a => counts[a] = (counts[a] || 0) + 1));
+    ACTORS.map(a => a[0]).filter(a => counts[a]).sort((a, b) => counts[b] - counts[a]).slice(0, 9).forEach(a => {
+      const b = document.createElement("button");
+      b.className = "chip"; b.type = "button"; b.setAttribute("aria-pressed", state.actors.has(a));
+      b.innerHTML = `${esc(an_(ACTORS.find(x => x[0] === a)))} <span class="n">${counts[a]}</span>`;
+      b.onclick = () => { state.actors.has(a) ? state.actors.delete(a) : state.actors.add(a); update(); };
+      ac.appendChild(b);
+    });
+  }
+
+  // --- Render: summary tiles ---------------------------------------------------------------------
+  function renderStrip(items) {
+    const week = DATA.items.filter(it => it.ts && Date.now() - it.ts < 7 * 864e5 && !(it.themes.length === 1 && it.themes[0] === "dom"));
+    const ac = {}; week.forEach(it => it.actors.forEach(a => ac[a] = (ac[a] || 0) + 1));
+    const topActor = Object.entries(ac).sort((a, b) => b[1] - a[1])[0];
+    const tc = {}; week.forEach(it => it.themes.forEach(t => tc[t] = (tc[t] || 0) + 1));
+    const topTheme = THEMES.filter(t => t.id !== "dom").map(t => [t, tc[t.id] || 0]).sort((a, b) => b[1] - a[1])[0];
+    const reporting = new Set(week.map(i => i.source)).size;
+    const fetchedOk = (DATA.fetched || []).length;
+    $("#strip").innerHTML = `
+      <div class="tile"><div class="eyebrow">${t("tile_week", "Foreign-affairs items, 7 days")}</div><div class="val">${week.length}</div><div class="note">${t("tile_shown", "{n} shown with current filters", { n: items.length })}</div></div>
+      <div class="tile"><div class="eyebrow">${t("tile_actor", "Most-cited external actor")}</div><div class="val" style="font-size:22px;margin-top:8px">${topActor ? esc(an_(ACTORS.find(x => x[0] === topActor[0]) || [topActor[0]])) : "—"}</div><div class="note">${topActor ? t("tile_actor_n", "{n} items this week", { n: topActor[1] }) : t("tile_actor_none", "No actor tagged this week")}</div></div>
+      <div class="tile"><div class="eyebrow">${t("tile_theme", "Leading theme")}</div><div class="val" style="font-size:22px;margin-top:8px">${topTheme ? esc(topTheme[0].name) : "—"}</div><div class="note">${topTheme ? t("tile_actor_n", "{n} items this week", { n: topTheme[1] }) : ""}</div></div>
+      <div class="tile"><div class="eyebrow">${t("tile_sources", "Sources reporting")}</div><div class="val">${reporting}<small>${t("tile_sources_of", "of {n} feeds, past 7 days", { n: fetchedOk })}</small></div><div class="note">${t("tile_manual", "{n} more monitored by hand", { n: Object.values(SOURCES).filter(s => !s.feed).length })}</div></div>`;
+  }
+
+  // --- Render: charts ------------------------------------------------------------------------------
+  function tipFor(chart) {
+    let tip = chart.querySelector(".tip");
+    if (!tip) { tip = document.createElement("div"); tip.className = "tip"; chart.appendChild(tip); }
+    return tip;
+  }
+  function bindHover(chart, svg) {
+    const tip = tipFor(chart);
+    svg.querySelectorAll("[data-tip]").forEach(el => {
+      el.addEventListener("mousemove", e => {
+        const r = chart.getBoundingClientRect();
+        tip.textContent = el.dataset.tip; tip.style.left = (e.clientX - r.left) + "px"; tip.style.top = (e.clientY - r.top) + "px"; tip.classList.add("on");
+      });
+      el.addEventListener("mouseleave", () => tip.classList.remove("on"));
+    });
+  }
+  function renderThemeChart(items) {
+    const chart = $("#chart-themes");
+    chart.querySelector("svg")?.remove();
+    const rows = THEMES.filter(t => t.id !== "dom" || state.domestic).map(t => ({ t, n: items.filter(i => i.themes.includes(t.id)).length }));
+    const max = Math.max(1, ...rows.map(r => r.n));
+    const W = LANG === "my" ? 360 : 320, rowH = 26, left = 4, labelW = LANG === "my" ? 180 : 140, right = 30, H = rows.length * rowH + 6;
+    const bw = W - left - labelW - right;
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Items by theme">`;
+    rows.forEach((r, i) => {
+      const y = i * rowH + 4, w = Math.max(r.n ? 4 : 0, (r.n / max) * bw);
+      s += `<text x="${left}" y="${y + 13}">${esc(r.t.short)}</text>`;
+      s += `<rect class="hit" data-tip="${esc(r.t.name)}: ${r.n}" x="${left + labelW}" y="${y}" width="${bw + right}" height="${rowH - 6}"></rect>`;
+      s += `<rect class="bar" x="${left + labelW}" y="${y + 3}" width="${w}" height="${rowH - 12}" fill="${r.t.col}" pointer-events="none"></rect>`;
+      s += `<text class="val-lbl" x="${left + labelW + w + 6}" y="${y + 13}">${r.n}</text>`;
+    });
+    s += `<line class="base" x1="${left + labelW}" y1="0" x2="${left + labelW}" y2="${H}"></line></svg>`;
+    chart.insertAdjacentHTML("beforeend", s);
+    bindHover(chart, chart.querySelector("svg"));
+  }
+  function renderDayChart() {
+    const chart = $("#chart-days");
+    chart.querySelector("svg")?.remove();
+    const days = []; const now = new Date();
+    for (let i = 13; i >= 0; i--) { const d = new Date(now.getTime() - i * 864e5); days.push({ key: dayKey(d), d, fa: 0, dom: 0 }); }
+    const idx = Object.fromEntries(days.map((d, i) => [d.key, i]));
+    DATA.items.forEach(it => { if (!it.ts) return; const k = dayKey(new Date(it.ts)); if (k in idx) { (it.themes.length === 1 && it.themes[0] === "dom") ? days[idx[k]].dom++ : days[idx[k]].fa++; } });
+    const max = Math.max(1, ...days.map(d => d.fa + (state.domestic ? d.dom : 0)));
+    const W = 320, H = 120, top = 8, bottom = 22, left = 22, right = 6;
+    const ph = H - top - bottom, pw = W - left - right, colW = pw / days.length, bw = Math.max(6, colW - 4);
+    const yOf = v => top + ph - (v / max) * ph;
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Items per day">`;
+    [0, Math.ceil(max / 2), max].forEach(v => { s += `<line class="grid" x1="${left}" x2="${W - right}" y1="${yOf(v)}" y2="${yOf(v)}"></line><text x="${left - 5}" y="${yOf(v) + 4}" text-anchor="end">${v}</text>`; });
+    days.forEach((d, i) => {
+      const x = left + i * colW + (colW - bw) / 2;
+      const total = d.fa + (state.domestic ? d.dom : 0);
+      const label = `${fmtDayShort.format(d.d)}: ${d.fa} ${LANG === "my" ? "နိုင်ငံတကာဆက်ဆံရေး" : "foreign-affairs"}${state.domestic ? `, ${d.dom} ${LANG === "my" ? "ပြည်တွင်း" : "domestic"}` : ""}`;
+      s += `<rect class="hit" data-tip="${esc(label)}" x="${left + i * colW}" y="${top}" width="${colW}" height="${ph}"></rect>`;
+      if (state.domestic && d.dom) s += `<rect class="bar" x="${x}" y="${yOf(total)}" width="${bw}" height="${Math.max(0, yOf(d.fa) - yOf(total) - (d.fa ? 2 : 0))}" fill="var(--t5)" pointer-events="none"></rect>`;
+      if (d.fa) s += `<rect class="bar" x="${x}" y="${yOf(d.fa)}" width="${bw}" height="${ph - (yOf(d.fa) - top)}" fill="var(--accent)" pointer-events="none"></rect>`;
+      if (i % 3 === 1) s += `<text x="${left + i * colW + colW / 2}" y="${H - 6}" text-anchor="middle">${fmtDayShort.format(d.d)}</text>`;
+    });
+    s += `<line class="base" x1="${left}" x2="${W - right}" y1="${top + ph}" y2="${top + ph}"></line></svg>`;
+    chart.insertAdjacentHTML("beforeend", s);
+    bindHover(chart, chart.querySelector("svg"));
+  }
+
+  // --- Render: wire ----------------------------------------------------------------------------------
+  function renderWire(items) {
+    const wire = $("#wire");
+    $("#count").textContent = LANG === "my" ? t("items", "{n} items", { n: items.length }) : `${items.length} item${items.length === 1 ? "" : "s"}`;
+    if (!items.length) {
+      wire.innerHTML = `<div class="empty">${t("nomatch", "<b>Nothing matches these filters.</b> Widen the time range, clear a theme or actor, or switch on domestic conflict reporting.")}</div>`;
+      return;
+    }
+    const groups = new Map();
+    items.forEach(it => { const k = it.ts ? dayKey(new Date(it.ts)) : "undated"; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(it); });
+    let html = "";
+    for (const [k, list] of groups) {
+      const label = k === "undated" ? t("day_undated", "Undated") : fmtDay.format(new Date(list[0].ts));
+      html += `<div class="day"><h3>${esc(label)}</h3>`;
+      list.forEach(it => {
+        const src = SOURCES[it.source] || { name: it.source, type: "" };
+        const main = THEMES.find(t => t.id === it.themes[0]);
+        const tags = it.themes.map(id => THEMES.find(t => t.id === id)?.name).filter(Boolean);
+        html += `<article class="item" style="--tcol:${main?.col || "var(--t5)"}">
+          <div class="bar"></div>
+          <div style="min-width:0">
+            <div class="meta"><span class="src">${esc(src.name)}</span><span class="mono">${it.ts ? fmtTime.format(new Date(it.ts)) : ""}</span>${tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+            <div class="title"><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+            ${it.summary ? `<div class="sum">${esc(it.summary)}</div>` : ""}
+            ${it.actors.length ? `<div class="actors">${it.actors.map(a => `<span>${esc(an_(ACTORS.find(x => x[0] === a)))}</span>`).join("")}</div>` : ""}
+          </div></article>`;
+      });
+      html += `</div>`;
+    }
+    wire.innerHTML = html;
+  }
+
+  // --- Render: directory ---------------------------------------------------------------------------------
+  function renderDirectory() {
+    const counts = {}; DATA.items.forEach(it => counts[it.source] = (counts[it.source] || 0) + 1);
+    const fetched = Object.values(SOURCES).filter(s => s.feed);
+    const manual = Object.values(SOURCES).filter(s => !s.feed);
+    const li = s => `<li><div class="row"><a href="${esc(s.home)}" target="_blank" rel="noopener">${esc(s.name)}</a><span class="kind">${esc(s.type)}</span></div><div class="about">${esc(s.about)}${s.feed ? ` <span class="cnt">· ${LANG === "my" ? t("items_loaded", "{n} items loaded", { n: counts[s.id] || 0 }) : `${counts[s.id] || 0} item${counts[s.id] === 1 ? "" : "s"} loaded`}</span>` : ""}</div></li>`;
+    $("#dir-fetched").innerHTML = fetched.map(li).join("");
+    $("#dir-manual").innerHTML = manual.map(li).join("");
+    const sel = $("#source-sel");
+    fetched.forEach(s => { const o = document.createElement("option"); o.value = s.id; o.textContent = s.name; sel.appendChild(o); });
+    $("#foot-src").textContent = t("foot_src", "{a} feeds fetched · {b} outlets linked", { a: fetched.length, b: manual.length });
+  }
+
+  function update() {
+    try { localStorage.setItem("srfam-filters", JSON.stringify({ days: state.days, domestic: state.domestic })); } catch (e) { /* ignore */ }
+    const items = visible();
+    renderChips(); renderStrip(items); renderThemeChart(items); renderDayChart(); renderWire(items);
+  }
+
+  // --- Since 2021: analysis tab ------------------------------------------------------------------------
+  const WHO = { SAC: { name: "Junta / SAC", col: "var(--t1)" }, NUG: { name: "NUG", col: "var(--t3)" }, INTL: { name: "International", col: "var(--t2)" } };
+  const KINDS = { visit: "Visit", meeting: "Meeting", multilateral: "Summit / UN", recognition: "Recognition", sanction: "Sanctions", legal: "Courts", statement: "Statement", aid: "Humanitarian", arms: "Arms", election: "Election", conflict: "Conflict" };
+  const an = { who: new Set(), kinds: new Set(), q: "" };
+  let DIP = null;
+  const fmtEvt = d => { const [y, m, day] = d.split("-"); const M = (LANG === "my" ? ["ဇန်","ဖေ","မတ်","ဧပြီ","မေ","ဇွန်","ဇူလိုင်","ဩဂုတ်","စက်","အောက်","နိုဝင်","ဒီဇင်"] : ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"])[+m - 1]; return LANG === "my" ? (day ? `${y} ${M} ${+day}` : `${y} ${M}`) : (day ? `${+day} ${M} ${y}` : `${M} ${y}`); };
+
+  function renderHalfYear() {
+    const chart = $("#chart-halfyear");
+    chart.querySelector("svg")?.remove();
+    const buckets = [];
+    for (let y = 2021; y <= 2026; y++) for (const h of [1, 2]) buckets.push({ key: `${y}H${h}`, label: `H${h} ${y}`, sac: 0, nug: 0, law: 0 });
+    const idx = Object.fromEntries(buckets.map((b, i) => [b.key, i]));
+    DIP.events.forEach(e => {
+      const y = +e.d.slice(0, 4), m = +e.d.slice(5, 7) || 1, k = `${y}H${m <= 6 ? 1 : 2}`;
+      const b = buckets[idx[k]]; if (!b) return;
+      if (e.who === "SAC" && ["visit", "meeting", "multilateral"].includes(e.k)) b.sac++;
+      if (e.who === "NUG" && ["meeting", "recognition"].includes(e.k)) b.nug++;
+      if (["sanction", "legal"].includes(e.k)) b.law++;
+    });
+    const max = Math.max(1, ...buckets.map(b => Math.max(b.sac, b.nug, b.law)));
+    const W = 720, H = 170, top = 10, bottom = 26, left = 24, right = 6;
+    const ph = H - top - bottom, pw = W - left - right, gw = pw / buckets.length, bw = Math.max(5, (gw - 10) / 3);
+    const yOf = v => top + ph - (v / max) * ph;
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Logged diplomatic activity by half-year">`;
+    for (let v = 0; v <= max; v += Math.max(1, Math.ceil(max / 4))) svg += `<line class="grid" x1="${left}" x2="${W - right}" y1="${yOf(v)}" y2="${yOf(v)}"></line><text x="${left - 5}" y="${yOf(v) + 4}" text-anchor="end">${v}</text>`;
+    buckets.forEach((b, i) => {
+      const x0 = left + i * gw + 5;
+      const series = [["sac", "var(--t1)", "Junta engagements"], ["nug", "var(--t3)", "NUG engagements"], ["law", "var(--t2)", "Sanctions and legal"]];
+      svg += `<rect class="hit" data-tip="${b.label}: ${b.sac} ${LANG === "my" ? "စစ်အုပ်စု" : "junta"} · ${b.nug} NUG · ${b.law} ${LANG === "my" ? "ပိတ်ဆို့/တရားရေး" : "sanctions/legal"}" x="${left + i * gw}" y="${top}" width="${gw}" height="${ph}"></rect>`;
+      series.forEach(([key, col], j) => {
+        const v = b[key]; if (!v) return;
+        svg += `<rect class="bar" x="${x0 + j * bw}" y="${yOf(v)}" width="${bw - 1}" height="${ph - (yOf(v) - top)}" fill="${col}" pointer-events="none"></rect>`;
+      });
+      svg += `<text x="${left + i * gw + gw / 2}" y="${H - 8}" text-anchor="middle">${b.label}</text>`;
+    });
+    svg += `<line class="base" x1="${left}" x2="${W - right}" y1="${top + ph}" y2="${top + ph}"></line></svg>`;
+    chart.insertAdjacentHTML("beforeend", svg);
+    bindHover(chart, chart.querySelector("svg"));
+  }
+  function lvl(n, col) { return `<span class="lvl" style="--c:${col}">${[1, 2, 3].map(i => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span><small>${((LANG === "my" && MY?.ui?.lv) || ["none", "informal", "official", "leader"])[n]}</small>`; }
+  function renderMatrix() {
+    const rows = [...DIP.positions].sort((a, b) => (b.sac - a.sac) || (a.nug - b.nug) || a.c.localeCompare(b.c, LOC()));
+    $("#matrix tbody").innerHTML = rows.map(r => `<tr>
+      <td class="c">${esc(r.c)}</td>
+      <td>${lvl(r.sac, "var(--t1)")}</td>
+      <td>${lvl(r.nug, "var(--t3)")}</td>
+      <td>${r.sanc ? `<span class="yes">${t("yes", "Yes")}</span>` : '<span class="no">—</span>'}</td>
+      <td>${r.arms ? `<span class="yes">${t("supplier", "Supplier")}</span>` : '<span class="no">—</span>'}</td>
+      <td><span class="trendtag">${esc((LANG === "my" && MY?.trendtags?.[r.trend]) || r.trend)}</span></td>
+      <td class="pos">${esc(r.pos)}</td></tr>`).join("");
+  }
+  function renderLogChips() {
+    const wc = $("#who-chips"); wc.querySelectorAll(".chip").forEach(c => c.remove());
+    Object.entries(WHO).forEach(([id, w]) => {
+      const n = DIP.events.filter(e => e.who === id).length;
+      const b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.setAttribute("aria-pressed", an.who.has(id)); b.style.setProperty("--dot", w.col);
+      b.innerHTML = `<span class="dot"></span>${esc(w.name)} <span class="n">${n}</span>`;
+      b.onclick = () => { an.who.has(id) ? an.who.delete(id) : an.who.add(id); renderLog(); }; wc.appendChild(b);
+    });
+    const kc = $("#kind-chips"); kc.querySelectorAll(".chip").forEach(c => c.remove());
+    Object.entries(KINDS).forEach(([id, name]) => {
+      const n = DIP.events.filter(e => e.k === id).length; if (!n) return;
+      const b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.setAttribute("aria-pressed", an.kinds.has(id));
+      b.innerHTML = `${esc(name)} <span class="n">${n}</span>`;
+      b.onclick = () => { an.kinds.has(id) ? an.kinds.delete(id) : an.kinds.add(id); renderLog(); }; kc.appendChild(b);
+    });
+  }
+  function renderLog() {
+    renderLogChips();
+    const q = an.q.trim().toLowerCase();
+    const items = DIP.events.filter(e => (!an.who.size || an.who.has(e.who)) && (!an.kinds.size || an.kinds.has(e.k)) && (!q || (e.t + " " + e.n + " " + e.cp.join(" ") + " " + e.s).toLowerCase().includes(q)));
+    $("#log-count").textContent = LANG === "my" ? t("log_count", "{n} / {t}", { n: items.length, t: DIP.events.length }) : `${items.length} of ${DIP.events.length} entries`;
+    const byYear = new Map();
+    [...items].reverse().forEach(e => { const y = e.d.slice(0, 4); if (!byYear.has(y)) byYear.set(y, []); byYear.get(y).push(e); });
+    let html = "";
+    for (const [y, list] of byYear) {
+      html += `<div class="year"><h3>${y} <small>${LANG === "my" ? t("entries", "{n}", { n: list.length }) : `${list.length} entr${list.length === 1 ? "y" : "ies"}`}</small></h3>`;
+      list.forEach(e => {
+        const w = WHO[e.who];
+        html += `<div class="evt" style="--c:${w.col}"><div class="d">${fmtEvt(e.d)}</div><div class="bar"></div><div style="min-width:0">
+          <div class="t">${esc(e.t)}</div>${e.n ? `<div class="n">${esc(e.n)}</div>` : ""}
+          <div class="m"><span class="who">${esc(w.name)}</span><span class="k">${esc(KINDS[e.k] || e.k)}</span>${e.cp.map(c => `<span class="cp">${esc(c)}</span>`).join("")}${e.s ? `<span class="s">${t("source", "Source: ")}${esc(e.s)}</span>` : ""}</div></div></div>`;
+      });
+      html += `</div>`;
+    }
+    $("#log").innerHTML = html || `<div class="empty">${t("log_none", "<b>No entries match.</b> Clear a filter or the search box.")}</div>`;
+  }
+
+  // --- Maps --------------------------------------------------------------------------------------------
+  const hasD3 = () => typeof d3 !== "undefined" && typeof topojson !== "undefined";
+  let WORLD = null, ASIA = null;
+  const STANCE_COL = { junta: "var(--t2)", hedge: "var(--t4)", distance: "var(--t3)", sanction: "var(--t1)" };
+  function stanceOf(name) { for (const [k, list] of Object.entries(DIP.geo.stance)) if (list.includes(name)) return k; return null; }
+  function mapTip(card) { let t = card.querySelector(".tip"); if (!t) { t = document.createElement("div"); t.className = "tip"; card.appendChild(t); } return t; }
+  function attachTips(card, sel) {
+    const tip = mapTip(card);
+    sel.on("mousemove", (ev, d) => { const r = card.getBoundingClientRect(); tip.textContent = typeof d === "string" ? d : d.tip || ""; tip.style.left = (ev.clientX - r.left) + "px"; tip.style.top = (ev.clientY - r.top) + "px"; tip.classList.add("on"); })
+       .on("mouseleave", () => tip.classList.remove("on"));
+  }
+  function noMap(el, why) { el.innerHTML = `<div class="empty">${esc(why)}</div>`; }
+
+  // Story 01 — travel
+  let travelMode = "trips";
+  function renderTravel() {
+    const el = $("#map-travel"); el.innerHTML = "";
+    if (!hasD3() || !WORLD) return noMap(el, "Map library unavailable; the trips are listed on the right.");
+    const W = 760, H = 380;
+    const proj = d3.geoNaturalEarth1().rotate([-85, 0]).fitExtent([[6, 6], [W - 6, H - 6]], { type: "Polygon", coordinates: [[[18, -14], [18, 70], [150, 70], [150, -14], [18, -14]]] });
+    const path = d3.geoPath(proj);
+    const OFF = { "Minsk": [-9, -2, "end"], "Moscow": [9, -4, "start"], "Vladivostok": [9, -4, "start"], "Tianjin & Beijing": [9, 12, "start"], "Kunming": [9, 12, "start"], "Bangkok": [9, 10, "start"], "Vientiane": [9, -4, "start"], "Phnom Penh": [9, 10, "start"], "Kuala Lumpur": [9, 4, "start"], "Beijing": [9, -4, "start"] };
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", "Map of the junta chief's foreign trips");
+    svg.append("clipPath").attr("id", "clip-travel").append("rect").attr("width", W).attr("height", H);
+    svg.append("path").attr("class", "graticule").attr("clip-path", "url(#clip-travel)").attr("d", path(d3.geoGraticule10()));
+    const countries = topojson.feature(WORLD, WORLD.objects.countries).features;
+    svg.append("g").attr("clip-path", "url(#clip-travel)").selectAll("path").data(countries).join("path").attr("class", d => "land" + (d.properties.name === "Myanmar" ? " mm" : "")).attr("d", path);
+    const home = DIP.geo.capital.ll;
+    const rows = travelMode === "trips" ? DIP.geo.trips.map(t => ({ ll: t.ll, city: t.city, tip: `${fmtEvt(t.d)} · ${t.city}: ${t.what}` })) : DIP.geo.visitors.map(v => ({ ll: v.ll, city: v.from, tip: `${fmtEvt(v.d)} · ${v.who}, from ${v.from}` }));
+    const byCity = d3.rollups(rows, v => v, d => d.city);
+    const cls = travelMode === "trips" ? "" : " v";
+    svg.append("g").selectAll("path").data(rows).join("path").attr("class", "arc" + cls)
+      .attr("d", d => path({ type: "LineString", coordinates: travelMode === "trips" ? [home, d.ll] : [d.ll, home] }))
+      .attr("stroke-dasharray", travelMode === "trips" ? null : "4 3");
+    const g = svg.append("g").selectAll("g").data(byCity).join("g");
+    g.append("circle").attr("class", "node" + cls).attr("r", d => 4 + Math.sqrt(d[1].length) * 2.2).attr("cx", d => proj(d[1][0].ll)[0]).attr("cy", d => proj(d[1][0].ll)[1])
+      .datum(d => ({ tip: `${d[0]}: ${d[1].length} ${LANG === "my" ? (travelMode === "trips" ? "ကြိမ်" : "ကြိမ်") : (travelMode === "trips" ? "trip" : "visit") + (d[1].length > 1 ? "s" : "")} — ` + d[1].map(x => x.tip.split(" · ")[0]).join(", ") }));
+    g.append("text").attr("x", d => proj(d[1][0].ll)[0] + (OFF[d[0]] || [9, 4])[0]).attr("y", d => proj(d[1][0].ll)[1] + (OFF[d[0]] || [9, 4])[1]).attr("text-anchor", d => (OFF[d[0]] || [0, 0, "start"])[2]).text(d => `${d[0]}${d[1].length > 1 ? " ×" + d[1].length : ""}`);
+    svg.append("circle").attr("class", "node home").attr("r", 5).attr("cx", proj(home)[0]).attr("cy", proj(home)[1]);
+    svg.append("text").attr("class", "big").attr("x", proj(home)[0] - 8).attr("y", proj(home)[1] + 14).attr("text-anchor", "end").text(DIP.geo.capital.name);
+    attachTips(el.closest(".map-card"), g.select("circle"));
+    $("#travel-note").textContent = travelMode === "trips" ? t("trips_note", "{n} trips abroad to {c} cities in five and a half years", { n: DIP.geo.trips.length, c: byCity.length }) : t("visitors_note", "{n} senior visitors since the coup", { n: DIP.geo.visitors.length });
+    // side
+    const side = $("#travel-side");
+    if (travelMode === "trips") {
+      const perYear = d3.rollups(DIP.geo.trips, v => v.length, t => t.d.slice(0, 4)).sort();
+      side.innerHTML = `<h4>${t("trips_h", "Trips abroad by year")}</h4>` + perYear.map(([y, n]) => `<div class="fact"><div class="k">${n}<small>${y}</small></div><div class="v">${DIP.geo.trips.filter(t => t.d.startsWith(y)).map(t => `<b>${esc(t.city)}</b> — ${esc(t.what)}`).join("<br>")}</div></div>`).join("") +
+        `<p style="margin-top:10px">${t("trips_p", "Russia hosted him four times before any Chinese leader would receive him in person. Bangkok in April 2025 was his first summit in an ASEAN capital since Jakarta in 2021.")}</p>`;
+    } else {
+      side.innerHTML = `<h4>${t("visitors_h", "Who came to Naypyitaw")}</h4>` + DIP.geo.visitors.map(v => `<div class="fact"><div class="k" style="font-size:14px;padding-top:3px">${esc(fmtEvt(v.d))}</div><div class="v"><b>${esc(v.who)}</b><br>${esc(t("from", "from {c}", { c: v.from }))}</div></div>`).join("") +
+        `<p style="margin-top:10px">${t("visitors_p", "Only one head of government (Hun Sen) and two foreign ministers (Lavrov, Wang Yi) have made the trip; everyone else came as an ASEAN envoy.")}</p>`;
+    }
+  }
+
+  // Story 02 — world stance / NUG network
+  let netMode = "stance";
+  function renderWorld() {
+    const el = $("#map-world"); el.innerHTML = "";
+    if (!hasD3() || !WORLD) return noMap(el, "Map library unavailable; see the matrix below.");
+    const W = 760, H = 380;
+    const proj = d3.geoNaturalEarth1().rotate([-30, 0]).fitExtent([[6, 6], [W - 6, H - 6]], { type: "Sphere" });
+    const path = d3.geoPath(proj);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", netMode === "stance" ? "World map of positions on Myanmar" : "Map of the NUG's external network");
+    svg.append("path").attr("class", "graticule").attr("d", path(d3.geoGraticule10()));
+    const countries = topojson.feature(WORLD, WORLD.objects.countries).features;
+    const posByName = Object.fromEntries(DIP.positions.map(p => [(p.c_en || p.c) === "United States" ? "United States of America" : (p.c_en || p.c), p]));
+    const land = svg.append("g").selectAll("path").data(countries).join("path").attr("class", d => "land" + (d.properties.name === "Myanmar" ? " mm" : "")).attr("d", path);
+    if (netMode === "stance") {
+      land.filter(d => stanceOf(d.properties.name)).style("fill", d => STANCE_COL[stanceOf(d.properties.name)]).style("fill-opacity", .85)
+        .datum(d => { const st = stanceOf(d.properties.name), p = posByName[d.properties.name]; return { tip: `${cn(d.properties.name === "United States of America" ? "United States" : d.properties.name)}: ${DIP.geo.stance_labels[st].split(" (")[0]}${p ? " — " + p.pos.split(/[.။] /)[0] + (LANG === "my" ? "။" : ".") : ""}` }; });
+      attachTips(el.closest(".map-card"), land.filter(d => d.tip));
+      $("#world-legend").innerHTML = Object.entries(DIP.geo.stance_labels).map(([k, l]) => `<span><i class="sw" style="--c:${STANCE_COL[k]}"></i>${esc(l)}</span>`).join("") + `<span><i class="sw" style="--c:var(--map-land)"></i>${t("leg_none", "No significant position logged")}</span>`;
+    } else {
+      const home = DIP.geo.capital.ll;
+      const pts = DIP.geo.nug.map(n => ({ ...n, tip: `${n.city} — ${n.what}` }));
+      svg.append("g").selectAll("path").data(pts).join("path").attr("class", "arc").style("stroke", "var(--t3)").style("opacity", .5).attr("stroke-dasharray", d => d.type === "office" ? null : "3 3")
+        .attr("d", d => path({ type: "LineString", coordinates: [home, d.ll] }));
+      const g = svg.append("g").selectAll("g").data(pts).join("g");
+      g.append("circle").attr("class", d => "node " + d.type).attr("r", d => d.type === "office" ? 5.5 : 4.5).attr("cx", d => proj(d.ll)[0]).attr("cy", d => proj(d.ll)[1]);
+      g.append("text").attr("x", d => proj(d.ll)[0] + 8).attr("y", d => proj(d.ll)[1] + (d.city === "New York" ? 12 : d.city === "Brussels" ? 12 : d.city === "Paris" ? 14 : 4)).text(d => d.city);
+      svg.append("circle").attr("class", "node home").attr("r", 5).attr("cx", proj(home)[0]).attr("cy", proj(home)[1]);
+      attachTips(el.closest(".map-card"), g.select("circle"));
+      $("#world-legend").innerHTML = `<span><i class="sw" style="--c:var(--t3)"></i>${t("leg_office", "Representative office (reported)")}</span><span><i class="sw" style="--c:var(--panel);outline:2px solid var(--t3);outline-offset:-2px"></i>${t("leg_engage", "Political engagement without an office")}</span><span><i class="sw" style="--c:var(--accent)"></i>${t("leg_npt", "Naypyitaw (seat of the junta; the NUG works from exile and liberated areas)")}</span>`;
+    }
+    const counts = Object.fromEntries(Object.entries(DIP.geo.stance).map(([k, v]) => [k, v.length]));
+    $("#networks-side").innerHTML = `<h4>${t("read_map", "Read the map")}</h4>
+      <div class="fact"><div class="k">${counts.sanction}<small>${t("states", "states")}</small></div><div class="v">${t("rm1", "sanction the junta and back the NUG politically (US, UK, Canada, Australia and the EU-27). <b>None recognises the NUG as a government.</b>")}</div></div>
+      <div class="fact"><div class="k">${counts.hedge}<small>${t("states", "states")}</small></div><div class="v">${t("rm2", "engage the junta but hedge: China, India, Thailand, Japan, Malaysia and most of South and Southeast Asia keep some contact with the NUG or with EROs.")}</div></div>
+      <div class="fact"><div class="k">${counts.junta}<small>${t("states", "states")}</small></div><div class="v">${t("rm3", "deal with the junta alone; Russia and Belarus also arm it.")}</div></div>
+      <div class="fact"><div class="k">${DIP.geo.nug.filter(n => n.type === "office").length}<small>${t("offices", "offices")}</small></div><div class="v">${t("rm4", "form the NUG's reported representative network, all in sanctioning or arm's-length states, none in Myanmar's neighbourhood.")}</div></div>
+      <p style="margin-top:10px">${esc(DIP.trends[2].p)}</p>`;
+  }
+
+  // Story 04 — border
+  function renderBorder() {
+    const el = $("#map-border"); el.innerHTML = "";
+    const list = $("#border-list");
+    const SCOL = ["var(--s0)", "var(--s1)", "var(--s2)", "var(--s3)"], SINK = ["#fff", "var(--s1-ink)", "#fff", "#fff"];
+    const SLAB = (LANG === "my" && MY?.geo?.stability_labels) || DIP.geo.stability_labels || [];
+    const sname = l => (SLAB[l] || "").split(/[:：]/)[0];
+    list.innerHTML = DIP.geo.border.map(b => `<li data-n="${b.n}" style="--pc:${SCOL[b.s ?? 1]};--pink:${SINK[b.s ?? 1]}"><span class="num">${b.n}</span><span><b>${esc(b.name)}<span class="stab">${esc(sname(b.s ?? 1))}</span></b>${esc(b.what)}</span></li>`).join("");
+    $("#stab-legend").innerHTML = `<span style="color:var(--fg-3)">${t("stab_title", "Border stability, Sep 2026:")}</span>` + SLAB.map((l, i) => `<span><i style="--c:${SCOL[i]}"></i>${esc(l)}</span>`).join("");
+    if (!hasD3() || !ASIA) return noMap(el, "Map library unavailable; the places are listed on the right.");
+    const W = 620, H = 560;
+    const proj = d3.geoMercator().fitExtent([[10, 10], [W - 10, H - 10]], { type: "Polygon", coordinates: [[[89.5, 9.5], [89.5, 28.8], [105.5, 28.8], [105.5, 9.5], [89.5, 9.5]]] });
+    const path = d3.geoPath(proj);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", "Myanmar and its borders with numbered places");
+    const countries = topojson.feature(ASIA, ASIA.objects.countries).features;
+    svg.append("g").selectAll("path").data(countries).join("path").attr("class", d => "land" + (d.properties.name === "Myanmar" ? " mm" : "")).attr("d", path);
+    const labels = [["CHINA", [100.5, 26.2]], ["INDIA", [92.4, 25.6]], ["BANGLADESH", [90.4, 23.9]], ["THAILAND", [101.2, 16.2]], ["LAOS", [103.0, 19.9]], ["Bay of Bengal", [91.5, 16.0]], ["Andaman Sea", [96.6, 11.6]], ["MYANMAR", [95.4, 21.7]]].map(l => [l[0], l[1], (LANG === "my" && MY?.geo?.labels?.[l[0]]) || l[0]]);
+    svg.append("g").selectAll("text").data(labels).join("text").attr("class", d => d[0] === "MYANMAR" ? "big" : "").attr("x", d => proj(d[1])[0]).attr("y", d => proj(d[1])[1]).attr("text-anchor", "middle").style("letter-spacing", ".08em").style("font-size", d => d[0] === "MYANMAR" ? "14px" : "10.5px").style("font-style", d => /Sea|Bay/.test(d[0]) ? "italic" : null).text(d => d[2]);
+    const npt = proj(DIP.geo.capital.ll);
+    svg.append("circle").attr("class", "node home").attr("r", 4).attr("cx", npt[0]).attr("cy", npt[1]);
+    svg.append("text").attr("x", npt[0] + 7).attr("y", npt[1] + 4).text(DIP.geo.capital.name);
+    const pins = svg.append("g").selectAll("g").data(DIP.geo.border.map(b => ({ ...b, tip: `${b.n}. ${b.name} (${sname(b.s ?? 1)}): ${b.what}` }))).join("g").attr("class", "pin").attr("data-n", d => d.n).attr("style", d => `--pc:${SCOL[d.s ?? 1]};--pink:${SINK[d.s ?? 1]}`).attr("transform", d => `translate(${proj(d.ll)})`);
+    pins.append("circle").attr("class", "halo").attr("r", 16);
+    pins.append("circle").attr("r", 9);
+    pins.append("text").attr("y", 3.5).text(d => d.n);
+    attachTips(el.closest(".map-card"), pins);
+    const sync = (n, on) => { list.querySelectorAll("li").forEach(li => li.classList.toggle("on", on && li.dataset.n == n)); pins.classed("on", d => on && d.n == n); };
+    pins.on("mouseenter.sync", (e, d) => sync(d.n, true)).on("mouseleave.sync", () => sync(null, false));
+    list.querySelectorAll("li").forEach(li => { li.onmouseenter = () => sync(li.dataset.n, true); li.onmouseleave = () => sync(null, false); });
+  }
+
+  function renderStories() {
+    $("#lede-travel").textContent = DIP.trends[0].p;
+    $("#lede-networks").textContent = DIP.trends[1].p;
+    $("#lede-pressure").textContent = DIP.trends[4].p;
+    $("#lede-border").textContent = DIP.trends[5].p;
+    $("#pressure-side").innerHTML = `<h4>${t("bars_h", "What the bars say")}</h4><p>${esc(DIP.trends[3].p)}</p><p>${t("bars_p", "Counts are entries in the curated log below, so they show the shape of the period rather than a census of contacts.")}</p>`;
+    renderTravel(); renderWorld(); renderBorder();
+  }
+  function renderAnalysis() {
+    if (LANG === "my") $("#an-caveat").innerHTML = t("caveat_an", "", { d: fmtEvt(DIP.as_of) }); else $("#an-asof").textContent = fmtEvt(DIP.as_of);
+    renderStories(); renderHalfYear(); renderMatrix(); renderLog();
+  }
+  // --- Workshop tab -------------------------------------------------------------------------------------
+  let WK = null, pbSel = 0, PLAN = [];
+  try { PLAN = JSON.parse(localStorage.getItem("srfam-plan") || "[]"); } catch (e) { PLAN = []; }
+  function renderCalendar() {
+    $("#cal").innerHTML = WK.calendar.map(c => `<li><div class="w">${esc(c.when)}</div><div><b>${esc(c.what)} ${c.tbc ? `<span class="tbc">${t("tbc", "TBC")}</span>` : ""}</b><span class="why">${esc(c.why)}</span></div></li>`).join("");
+  }
+  function renderGloss() { $("#gloss").innerHTML = WK.glossary.map(g => `<dt>${esc(g.k)}</dt><dd>${esc(g.v)}</dd>`).join(""); }
+  function renderPlaybook() {
+    const chips = $("#pb-chips"); chips.innerHTML = WK.playbooks.map((p, i) => `<button type="button" class="chip" aria-pressed="${i === pbSel}" data-i="${i}">${esc(p.actor)}</button>`).join("");
+    chips.querySelectorAll(".chip").forEach(b => b.onclick = () => { pbSel = +b.dataset.i; renderPlaybook(); });
+    $("#pb-count").textContent = t("pb_count", "{n} actors", { n: WK.playbooks.length });
+    const p = WK.playbooks[pbSel];
+    $("#playbook").innerHTML = `<h3>${esc(p.actor)}</h3>
+      <div class="pb"><h4>${t("pb_wants", "What they want")}</h4><p>${esc(p.wants)}</p></div>
+      <div class="pb"><h4>${t("pb_fears", "What they fear")}</h4><p>${esc(p.fears)}</p></div>
+      <div class="pb"><h4>${t("pb_doors", "Doors")}</h4><ul>${p.doors.map(d => `<li>${esc(d)}</li>`).join("")}</ul></div>
+      <div class="pb"><h4>${t("pb_asks", "Possible asks")}</h4><ul>${p.asks.map(d => `<li>${esc(d)}</li>`).join("")}</ul></div>
+      <div class="pb moved"><h4>${t("pb_moved", "What has moved them")}</h4><p>${esc(p.moved)}</p></div>`;
+  }
+  function renderScenarios() {
+    $("#scen").innerHTML = WK.scenarios.map(sc => `<div class="sc"><h3>${esc(sc.t)}</h3><p>${esc(sc.p)}</p><h5>${t("scen_q", "Questions this raises")}</h5><ol>${sc.q.map(q => `<li>${esc(q)}</li>`).join("")}</ol></div>`).join("");
+  }
+  function renderCanvasForm() {
+    $("#canvas-form").innerHTML = WK.canvas.fields.map(f => `<label>${esc(f.label)}<small>${esc(f.hint)}</small>${["ask", "offer", "risk"].includes(f.id) ? `<textarea id="cv-${f.id}" name="${f.id}"></textarea>` : `<input id="cv-${f.id}" name="${f.id}" type="text">`}</label>`).join("");
+    $("#canvas-form").onsubmit = e => e.preventDefault();
+  }
+  function savePlan() { try { localStorage.setItem("srfam-plan", JSON.stringify(PLAN)); } catch (e) { /* ignore */ } }
+  function renderPlan() {
+    $("#plan-count").textContent = PLAN.length ? (LANG === "my" ? t("rows", "{n}", { n: PLAN.length }) : `${PLAN.length} row${PLAN.length === 1 ? "" : "s"}`) : "";
+    $("#plan").innerHTML = PLAN.map((r, i) => `<div class="plan-row"><div class="idx">${i + 1}</div><dl>${WK.canvas.fields.filter(f => r[f.id]).map(f => `<dt>${esc(f.label)}</dt><dd>${esc(r[f.id])}</dd>`).join("")}</dl><button type="button" class="rm" data-i="${i}">${t("remove", "remove")}</button></div>`).join("");
+    $("#plan").querySelectorAll(".rm").forEach(b => b.onclick = () => { PLAN.splice(+b.dataset.i, 1); savePlan(); renderPlan(); });
+  }
+  function planText() {
+    return PLAN.map((r, i) => `${i + 1}. ${WK.canvas.fields.filter(f => r[f.id]).map(f => `${f.label}: ${r[f.id]}`).join("\n   ")}`).join("\n\n");
+  }
+  function bindCanvas() {
+    $("#plan-add").onclick = () => {
+      const row = {}; WK.canvas.fields.forEach(f => row[f.id] = $("#cv-" + f.id).value.trim());
+      if (!row.actor && !row.ask) { $("#plan-msg").textContent = t("msg_need", "Name at least the actor or the ask."); return; }
+      PLAN.push(row); savePlan(); renderPlan(); WK.canvas.fields.forEach(f => $("#cv-" + f.id).value = ""); $("#plan-msg").textContent = t("msg_added", "Added."); $("#cv-actor").focus();
+    };
+    $("#plan-copy").onclick = async () => {
+      const text = planText(); if (!text) { $("#plan-msg").textContent = t("msg_empty", "Nothing to copy yet."); return; }
+      try { await navigator.clipboard.writeText(text); $("#plan-msg").textContent = t("msg_copied", "Copied. Paste it into your notes or a shared document."); }
+      catch (e) { const ta = document.createElement("textarea"); ta.value = text; ta.style.cssText = "width:100%;min-height:160px;margin-top:8px"; $("#plan").prepend(ta); ta.select(); $("#plan-msg").textContent = t("msg_select", "Select the text above and copy it."); }
+    };
+    $("#plan-clear").onclick = () => { if (!PLAN.length) return; PLAN = []; savePlan(); renderPlan(); $("#plan-msg").textContent = t("msg_cleared", "Plan cleared."); };
+  }
+
+  function renderFederalism() {
+    const F = WK.federalism; if (!F) return;
+    $("#fed-intro").textContent = F.intro;
+    $("#fed-table tbody").innerHTML = F.models.map(m => `<tr><td class="c">${esc(m.c)}</td><td>${esc(m.who)}</td><td>${esc(m.how)}</td><td class="lesson">${esc(m.lesson)}</td></tr>`).join("");
+    $("#fn-intro").textContent = F.now.intro;
+    $("#fn-can").innerHTML = F.now.can.map(x => `<li>${esc(x)}</li>`).join("");
+    $("#fn-avoid").innerHTML = F.now.avoid.map(x => `<li>${esc(x)}</li>`).join("");
+    $("#fn-charter").textContent = F.now.charter;
+  }
+  function renderWorkshop() { renderFederalism(); renderCalendar(); renderGloss(); renderPlaybook(); renderScenarios(); renderCanvasForm(); bindCanvas(); renderPlan(); }
+
+  function showTab(which) {
+    const tabs = { live: "#tab-live", since: "#tab-since", work: "#tab-work" };
+    Object.entries(tabs).forEach(([k, sel]) => { $(sel).hidden = k !== which; $("#tab-btn-" + k).setAttribute("aria-selected", k === which); });
+    if (which === "since" && DIP && !$("#log").children.length) renderAnalysis();
+    if (which === "work" && WK && !$("#cal").children.length) renderWorkshop();
+    try { history.replaceState(null, "", which === "live" ? "#live" : which === "since" ? "#since2021" : "#outlook"); } catch (e) { /* ignore */ }
+  }
+
+
+  // --- Boot ---------------------------------------------------------------------------------------------------
+  async function boot() {
+    if (LANG === "my") { try { MY = await fetch("data/i18n-my.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null); } catch (e) { MY = null; } if (!MY) LANG = "en"; }
+    applyStaticUI(); localiseRules();
+    $("#range-sel").value = String(state.days);
+    $("#domestic").checked = state.domestic;
+    $("#range-sel").onchange = e => { state.days = +e.target.value; update(); };
+    $("#source-sel").onchange = e => { state.source = e.target.value; update(); };
+    $("#domestic").onchange = e => { state.domestic = e.target.checked; if (!state.domestic) state.themes.delete("dom"); update(); };
+    $("#q").oninput = e => { state.q = e.target.value; update(); };
+    $("#tab-btn-live").onclick = () => showTab("live");
+    $("#tab-btn-since").onclick = () => showTab("since");
+    $("#tab-btn-work").onclick = () => showTab("work");
+    $("#log-q").oninput = e => { an.q = e.target.value; renderLog(); };
+    document.querySelectorAll("#travel-mode .chip").forEach(b => b.onclick = () => { travelMode = b.dataset.mode; document.querySelectorAll("#travel-mode .chip").forEach(c => c.setAttribute("aria-pressed", c === b)); renderTravel(); });
+    document.querySelectorAll("#net-mode .chip").forEach(b => b.onclick = () => { netMode = b.dataset.mode; document.querySelectorAll("#net-mode .chip").forEach(c => c.setAttribute("aria-pressed", c === b)); renderWorld(); });
+    const j = u => fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(new Error(u + " " + r.status)));
+    Promise.all([j("data/diplomacy.json"), j("data/world-110m.json").catch(() => null), j("data/asia-50m.json").catch(() => null), j("data/workshop.json").catch(() => null)]).then(([d, w, a, wk]) => {
+      DIP = d; WORLD = w; ASIA = a; WK = wk;
+      if (DIP) DIP.positions.forEach(p => p.c_en = p.c);
+      localiseData();
+      if (!$("#tab-since").hidden) renderAnalysis();
+      if (!$("#tab-work").hidden) renderWorkshop();
+    }).catch(err => { $("#log").innerHTML = `<div class="empty"><b>The analysis file could not be loaded.</b> (${esc(err.message)})</div>`; });
+    if (location.hash === "#since2021") showTab("since"); else if (location.hash === "#outlook" || location.hash === "#workshop") showTab("work"); else if (location.hash === "#burmese") { try { history.replaceState(null, "", "#live"); } catch (e) { /* ignore */ } }
+    try {
+      const [feed, src] = await Promise.all([
+        fetch("data/feed.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+        fetch("tools/sources.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      ]);
+      src.sources.forEach(s => SOURCES[s.id] = s);
+      if (LANG === "my" && MY) Object.values(SOURCES).forEach(src => { if (MY.sources[src.id]) src.about = MY.sources[src.id]; if (MY.source_names[src.id]) src.name = MY.source_names[src.id]; src.type = MY.source_types[src.type] || src.type; });
+      feed.items.forEach(it => { it.ts = it.date ? Date.parse(it.date) : null; Object.assign(it, classify(it)); });
+      DATA = feed;
+      $("#stamp").textContent = fmtStamp.format(new Date(feed.generated_at)) + " MMT";
+      renderDirectory();
+      update();
+    } catch (err) {
+      $("#wire").innerHTML = `<div class="empty">${t("feedfail", "<b>The feed file could not be loaded.</b> This usually means a refresh is in progress; reload in a minute.")} (${esc(err.message)})</div>`;
+      $("#stamp").textContent = "unavailable";
+    }
+  }
+  boot();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,551 @@
+{
+ "generated_at": "2026-10-01T05:12:22Z",
+ "fetched": [
+  {
+   "id": "aljazeera",
+   "items": 1
+  },
+  {
+   "id": "amnesty",
+   "items": 0
+  },
+  {
+   "id": "asean",
+   "items": 0
+  },
+  {
+   "id": "crisisgroup",
+   "items": 0
+  },
+  {
+   "id": "dvb",
+   "items": 13
+  },
+  {
+   "id": "frontier",
+   "items": 9
+  },
+  {
+   "id": "irrawaddy",
+   "items": 14
+  },
+  {
+   "id": "isp",
+   "items": 5
+  },
+  {
+   "id": "karen",
+   "items": 8
+  },
+  {
+   "id": "myanmarnow",
+   "items": 9
+  },
+  {
+   "id": "rfa",
+   "items": 1
+  },
+  {
+   "id": "shan",
+   "items": 2
+  }
+ ],
+ "items": [
+  {
+   "id": "406f487025",
+   "title": "KIA captures hill-top outpost as fighting resumes in Mongmit",
+   "link": "https://myanmar-now.org/en/news/kia-captures-hill-top-outpost-as-fighting-resumes-in-mongmit/",
+   "date": "2026-10-01T05:07:37Z",
+   "summary": "The ethnic armed group said it had seized a tactical hill base in Mongmit days after taking another regime outpost in its Bhamo battle front",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "8a8d23caac",
+   "title": "Trump says he discussed release of political prisoners with Xi",
+   "link": "https://ispmyanmar.com/trump-says-he-discussed-release-of-political-prisoners-with-xi/",
+   "date": "2026-10-01T00:00:00Z",
+   "summary": "Trump confirmed raising cases of political prisoners including Myanmar scholar Min Zin and Hong Kong's Jimmy Lai with President Xi; Washington has designated Min Zin as wrongfully detained.",
+   "source": "isp"
+  },
+  {
+   "id": "102c24b4df",
+   "title": "UN refugee agency concerned by Malaysia returns to Myanmar; Death toll in Rakhine State reaches 50",
+   "link": "https://english.dvb.no/un-refugee-agency-concerned-by-malaysia-returns-to-myanmar-death-toll-in-rakhine-state-reaches-50/",
+   "date": "2026-09-30T22:45:30Z",
+   "summary": "UNHCR stated its concern over Malaysia's return of 1,476 refugees to Burma due to the dire humanitarian conditions; Kyauktaw death toll reaches 50.",
+   "source": "dvb"
+  },
+  {
+   "id": "85f276ae66",
+   "title": "TIME Has Not Been Kind to Min Aung Hlaing",
+   "link": "https://www.irrawaddy.com/video/time-has-not-been-kind-to-min-aung-hlaing.html",
+   "date": "2026-09-30T13:00:16Z",
+   "summary": "This week our editors discuss Myanmar dictator Min Aung Hlaing's rookie error in thinking he could control how the wily old news magazine will portray him",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "9b5c6a33de",
+   "title": "Myanmar's Min Aung Hlaing to visit Malaysia following return of 1,500 refugees",
+   "link": "https://english.dvb.no/myanmars-min-aung-hlaing-to-visit-malaysia-following-deportation-of-1500-refugees/",
+   "date": "2026-09-30T12:29:38Z",
+   "summary": "Myanmar's regime leader Min Aung Hlaing is expected to visit Malaysia in October, state news agency Bernama reported, citing government spokesperson Fahmi Fadzil.",
+   "source": "dvb"
+  },
+  {
+   "id": "cdd12abb3f",
+   "title": "Dawei Flood Disaster Death Toll Hits 32 With Thousands Still Cut Off",
+   "link": "https://www.irrawaddy.com/news/burma/dawei-flood-disaster-death-toll-hits-32-with-thousands-still-cut-off.html",
+   "date": "2026-09-30T12:18:58Z",
+   "summary": "Resistance rescuers make grim discovery as they struggle to reach landslide-blocked villages along main highway in southern Myanmar.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "580059a697",
+   "title": "Regime's Massacre of Rakhine Civilians Draws Global Condemnation",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/regimes-massacre-of-rakhine-civilians-draws-global-condemnation.html",
+   "date": "2026-09-30T12:09:58Z",
+   "summary": "The UN, UK and rights groups have condemned the regime airstrike that killed 50 civilians at a crowded market in AA-controlled Kyauktaw.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "e13dbba25b",
+   "title": "NUG rejects regime data hack claims, accuses financial service providers of exposing donors",
+   "link": "https://english.dvb.no/nug-rejects-regime-data-hack-claims-accuses-financial-service-providers-of-exposing-donors/",
+   "date": "2026-09-30T10:57:40Z",
+   "summary": "The NUG has rejected regime media reports alleging that Naypyidaw authorities infiltrated its online fundraising portal to identify over 2,700 donors.",
+   "source": "dvb"
+  },
+  {
+   "id": "dee253d8bb",
+   "title": "Who Sustains Myanmar's Murderous Air Force?",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/who-sustains-myanmars-murderous-air-force.html",
+   "date": "2026-09-30T10:15:52Z",
+   "summary": "Kyauktaw massacre raises questions not only about the pilots and commanders but about the international networks that keep the regime's air war on civilians going.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "9ee5afa24b",
+   "title": "KIA Recaptures Regime Stronghold Controlling Northern Supply Route",
+   "link": "https://www.irrawaddy.com/news/war-against-the-junta/kia-recaptures-regime-stronghold-controlling-northern-supply-route.html",
+   "date": "2026-09-30T10:04:38Z",
+   "summary": "Seizure of hilltop base overlooking Mongmit deals blow to regime's Kachin offensive.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "75a2e6ab87",
+   "title": "Rescue efforts accelerate as death toll in Tanintharyi Region flooding rises to 32",
+   "link": "https://english.dvb.no/rescue-efforts-accelerate-as-death-toll-in-tanintharyi-region-flooding-rises-to-32/",
+   "date": "2026-09-30T09:17:35Z",
+   "summary": "Aid workers in Dawei, Launglon and Thayetchaung townships have been able to carry out search and rescue more effectively since the rain stopped; 32 bodies recovered.",
+   "source": "dvb"
+  },
+  {
+   "id": "857749c5c5",
+   "title": "KYAUKTAW BOMBING ENERGIZED THE RESISTANCE: The Sky Is No Longer Theirs",
+   "link": "https://english.shannews.org/archives/30295",
+   "date": "2026-09-30T09:07:27Z",
+   "summary": "For five years the sky over Myanmar was the military's fortress; the Kyauktaw bombing and the resistance response are changing that asymmetry.",
+   "source": "shan"
+  },
+  {
+   "id": "3de2ee0783",
+   "title": "SSPP troops shoot dead two TNLA soldiers in Kyaukme dispute",
+   "link": "https://myanmar-now.org/en/news/sspp-troops-shoot-dead-two-tnla-soldiers-in-kyaukme-dispute/",
+   "date": "2026-09-30T08:45:46Z",
+   "summary": "While the groups have entered into discussions to resolve the issue, families of the deceased soldiers call for more transparency and punishment for those responsible",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "543adcd876",
+   "title": "UN refugee agency concerned by Malaysia returns to Myanmar",
+   "link": "https://english.dvb.no/un-refugee-agency-concerned-by-malaysia-returns-to-myanmar/",
+   "date": "2026-09-30T08:44:18Z",
+   "summary": "UNHCR said it was concerned by Malaysia's return of more than 1,000 people to Myanmar because of the dire humanitarian conditions there.",
+   "source": "dvb"
+  },
+  {
+   "id": "78760ef0fb",
+   "title": "'Killing Civilians Will Never Crush the Rakhine Spirit': AA Responds to Kyauktaw Massacre",
+   "link": "https://www.irrawaddy.com/in-person/interview/killing-civilians-will-never-crush-the-rakhine-spirit-aa-responds-to-kyauktaw-massacre.html",
+   "date": "2026-09-30T08:38:17Z",
+   "summary": "The regime's bombing of a market in Kyauktaw, which killed 50 civilians, was a deliberate response to battlefield setbacks in Rakhine, an AA spokesman told The Irrawaddy.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "2d41adcb9c",
+   "title": "International condemnation mounts as death toll in Rakhine State reaches 50",
+   "link": "https://english.dvb.no/international-condemnation-mounts-as-death-toll-in-rakhine-state-reaches-50/",
+   "date": "2026-09-30T05:24:49Z",
+   "summary": "The remains of 22 people killed in the Sept. 28 Kyauktaw airstrikes were buried by the United League of Arakan as condemnation from governments and the UN grows.",
+   "source": "dvb"
+  },
+  {
+   "id": "b9dadd9426",
+   "title": "Belgian company faces legal action over Myanmar beer awards",
+   "link": "https://myanmar-now.org/en/news/belgian-company-faces-legal-action-over-myanmar-beer-awards/",
+   "date": "2026-09-30T04:39:55Z",
+   "summary": "While Monde Selection has cut all ties and revoked awards given to Myanmar military-owned alcohol companies, it is now facing an investigation over possible EU sanction breaches",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "106696d5b4",
+   "title": "Malaysia starts sending Myanmar migrants home",
+   "link": "https://www.frontiermyanmar.net/en/malaysia-starts-sending-myanmar-migrants-home/",
+   "date": "2026-09-30T02:16:10Z",
+   "summary": "Malaysia began sending back around 1,500 Myanmar nationals on Tuesday, the government confirmed, as it launched a scheme that rights groups say may endanger migrants by returning them to the war-torn country.",
+   "source": "frontier"
+  },
+  {
+   "id": "8a52be4171",
+   "title": "Thailand's government approves emergency funding after deadly floods that impacted millions",
+   "link": "https://english.dvb.no/thailands-government-approves-emergency-funding-after-deadly-floods-that-impacted-millions/",
+   "date": "2026-09-30T02:03:23Z",
+   "summary": "Thailand approved $122 million in emergency funds for flood victims after a deluge affecting more than 2.6 million people.",
+   "source": "dvb"
+  },
+  {
+   "id": "5db63802f6",
+   "title": "Malaysia begins Myanmar repatriations despite safety warnings by UN and rights groups",
+   "link": "https://english.dvb.no/malaysia-begins-myanmar-repatriations-despite-safety-warnings-by-un-and-rights-groups/",
+   "date": "2026-09-30T01:52:48Z",
+   "summary": "Malaysia began repatriating Myanmar nationals, including women and children, under a voluntary programme despite warnings from UNHCR and rights groups that conditions remain unsafe.",
+   "source": "dvb"
+  },
+  {
+   "id": "ce7ffd2394",
+   "title": "Myanmar regime arrests 21 over alleged donations to National Unity Government",
+   "link": "https://english.dvb.no/myanmar-regime-arrests-21-over-alleged-donations-to-national-unity-government/",
+   "date": "2026-09-30T01:33:27Z",
+   "summary": "Regime media reported the arrest of 21 individuals accused of transferring funds to an online platform supporting the NUG.",
+   "source": "dvb"
+  },
+  {
+   "id": "5eed507da3",
+   "title": "Myanmar regime destroys over 800 oil wells in Magway Region counteroffensive",
+   "link": "https://english.dvb.no/myanmar-regime-destroys-over-800-oil-wells-in-magway-region-counteroffensive/",
+   "date": "2026-09-30T01:30:37Z",
+   "summary": "Regime troops have destroyed 866 small-scale oil wells and refineries operated by residents in Pakokku and Myaing townships since Sept. 18.",
+   "source": "dvb"
+  },
+  {
+   "id": "43edfc9eab",
+   "title": "Overseas Remittances Become Lifeline for Myanmar Families Amid Regime Misrule",
+   "link": "https://www.irrawaddy.com/news/burma/overseas-remittances-become-lifeline-for-myanmar-families-amid-regime-misrule.html",
+   "date": "2026-09-29T13:36:47Z",
+   "summary": "As economic collapse and civil war fuel mass migration from Myanmar, overseas remittances have soared to a staggering $5.6 billion.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "b87861a6b8",
+   "title": "Regime Responds to Natural Disasters by Increasing Violence Against Civilians",
+   "link": "https://www.irrawaddy.com/opinion/editorial/regime-responds-to-natural-disasters-by-increasing-violence-against-civilians.html",
+   "date": "2026-09-29T11:58:38Z",
+   "summary": "The Min Aung Hlaing regime's latest atrocities expose the failure of regional engagement to curb its violence, even as civilians grapple with natural disasters.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "d9d44c47ca",
+   "title": "Kyauktaw market airstrike death toll reaches 49; Arakan Army vows retaliation",
+   "link": "https://myanmar-now.org/en/news/kyauktaw-market-airstrike-death-toll-reaches-49-arakan-army-vows-retaliation/",
+   "date": "2026-09-29T09:20:44Z",
+   "summary": "The incident was the deadliest aerial assault in Rakhine State since the start of the current conflict nearly three years ago",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "dac5a3ea76",
+   "title": "Thousands Remain Cut Off After Dawei Flood Disaster",
+   "link": "https://www.irrawaddy.com/news/burma/thousands-remain-cut-off-after-dawei-flood-disaster.html",
+   "date": "2026-09-29T08:15:42Z",
+   "summary": "Poor communications and landslides put many villages beyond the reach of ad-hoc rescue teams made up of young people and resistance fighters.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "504406047b",
+   "title": "Death toll rises to 49 in Myanmar airstrikes on Rakhine State market and bridge",
+   "link": "https://english.dvb.no/death-toll-rises-to-49-in-myanmar-military-airstrikes-on-rakhine-state-market-and-bridge/",
+   "date": "2026-09-29T04:22:29Z",
+   "summary": "At least 49 people killed and 58 injured in dual Myanmar Air Force airstrikes on a market and bridge in Kyauktaw Township, the deadliest attack on civilians since 2023.",
+   "source": "dvb"
+  },
+  {
+   "id": "a891305fac",
+   "title": "Karen Armed Group Leaders Attend Junta-Led Peace Forum in Southeastern Myanmar",
+   "link": "https://karennews.org/2026/09/karen-armed-group-leaders-attend-junta-led-peace-forum-in-southeastern-myanmar/",
+   "date": "2026-09-29T03:31:05Z",
+   "summary": "Held at Zwekapin Hall, the Kayin State Peace and Development Forum 2026 focused on ending local armed conflicts, post-conflict reconstruction, and economic revival in the region.",
+   "source": "karen"
+  },
+  {
+   "id": "d369a57dcc",
+   "title": "From city to jungle: Yangon nurse opens clinic in war-torn Karenni State",
+   "link": "https://www.frontiermyanmar.net/en/from-city-to-jungle-yangon-nurse-opens-clinic-in-war-torn-karenni-state/",
+   "date": "2026-09-29T02:54:26Z",
+   "summary": "In the remote mountains of Kayah State, a small clinic provides essential healthcare to people unable to access bigger hospitals.",
+   "source": "frontier"
+  },
+  {
+   "id": "f6bfdb8393",
+   "title": "Myanmar military airstrike kills 33 in market area",
+   "link": "https://www.frontiermyanmar.net/en/myanmar-military-airstrike-kills-33-in-market-area/",
+   "date": "2026-09-29T02:14:08Z",
+   "summary": "A regime airstrike on a market in western Myanmar killed 33 people on Monday and wounded 36 more, the Arakan Army, which controls the area, said in a statement.",
+   "source": "frontier"
+  },
+  {
+   "id": "db0ee136ae",
+   "title": "UN Special Envoy addresses Rohingya refugee crisis; New Rapporteur on human rights gives first public speech",
+   "link": "https://english.dvb.no/un-special-envoy-addresses-rohingya-refugee-crisis-new-rapporteur-on-human-rights-gives-first-public-speech/",
+   "date": "2026-09-28T22:16:40Z",
+   "summary": "UN Special Envoy Julie Bishop and UN Special Rapporteur Kelley E. Currie addressed the Rohingya crisis at the UN General Assembly, emphasizing lack of safe return conditions.",
+   "source": "dvb"
+  },
+  {
+   "id": "7bb3a22887",
+   "title": "At least 33 killed after Myanmar military air strike hits market",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/9/28/at-least-33-killed-after-myanmar-military-air-strike-hits-market",
+   "date": "2026-09-28T15:38:16Z",
+   "summary": "Dozens of people have been killed in a military air strike on an opposition-controlled area of Rakhine State, Myanmar.",
+   "source": "aljazeera"
+  },
+  {
+   "id": "85b413ed09",
+   "title": "Regime Peace Adviser Insists Ceasefire Agreement Cannot Be Nullified",
+   "link": "https://www.irrawaddy.com/news/burma/regime-peace-adviser-insists-ceasefire-agreement-cannot-be-nullified.html",
+   "date": "2026-09-28T12:41:14Z",
+   "summary": "Aung Min said ethnic armies cannot abandon the Nationwide Ceasefire Agreement as regime-backed groups call for peace amid renewed fighting in Karen State.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "d04c5ec8ce",
+   "title": "At least one dead as villages flooded in southern Myanmar's Tanintharyi Region",
+   "link": "https://myanmar-now.org/en/news/at-least-one-dead-as-villages-flooded-in-southern-myanmars-tanintharyi-region/",
+   "date": "2026-09-28T12:09:46Z",
+   "summary": "More than a dozen people have also been reported missing, while conditions in some areas remain unknown",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "d48b7add70",
+   "title": "Airstrikes by Myanmar's military kill eight civilians near Sagaing-Kachin border",
+   "link": "https://myanmar-now.org/en/news/airstrikes-by-myanmars-military-kill-eight-civilians-near-sagaing-kachin-border/",
+   "date": "2026-09-28T10:00:13Z",
+   "summary": "The attacks, carried out over two consecutive days, targeted civilians, including displaced persons, resistance sources said",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "b5131c5290",
+   "title": "Kokang's MNDAA Joins Peace Talks with Myanmar Regime",
+   "link": "https://www.irrawaddy.com/news/politics/kokangs-mndaa-joins-peace-talks-with-myanmar-regime.html",
+   "date": "2026-09-28T07:21:34Z",
+   "summary": "Under pressure from China, the former resistance group goes to Naypyitaw to talk about joining the legislature and sharing border trade taxes with the central military regime.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "eebf2bb6f5",
+   "title": "Surrenders in Bago and Sagaing regions; NUG reports 20,000 military fatalities and defections",
+   "link": "https://english.dvb.no/123760-2/",
+   "date": "2026-09-28T05:29:08Z",
+   "summary": "NUG reports 20,383 military personnel killed and approximately 20,000 soldiers defected from July 2024 to August 2026.",
+   "source": "dvb"
+  },
+  {
+   "id": "0bdf5d8336",
+   "title": "Everyone's problem: Rare earths, toxic waters",
+   "link": "https://www.frontiermyanmar.net/en/everyones-problem-rare-earths-toxic-waters/",
+   "date": "2026-09-28T01:59:08Z",
+   "summary": "This edition examines the impact of rare earth mining in eastern Shan State and how unregulated industry pollution affects communities in Myanmar, Thailand and the wider Mekong region.",
+   "source": "frontier"
+  },
+  {
+   "id": "a8a3fa9ece",
+   "title": "Support for Scholars at Risk (SAR) Letter for Political Scientist Min Zin",
+   "link": "https://ispmyanmar.com/support-for-scholars-at-risk-sar-letter-for-political-scientist-min-zin/",
+   "date": "2026-09-28T00:00:00Z",
+   "summary": "The Scholars at Risk Network issued a letter urging China's government to release Min Zin, a U.S. citizen and UC Berkeley Ph.D. candidate detained while attending an academic workshop in China.",
+   "source": "isp"
+  },
+  {
+   "id": "64a809211f",
+   "title": "MIN AUNG HLAING'S TIME INTERVIEW: The Mirror and the Mic",
+   "link": "https://english.shannews.org/archives/30272",
+   "date": "2026-09-27T11:24:50Z",
+   "summary": "Before Min Aung Hlaing entered the room to give his first interview to a Western outlet since he seized power five years ago, his aides staged the setting.",
+   "source": "shan"
+  },
+  {
+   "id": "d7dfb1c8cb",
+   "title": "Coup Leader Says Myanmar Is a Democracy, Urges US to Drop Sanctions",
+   "link": "https://www.irrawaddy.com/news/burma/coup-leader-says-myanmar-is-a-democracy-urges-us-to-drop-sanctions.html",
+   "date": "2026-09-25T12:26:38Z",
+   "summary": "In his recent interview with TIME, Min Aung Hlaing urged Washington to cooperate with his regime by easing financial restrictions and preventing attacks upon it.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "e6759a1ebb",
+   "title": "Six Killed in Myanmar junta attack on NUG regional command",
+   "link": "https://myanmar-now.org/en/news/six-killed-in-myanmar-junta-attack-on-nug-regional-command/",
+   "date": "2026-09-25T11:50:09Z",
+   "summary": "Airstrikes on the camp killed five PDF fighters and a former Air Force Sergeant who joined the CDM, as well as injuring four others including the regional commander",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "095fcb2a68",
+   "title": "Myanmar Regime Boss Downplays China Dependency, Shadow Govt's Beijing Ties, and More",
+   "link": "https://www.irrawaddy.com/news/china-briefing/myanmar-regime-boss-downplays-china-dependency-shadow-govts-beijing-ties-and-more.html",
+   "date": "2026-09-25T11:11:22Z",
+   "summary": "Border trade was on the agenda when the China-linked MNDAA met with regime officials in Naypyitaw this week, while the regime touted for more Chinese tourists at a Guilin fair.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "1cf0ad8b61",
+   "title": "Min Aung Hlaing's interview",
+   "link": "https://www.frontiermyanmar.net/en/min-aung-hlaings-interview/",
+   "date": "2026-09-25T10:01:28Z",
+   "summary": "Min Aung Hlaing gives his first interview to a Western outlet since the coup, the MNDAA holds talks with the junta, and a report details women political prisoner abuse.",
+   "source": "frontier"
+  },
+  {
+   "id": "865714514d",
+   "title": "China Fires Warning Shots as Regime Jets Circle KIA's Border HQ",
+   "link": "https://www.irrawaddy.com/news/burma/china-fires-warning-shots-as-regime-jets-circle-kias-border-hq.html",
+   "date": "2026-09-25T09:11:19Z",
+   "summary": "Chinese forces opened fire as Myanmar military aircraft approached Laiza, where the KIA has warned residents to prepare for possible regime airstrikes.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "1f4223eb55",
+   "title": "Myanmar junta attacks Bago villages near the 115-Mile Rest Stop",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-attacks-bago-villages-near-the-115-mile-rest-stop/",
+   "date": "2026-09-25T09:06:53Z",
+   "summary": "Escalating attacks near the Yangon-Mandalay Expressway have killed seven and forced over 1,000 to flee to nearby towns, while regime troops loot IDP homes",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "5b8e65c937",
+   "title": "Junta Uses Civilian Transport to Disguise Reinforcements in Phayathonzu",
+   "link": "https://karennews.org/2026/09/junta-uses-civilian-transport-to-disguise-reinforcements-in-phayathonzu/",
+   "date": "2026-09-25T07:36:50Z",
+   "summary": "Junta personnel, including officers and newly drafted conscripts, have been arriving in successive batches wearing civilian clothes to disguise their movement.",
+   "source": "karen"
+  },
+  {
+   "id": "af39424cdc",
+   "title": "Is the 'armed group' label still appropriate for the Arakan Army?",
+   "link": "https://www.frontiermyanmar.net/en/is-the-armed-group-label-still-appropriate-for-the-arakan-army/",
+   "date": "2026-09-25T02:05:38Z",
+   "summary": "With the Arakan Army now controlling most of Rakhine State as a de facto government, Dhaka should take note and not treat it as just another militant group.",
+   "source": "frontier"
+  },
+  {
+   "id": "cbd42ce9f9",
+   "title": "Malaysia's migrant return plan chills Myanmar Rohingya",
+   "link": "https://www.frontiermyanmar.net/en/malaysias-migrant-return-plan-chills-myanmar-rohingya/",
+   "date": "2026-09-24T04:07:51Z",
+   "summary": "As a Rohingya exile who abandoned his life in Malaysia to return to Myanmar, Ismail's bleak prospects may portend what awaits others caught in Kuala Lumpur's migrant crackdown.",
+   "source": "frontier"
+  },
+  {
+   "id": "7e1cccd96c",
+   "title": "Where Might Meets Duty – The United League of Arakan: Beyond Governance and Territorial Control",
+   "link": "https://ispmyanmar.com/where-might-meets-duty-the-united-league-of-arakan-beyond-governance-and-territorial-control/",
+   "date": "2026-09-24T00:00:00Z",
+   "summary": "A policy brief examining the ULA/AA's administrative development, noting institutional strengthening but persisting challenges in service delivery amid conflict and resource scarcity.",
+   "source": "isp"
+  },
+  {
+   "id": "78d15b1762",
+   "title": "Myanmar Armed Forces Conducts At Least 1,583 Air Strikes in Five Months",
+   "link": "https://ispmyanmar.com/2026mp030/",
+   "date": "2026-09-24T00:00:00Z",
+   "summary": "During five months under new Commander-in-Chief General Ye Win Oo, Myanmar's armed forces conducted at least 1,583 airstrikes nationwide, with Magway Region the most hit.",
+   "source": "isp"
+  },
+  {
+   "id": "7feef85464",
+   "title": "Magway Recorded the Most Airstrikes Under New Military Chief",
+   "link": "https://ispmyanmar.com/2026cst-01/",
+   "date": "2026-09-24T00:00:00Z",
+   "summary": "Magway Region experienced the highest concentration of airstrikes during General Ye Win Oo's five-month tenure, with schools and hospitals among civilian areas affected.",
+   "source": "isp"
+  },
+  {
+   "id": "c1da4effae",
+   "title": "Myanmar coup leader claims 'lenient' on Suu Kyi: report",
+   "link": "https://myanmar-now.org/en/news/myanmar-coup-leader-claims-lenient-on-suu-kyi-report/",
+   "date": "2026-09-23T11:39:54Z",
+   "summary": "After 5 years of regime atrocities which has left thousands of civilians dead, junta leader Min Aung Hlaing said in a Time interview that he made every possible effort to prevent the situation from reaching this point",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "7a5d010c0e",
+   "title": "Plainclothes Junta Units Step Up Forced Conscription Abductions in Karen State Capital",
+   "link": "https://karennews.org/2026/09/plainclothes-junta-units-step-up-forced-conscription-abductions-in-karen-state-capital/",
+   "date": "2026-09-23T08:26:12Z",
+   "summary": "The sudden spike in arbitrary arrests follows leaked directives ordering regional authorities to aggressively fulfill strict recruitment quotas for upcoming conscription cycles.",
+   "source": "karen"
+  },
+  {
+   "id": "2ed412875f",
+   "title": "Myanmar Junta Shells Karen State Villages Following Deadly Resistance Drone Strike",
+   "link": "https://karennews.org/2026/09/myanmar-junta-shells-karen-state-villages-following-deadly-resistance-drone-strike/",
+   "date": "2026-09-22T14:02:11Z",
+   "summary": "The KNLA and allied forces launched a drone strike against an artillery battalion near Kawkareik town; MOC 12 retaliated with heavy artillery on nearby villages.",
+   "source": "karen"
+  },
+  {
+   "id": "4ab00686bd",
+   "title": "An airstrike and a father's sorrow in Rakhine",
+   "link": "https://www.frontiermyanmar.net/en/an-airstrike-and-a-fathers-sorrow-in-rakhine/",
+   "date": "2026-09-22T02:28:57Z",
+   "summary": "A regime airstrike in Rakhine State's Kyauktaw Township in June killed eight civilians, including the wife and son of Ko Sithu Hein.",
+   "source": "frontier"
+  },
+  {
+   "id": "9f8a4a8fc4",
+   "title": "'Modern day slavery:' Myanmar's military swells ranks through corruption and deceit",
+   "link": "https://www.rfa.org/english/myanmar/2026/09/20/burma-forced-conscription-human-trafficking/",
+   "date": "2026-09-20T00:00:00Z",
+   "summary": "Investigation reveals Myanmar military junta has trafficked thousands of young men through forced conscription since 2021 coup, involving corruption and human trafficking networks.",
+   "source": "rfa"
+  },
+  {
+   "id": "fb4f2ab50a",
+   "title": "Norway probes Telenor",
+   "link": "https://www.frontiermyanmar.net/en/norway-probes-telenor/",
+   "date": "2026-09-18T10:18:54Z",
+   "summary": "Norway investigating Telenor over alleged Myanmar crimes while the junta targets the UN envoy, and Malaysia seeks Rohingya repatriation talks.",
+   "source": "frontier"
+  },
+  {
+   "id": "563946cb96",
+   "title": "Cyber Scam Operations Relocate to DKBA-Controlled Territory Amid Escalating Border Clashes",
+   "link": "https://karennews.org/2026/09/cyber-scam-operations-relocate-to-dkba-controlled-territory-amid-escalating-border-clashes/",
+   "date": "2026-09-17T07:29:52Z",
+   "summary": "Escalating junta bombardments near the Thai border have forced Chinese syndicate operators to abandon their compounds for DKBA-held areas.",
+   "source": "karen"
+  },
+  {
+   "id": "fe428b18db",
+   "title": "Over 150 Junta Troops Killed in Strategic Karen State Town, KNU Says",
+   "link": "https://karennews.org/2026/09/over-150-junta-troops-killed-in-strategic-karen-state-town-knu-says/",
+   "date": "2026-09-15T08:31:47Z",
+   "summary": "Since early May, junta forces have launched offensives along the Hpapun-Kamarmaung Road to retake Hpapun Town.",
+   "source": "karen"
+  },
+  {
+   "id": "824d63985d",
+   "title": "Myanmar Junta Destroyed 34 Schools in Karen Territory Over Two Years, KNU Says",
+   "link": "https://karennews.org/2026/09/myanmar-junta-destroyed-34-schools-in-karen-territory-over-two-years-knu-says/",
+   "date": "2026-09-14T03:42:53Z",
+   "summary": "Attacks between September 2024 and September 2026 across all seven KNU districts involved repeated airstrikes and artillery shelling, the Karen Education and Culture Department said.",
+   "source": "karen"
+  },
+  {
+   "id": "3669ea6c1e",
+   "title": "Myanmar Militia Relocating Chinese Scam Operations to KNU Territory Near Thai Border",
+   "link": "https://karennews.org/2026/09/myanmar-militia-relocating-chinese-scam-operations-to-knu-territory-near-thai-border/",
+   "date": "2026-09-14T03:38:52Z",
+   "summary": "The KNA, formerly the junta-aligned Border Guard Force, is providing armed escorts to transport scam operators into territory where KNU Brigade 7 operates.",
+   "source": "karen"
+  }
+ ]
+}
