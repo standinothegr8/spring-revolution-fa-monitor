@@ -1,5 +1,5 @@
 {
- "as_of": "2026-10-01",
+ "as_of": "2026-11-08",
  "playbooks": [
   {
    "actor": "China",
@@ -178,10 +178,16 @@
  ],
  "calendar": [
   {
-   "when": "Oct–Nov 2026",
-   "what": "ASEAN Summits under the Philippine chair",
-   "why": "First summits after the junta's election; test of the non-political-representative rule and of who ASEAN's envoy meets.",
+   "when": "Mid-Nov 2026",
+   "what": "ASEAN Summit in Manila under the Philippine chair",
+   "why": "First summit since Anwar's pledge on reintegration and Thailand's push to restore Myanmar's seat; watch who represents Myanmar.",
    "tbc": true
+  },
+  {
+   "when": "19 Nov 2026",
+   "what": "ICJ judgment in The Gambia v. Myanmar",
+   "why": "Final ruling on whether Myanmar committed genocide against the Rohingya; a binding judgment that states will be asked to act on.",
+   "tbc": false
   },
   {
    "when": "Nov 2026",
@@ -220,6 +226,12 @@
    "tbc": false
   },
   {
+   "when": "4 Apr 2027",
+   "what": "Junta by-elections in 55 constituencies",
+   "why": "Extends the election to recently retaken towns; another test of whether neighbours treat the process as legitimate.",
+   "tbc": false
+  },
+  {
    "when": "By 30 Apr 2027",
    "what": "EU renewal of Myanmar restrictive measures",
    "why": "Annual decision; the moment to propose new listings (fuel, arms, post-election revenue).",
@@ -248,12 +260,6 @@
    "what": "UN General Assembly high-level week",
    "why": "Speaking slots, side events and the annual test of which Myanmar the world talks to.",
    "tbc": false
-  },
-  {
-   "when": "Pending",
-   "what": "ICJ, The Gambia v. Myanmar: merits hearings",
-   "why": "Dates set by the Court after written pleadings; a global moment for Rohingya justice.",
-   "tbc": true
   },
   {
    "when": "Pending",

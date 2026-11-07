@@ -48,19 +48,20 @@ PLAYBOOKS = [
 ]
 
 CALENDAR = [
- {"when":"Oct–Nov 2026","what":"ASEAN Summits under the Philippine chair","why":"First summits after the junta's election; test of the non-political-representative rule and of who ASEAN's envoy meets.","tbc":True},
+ {"when":"Mid-Nov 2026","what":"ASEAN Summit in Manila under the Philippine chair","why":"First summit since Anwar's pledge on reintegration and Thailand's push to restore Myanmar's seat; watch who represents Myanmar.","tbc":True},
+ {"when":"19 Nov 2026","what":"ICJ judgment in The Gambia v. Myanmar","why":"Final ruling on whether Myanmar committed genocide against the Rohingya; a binding judgment that states will be asked to act on.","tbc":False},
  {"when":"Nov 2026","what":"UN General Assembly Third Committee resolution on Myanmar","why":"Annual text; language on the election and on Rohingya return conditions is negotiated in October.","tbc":False},
  {"when":"Nov–Dec 2026","what":"UN Credentials Committee report","why":"Decides whether Kyaw Moe Tun keeps the seat for another year; needs a member-state coalition lined up beforehand.","tbc":False},
  {"when":"Dec 2026","what":"Anniversary of the first election phase (28 Dec)","why":"Junta will market one year of the 'elected' government; a moment for coordinated non-recognition statements.","tbc":False},
  {"when":"Jan 2027","what":"ASEAN Foreign Ministers' Retreat; Singapore prepares its 2027 chair year","why":"Envoy mandate and Myanmar approach for the next year are set here.","tbc":True},
  {"when":"1 Feb 2027","what":"Sixth anniversary of the coup","why":"Traditional date for coordinated Western sanctions and statements; the last round without a fresh package would signal fatigue.","tbc":False},
  {"when":"Feb–Mar 2027","what":"UN Human Rights Council 60th session","why":"Special Rapporteur's report and the annual Myanmar resolution; IIMM briefing.","tbc":False},
+ {"when":"4 Apr 2027","what":"Junta by-elections in 55 constituencies","why":"Extends the election to recently retaken towns; another test of whether neighbours treat the process as legitimate.","tbc":False},
  {"when":"By 30 Apr 2027","what":"EU renewal of Myanmar restrictive measures","why":"Annual decision; the moment to propose new listings (fuel, arms, post-election revenue).","tbc":False},
  {"when":"Apr 2027","what":"Second anniversary of the Sagaing earthquake and BIMSTEC follow-up","why":"Disaster diplomacy gave the junta its 2025 openings; humanitarian access record is the counter-narrative.","tbc":True},
  {"when":"Jun–Jul 2027","what":"IIMM annual report; Human Rights Council 61st session","why":"Evidence milestones for ICJ, ICC and universal-jurisdiction cases.","tbc":False},
  {"when":"25 Aug 2027","what":"Tenth anniversary of the 2017 Rohingya expulsions","why":"Major accountability and repatriation moment; Bangladesh, OIC and Gambia will be active.","tbc":False},
  {"when":"Sep 2027","what":"UN General Assembly high-level week","why":"Speaking slots, side events and the annual test of which Myanmar the world talks to.","tbc":False},
- {"when":"Pending","what":"ICJ, The Gambia v. Myanmar: merits hearings","why":"Dates set by the Court after written pleadings; a global moment for Rohingya justice.","tbc":True},
  {"when":"Pending","what":"ICC Pre-Trial Chamber decision on the Min Aung Hlaing warrant request","why":"A public warrant would constrain his travel to Rome Statute states.","tbc":True},
 ]
 
@@ -167,7 +168,7 @@ FEDERALISM = {
  },
 }
 
-out = {"as_of":"2026-10-01","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
+out = {"as_of":"2026-11-08","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
        "note":"Forward-looking analysis for the Outlook tab: actor profiles, calendar, scenarios, federalism notes and glossary. The AGENDA and PROMPTS blocks in the source file are kept for reference and are not published. The playbooks are interpretations, not reporting; calendar items marked TBC have no confirmed date."}
 dst = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),"..","data","workshop.json")
 json.dump(out, open(dst,"w"), ensure_ascii=False, indent=1)

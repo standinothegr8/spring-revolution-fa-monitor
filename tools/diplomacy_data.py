@@ -90,7 +90,7 @@ ev("2025-12-28","SAC",["China","Russia","India","Belarus"],"election","First pha
 # ---------------------------------------------------------------- 2026
 ev("2026-01-11","SAC",[],"election","Second and third phases of the election (11 and 25 January)","USDP declares a majority; resistance groups call it a sham.","Myanmar Now; Frontier Myanmar")
 ev("2026-01","INTL","ASEAN","multilateral","Philippines takes the ASEAN chair; Myanmar seat formula under review","Members split on whether an elected government ends the exclusion.","ASEAN; The Diplomat")
-ev("2026-04","SAC",[],"election","Post-election government installed; General Ye Win Oo becomes commander-in-chief","Min Aung Hlaing moves to the presidency; the new C-in-C oversees more than 1,500 airstrikes in five months.","ISP-Myanmar; Irrawaddy")
+ev("2026-04-10","SAC",[],"election","Post-election government installed; General Ye Win Oo becomes commander-in-chief","Min Aung Hlaing moves to the presidency; the new C-in-C oversees more than 1,500 airstrikes in five months.","ISP-Myanmar; Irrawaddy")
 ev("2026-09-18","INTL","Norway","legal","Norwegian authorities open a probe into Telenor over alleged complicity in Myanmar crimes","Concerns the 2022 sale and data handover.","Frontier Myanmar")
 ev("2026-09-23","SAC","United States","statement","Min Aung Hlaing tells TIME Myanmar is a democracy and urges the US to drop sanctions","First interview with a Western outlet since 2021.","TIME; Irrawaddy; Myanmar Now")
 ev("2026-09-24","SAC","China","meeting","MNDAA delegation joins talks in Naypyitaw on joining the legislature and sharing border-trade revenue","Under Chinese pressure; Kokang follows the path Beijing set for northern EAOs.","Irrawaddy")
@@ -111,6 +111,26 @@ ev("2025-03-29","NUG",[],"statement","NUG announces a two-week partial ceasefire
 ev("2025-09","NUG",[],"statement","NUG, NUCC and allied EROs reject the election and call for non-participation","Warn foreign governments that recognition of the result would legitimise the coup.","NUG MOFA; Myanmar Now")
 ev("2026-02","NUG",[],"statement","NUG and NUCC declare the post-election parliament illegitimate","Appeal to ASEAN and Western partners not to seat the new government.","NUG MOFA; Frontier Myanmar")
 
+# ---------------------------------------------------------------- v1.1: October–November 2026
+ev("2026-10-04","INTL",["Malaysia"],"aid","1,476 Myanmar nationals deported from Malaysia arrive at Thilawa port on navy ships","More than 400 ethnic Rakhine among them were still held by the military in Yangon as of 22 October.","DVB")
+ev("2026-10-07","SAC",["Malaysia"],"visit","Min Aung Hlaing makes a two-day official visit to Malaysia","Hosted by Anwar in Putrajaya on 7–8 October, six months after his inauguration as president following an election widely criticised as a sham.","DVB (Reuters); Irrawaddy")
+ev("2026-10-08","INTL",["Malaysia","ASEAN"],"meeting","Anwar pledges to work toward Myanmar's full reintegration into ASEAN","Min Aung Hlaing agreed to accept further repatriations and to send navy ships to collect returnees.","DVB (Reuters)")
+ev("2026-10-08","NUG",["Malaysia","ASEAN"],"statement","Resistance coalition SCEF urges Malaysia not to legitimise Min Aung Hlaing","The coalition, including the NUG, CRPH and four ethnic armed groups, said hosting him as head of state contradicts Malaysia's own principles.","DVB")
+ev("2026-10-08","INTL",["United States"],"meeting","Reuters reveals direct US talks with the junta, including a Naypyitaw meeting with Min Aung Hlaing","A US official joined talks on 15–16 September on scam centres, a detained American and rare earths; the State Department says it engages all groups.","DVB (Reuters)")
+ev("2026-10-09","INTL",["United States"],"sanction","US delists daughter of Shwe Byain Phyu tycoon after a lawsuit","Justice For Myanmar condemned the removal; it was unclear whether the new talks played a role.","DVB (Reuters)")
+ev("2026-10-19","INTL",["United States","China"],"statement","US adds wrongful-detention risk to its China travel advisory, citing the Min Zin case","ISP-Myanmar co-founder Min Zin, a US citizen, has been held in Yunnan since 3 June; his case was raised at the Trump–Xi summit.","ISP-Myanmar")
+ev("2026-10","INTL",["China"],"statement","China eases trade at some Kachin and Shan border gates, but not at TNLA and key KIA gates","Read as rewarding groups that accepted Beijing's terms while keeping pressure on holdouts.","Myanmar Now; Irrawaddy China Briefing")
+ev("2026-10-27","SAC",["Belarus"],"meeting","Junta signs an energy cooperation roadmap with Belarus","Covers grid upgrades and training, as the regime looks to Minsk for loans and financial support.","DVB")
+ev("2026-10-30","INTL",["FATF","Japan"],"multilateral","FATF keeps Myanmar on its blacklist","A Reuters report that Japan sought delisting was denied by Japan's finance ministry on 5 November.","DVB (Reuters)")
+ev("2026-11-02","INTL",["Thailand"],"statement","Thai army chief summons junta military attaché over cross-border shelling and airstrikes","Strikes on a KNU base in Hpapun on 31 October damaged buildings in Mae Hong Son; Thai villagers had protested stray shells.","DVB; Myanmar Now; Karen News")
+ev("2026-11-03","INTL",["United States"],"statement","New US strategy for Myanmar puts US interests, scam centres and rare earths first","Opposition groups are split: some hope it brings peace talks, while the NUG warns it could sideline democracy and federalism.","Myanmar Now; RFA; Irrawaddy")
+ev("2026-11-03","INTL",["ICJ","The Gambia"],"legal","ICJ sets 19 November for its judgment in The Gambia v. Myanmar","The final ruling on whether Myanmar committed genocide against the Rohingya, seven years after the case was filed.","DVB (Reuters); Myanmar Now")
+ev("2026-11-04","NUG",["United States"],"statement","NUG warns Washington against putting its interests ahead of peace and democracy","A response to the new US strategy, which it says could bring closer ties with the junta.","Irrawaddy")
+ev("2026-11","INTL",["Malaysia"],"aid","Malaysia plans about 3,500 more returns under a deal for up to 5,000","UN agencies and rights groups urge a halt until safeguards are in place; Malaysia says the returns are voluntary.","DVB")
+ev("2026-11-05","INTL",["Thailand","ASEAN"],"visit","Thai foreign minister to visit Naypyitaw, seeking Myanmar's return to high-level ASEAN meetings","Bangkok is pushing for Myanmar's participation to be restored before the next ASEAN summit.","Irrawaddy")
+ev("2026-11-05","NUG",["Thailand"],"statement","Myanmar migrants in Thailand petition the NUG for identity documents","Over 1.2 million signatures, as a boycott of the junta's new identity certificates spreads among more than 2 million migrants.","DVB; Irrawaddy")
+ev("2026-11-06","SAC",[],"election","Junta schedules 4 April by-elections in 55 constituencies, including contested areas","Extends voting to towns recently retaken; many conflict-hit areas remain excluded.","DVB; Irrawaddy")
+
 # ---------------------------------------------------------------- country positions (as of Sep 2026)
 # sac / nug: 0 none · 1 working-level or informal · 2 ministerial or official · 3 head of state/government
 P = [
@@ -126,8 +146,8 @@ P = [
   "pos":"Rohingya return is the single lens. Yunus met Min Aung Hlaing (2025); Dhaka also deals de facto with the Arakan Army, which holds the border."},
  {"c":"ASEAN","sac":2,"nug":2,"sanc":False,"arms":False,"trend":"eroding consensus",
   "pos":"Five-Point Consensus plus leader-level exclusion since Oct 2021. Envoys meet the junta each year; Indonesia and Malaysia have also engaged the NUG. The 2026 'elected' government tests whether exclusion holds."},
- {"c":"Malaysia","sac":2,"nug":2,"sanc":False,"arms":False,"trend":"dual-track",
-  "pos":"As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks."},
+ {"c":"Malaysia","sac":3,"nug":2,"sanc":False,"arms":False,"trend":"normalising",
+  "pos":"As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks. In October 2026 Anwar hosted Min Aung Hlaing and pledged to work toward Myanmar's full ASEAN reintegration."},
  {"c":"Indonesia","sac":1,"nug":2,"sanc":False,"arms":False,"trend":"steady",
   "pos":"Architect of inclusive 'quiet diplomacy' in 2023, engaging the NUG and EROs. Keeps the junta at arm's length."},
  {"c":"Cambodia","sac":3,"nug":0,"sanc":False,"arms":False,"trend":"steady",
@@ -139,8 +159,8 @@ P = [
  {"c":"Japan","sac":2,"nug":1,"sanc":False,"arms":False,"trend":"steady",
   "pos":"No sanctions but new ODA frozen. Keeps channels to the junta (Sasakawa mediation) and to EROs; Diet caucus hosts NUG visits."},
  {"c":"South Korea","sac":1,"nug":2,"sanc":False,"arms":False,"trend":"steady","pos":"Hosts an NUG representative office; suspended defence exchanges in 2021."},
- {"c":"United States","sac":1,"nug":2,"sanc":True,"arms":False,"trend":"retrenching",
-  "pos":"Broadest sanctions programme (2021–24) and the BURMA Act. Since 2025: aid freeze, RFA/VOA cuts, selective delistings, tariff-driven correspondence with the junta, and the Min Zin detention case with China."},
+ {"c":"United States","sac":2,"nug":2,"sanc":True,"arms":False,"trend":"re-engaging",
+  "pos":"Broadest sanctions programme (2021–24) and the BURMA Act. Since 2025: aid freeze, RFA/VOA cuts, selective delistings, tariff-driven correspondence with the junta, and the Min Zin detention case with China. Since September 2026: direct talks with the junta and a new interests-first strategy."},
  {"c":"European Union","sac":0,"nug":2,"sanc":True,"arms":False,"trend":"steady",
   "pos":"Multiple sanctions rounds including jet fuel and arms-procurement networks; Parliament resolutions back the NUG; funds cross-border aid."},
  {"c":"United Kingdom","sac":0,"nug":2,"sanc":True,"arms":False,"trend":"steady","pos":"UNSC penholder on Myanmar; steady sanctions; hosts an NUG office; ICJ intervener."},
@@ -154,10 +174,10 @@ P = [
 
 TRENDS = [
  {"h":"The junta's diplomatic map has widened since 2024","p":"From 2021 to 2023 Min Aung Hlaing's only hosts were Russia, Belarus and Cambodia, and ASEAN kept him out of its summits. China's decision to broker the northern ceasefires (Dec 2023) opened the door: Wang Yi in Naypyitaw (Aug 2024), Kunming (Nov 2024), two Xi meetings in 2025. Disaster diplomacy after the March 2025 earthquake produced the BIMSTEC breakthrough in Bangkok, the first Modi meeting and the first ASEAN-chair meeting. The 2025–26 election gives neighbours a pretext to normalise further."},
- {"h":"ASEAN's exclusion formula is eroding rather than breaking","p":"The non-political-representative rule has held at every summit since October 2021, but the substance moved elsewhere: Thailand's informal ministerial track (from Dec 2022), the Mae Sot corridor, Malaysia's dual engagement, and the Philippine chair's 2026 review. Watch whether the post-election government is seated at the 2026 summits."},
+ {"h":"ASEAN's exclusion formula is eroding rather than breaking","p":"The non-political-representative rule has held at every summit since October 2021, but the substance moved elsewhere: Thailand's informal ministerial track (from Dec 2022), the Mae Sot corridor, Malaysia's dual engagement, and the Philippine chair's 2026 review. Watch whether the post-election government is seated at the 2026 summits. In October 2026 Anwar hosted Min Aung Hlaing in Putrajaya and pledged to work toward Myanmar's full reintegration, and Thailand is lobbying to restore its seat before the next summit."},
  {"h":"The NUG won legislatures, not governments","p":"Parliamentary recognitions (French Senate, European Parliament, US BURMA Act), a dozen representative offices and a retained UN seat are real assets, but no state has recognised the NUG and only Indonesia and Malaysia have engaged it at leader or ministerial level. As the war became EAO-led (Arakan Army, KIA, TNLA), foreign capitals increasingly deal with armed groups directly, and the NUG only began serious China outreach in 2026."},
  {"h":"China has become the arbiter of the north","p":"Beijing's tools are visible in sequence: Kunming talks, the Haigeng ceasefire, detaining MNDAA's leader, closing border gates, forcing the Lashio handover, and now steering MNDAA into the junta's legislature (Sep 2026), while firing warning shots to keep the war away from its border at Laiza."},
- {"h":"Sanctions plateaued in 2024 and the US pulled back in 2025","p":"Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe."},
+ {"h":"Sanctions plateaued in 2024 and the US pulled back in 2025","p":"Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe. Since September 2026 Washington has gone further: direct talks with Min Aung Hlaing's government, another delisting, and a strategy that puts scam centres, rare earths and a detained American ahead of democracy."},
  {"h":"Humanitarian policy is now border policy","p":"Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs."},
 ]
 
@@ -178,6 +198,7 @@ GEO = {
   {"d":"2025-04","city":"Bangkok","ll":[100.5,13.75],"what":"BIMSTEC summit; meets Modi, Paetongtarn, Yunus, Anwar"},
   {"d":"2025-05","city":"Moscow","ll":[37.62,55.75],"what":"Victory Day parade; first meeting with Xi Jinping"},
   {"d":"2025-08","city":"Tianjin & Beijing","ll":[116.4,39.9],"what":"SCO summit and 3 September parade; meets Xi and Putin"},
+  {"d":"2026-10","city":"Putrajaya","ll":[101.69,2.93],"what":"Official visit; Anwar pledges to work toward full ASEAN reintegration"},
  ],
  # Senior foreign visitors received in Naypyitaw
  "visitors": [
@@ -236,7 +257,7 @@ GEO = {
  },
 }
 
-out = {"as_of":"2026-09-29","events":sorted(E,key=lambda e:e["d"]),"positions":P,"trends":TRENDS,"geo":GEO,
+out = {"as_of":"2026-11-08","events":sorted(E,key=lambda e:e["d"]),"positions":P,"trends":TRENDS,"geo":GEO,
        "note":"Curated from public reporting through September 2026. Dates given to the month where the day is not firmly established. Verify against the cited source before quoting."}
 dst = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),"..","data","diplomacy.json")
 json.dump(out, open(dst,"w"), ensure_ascii=False, indent=1)

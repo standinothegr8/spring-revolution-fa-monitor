@@ -1,5 +1,5 @@
 {
- "as_of": "2026-09-29",
+ "as_of": "2026-11-08",
  "events": [
   {
    "d": "2021-02-01",
@@ -874,7 +874,7 @@
    "s": "NUG MOFA; Frontier Myanmar"
   },
   {
-   "d": "2026-04",
+   "d": "2026-04-10",
    "who": "SAC",
    "cp": [],
    "k": "election",
@@ -970,6 +970,208 @@
    "t": "Malaysia begins sending home some 1,500 Myanmar nationals under a 'voluntary' return programme",
    "n": "UN and rights groups warn of refoulement; number of Rohingya included undisclosed.",
    "s": "Myanmar Now; DVB"
+  },
+  {
+   "d": "2026-10",
+   "who": "INTL",
+   "cp": [
+    "China"
+   ],
+   "k": "statement",
+   "t": "China eases trade at some Kachin and Shan border gates, but not at TNLA and key KIA gates",
+   "n": "Read as rewarding groups that accepted Beijing's terms while keeping pressure on holdouts.",
+   "s": "Myanmar Now; Irrawaddy China Briefing"
+  },
+  {
+   "d": "2026-10-04",
+   "who": "INTL",
+   "cp": [
+    "Malaysia"
+   ],
+   "k": "aid",
+   "t": "1,476 Myanmar nationals deported from Malaysia arrive at Thilawa port on navy ships",
+   "n": "More than 400 ethnic Rakhine among them were still held by the military in Yangon as of 22 October.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-10-07",
+   "who": "SAC",
+   "cp": [
+    "Malaysia"
+   ],
+   "k": "visit",
+   "t": "Min Aung Hlaing makes a two-day official visit to Malaysia",
+   "n": "Hosted by Anwar in Putrajaya on 7–8 October, six months after his inauguration as president following an election widely criticised as a sham.",
+   "s": "DVB (Reuters); Irrawaddy"
+  },
+  {
+   "d": "2026-10-08",
+   "who": "INTL",
+   "cp": [
+    "Malaysia",
+    "ASEAN"
+   ],
+   "k": "meeting",
+   "t": "Anwar pledges to work toward Myanmar's full reintegration into ASEAN",
+   "n": "Min Aung Hlaing agreed to accept further repatriations and to send navy ships to collect returnees.",
+   "s": "DVB (Reuters)"
+  },
+  {
+   "d": "2026-10-08",
+   "who": "NUG",
+   "cp": [
+    "Malaysia",
+    "ASEAN"
+   ],
+   "k": "statement",
+   "t": "Resistance coalition SCEF urges Malaysia not to legitimise Min Aung Hlaing",
+   "n": "The coalition, including the NUG, CRPH and four ethnic armed groups, said hosting him as head of state contradicts Malaysia's own principles.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-10-08",
+   "who": "INTL",
+   "cp": [
+    "United States"
+   ],
+   "k": "meeting",
+   "t": "Reuters reveals direct US talks with the junta, including a Naypyitaw meeting with Min Aung Hlaing",
+   "n": "A US official joined talks on 15–16 September on scam centres, a detained American and rare earths; the State Department says it engages all groups.",
+   "s": "DVB (Reuters)"
+  },
+  {
+   "d": "2026-10-09",
+   "who": "INTL",
+   "cp": [
+    "United States"
+   ],
+   "k": "sanction",
+   "t": "US delists daughter of Shwe Byain Phyu tycoon after a lawsuit",
+   "n": "Justice For Myanmar condemned the removal; it was unclear whether the new talks played a role.",
+   "s": "DVB (Reuters)"
+  },
+  {
+   "d": "2026-10-19",
+   "who": "INTL",
+   "cp": [
+    "United States",
+    "China"
+   ],
+   "k": "statement",
+   "t": "US adds wrongful-detention risk to its China travel advisory, citing the Min Zin case",
+   "n": "ISP-Myanmar co-founder Min Zin, a US citizen, has been held in Yunnan since 3 June; his case was raised at the Trump–Xi summit.",
+   "s": "ISP-Myanmar"
+  },
+  {
+   "d": "2026-10-27",
+   "who": "SAC",
+   "cp": [
+    "Belarus"
+   ],
+   "k": "meeting",
+   "t": "Junta signs an energy cooperation roadmap with Belarus",
+   "n": "Covers grid upgrades and training, as the regime looks to Minsk for loans and financial support.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-10-30",
+   "who": "INTL",
+   "cp": [
+    "FATF",
+    "Japan"
+   ],
+   "k": "multilateral",
+   "t": "FATF keeps Myanmar on its blacklist",
+   "n": "A Reuters report that Japan sought delisting was denied by Japan's finance ministry on 5 November.",
+   "s": "DVB (Reuters)"
+  },
+  {
+   "d": "2026-11",
+   "who": "INTL",
+   "cp": [
+    "Malaysia"
+   ],
+   "k": "aid",
+   "t": "Malaysia plans about 3,500 more returns under a deal for up to 5,000",
+   "n": "UN agencies and rights groups urge a halt until safeguards are in place; Malaysia says the returns are voluntary.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-02",
+   "who": "INTL",
+   "cp": [
+    "Thailand"
+   ],
+   "k": "statement",
+   "t": "Thai army chief summons junta military attaché over cross-border shelling and airstrikes",
+   "n": "Strikes on a KNU base in Hpapun on 31 October damaged buildings in Mae Hong Son; Thai villagers had protested stray shells.",
+   "s": "DVB; Myanmar Now; Karen News"
+  },
+  {
+   "d": "2026-11-03",
+   "who": "INTL",
+   "cp": [
+    "United States"
+   ],
+   "k": "statement",
+   "t": "New US strategy for Myanmar puts US interests, scam centres and rare earths first",
+   "n": "Opposition groups are split: some hope it brings peace talks, while the NUG warns it could sideline democracy and federalism.",
+   "s": "Myanmar Now; RFA; Irrawaddy"
+  },
+  {
+   "d": "2026-11-03",
+   "who": "INTL",
+   "cp": [
+    "ICJ",
+    "The Gambia"
+   ],
+   "k": "legal",
+   "t": "ICJ sets 19 November for its judgment in The Gambia v. Myanmar",
+   "n": "The final ruling on whether Myanmar committed genocide against the Rohingya, seven years after the case was filed.",
+   "s": "DVB (Reuters); Myanmar Now"
+  },
+  {
+   "d": "2026-11-04",
+   "who": "NUG",
+   "cp": [
+    "United States"
+   ],
+   "k": "statement",
+   "t": "NUG warns Washington against putting its interests ahead of peace and democracy",
+   "n": "A response to the new US strategy, which it says could bring closer ties with the junta.",
+   "s": "Irrawaddy"
+  },
+  {
+   "d": "2026-11-05",
+   "who": "INTL",
+   "cp": [
+    "Thailand",
+    "ASEAN"
+   ],
+   "k": "visit",
+   "t": "Thai foreign minister to visit Naypyitaw, seeking Myanmar's return to high-level ASEAN meetings",
+   "n": "Bangkok is pushing for Myanmar's participation to be restored before the next ASEAN summit.",
+   "s": "Irrawaddy"
+  },
+  {
+   "d": "2026-11-05",
+   "who": "NUG",
+   "cp": [
+    "Thailand"
+   ],
+   "k": "statement",
+   "t": "Myanmar migrants in Thailand petition the NUG for identity documents",
+   "n": "Over 1.2 million signatures, as a boycott of the junta's new identity certificates spreads among more than 2 million migrants.",
+   "s": "DVB; Irrawaddy"
+  },
+  {
+   "d": "2026-11-06",
+   "who": "SAC",
+   "cp": [],
+   "k": "election",
+   "t": "Junta schedules 4 April by-elections in 55 constituencies, including contested areas",
+   "n": "Extends voting to towns recently retaken; many conflict-hit areas remain excluded.",
+   "s": "DVB; Irrawaddy"
   }
  ],
  "positions": [
@@ -1029,12 +1231,12 @@
   },
   {
    "c": "Malaysia",
-   "sac": 2,
+   "sac": 3,
    "nug": 2,
    "sanc": false,
    "arms": false,
-   "trend": "dual-track",
-   "pos": "As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks."
+   "trend": "normalising",
+   "pos": "As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks. In October 2026 Anwar hosted Min Aung Hlaing and pledged to work toward Myanmar's full ASEAN reintegration."
   },
   {
    "c": "Indonesia",
@@ -1110,12 +1312,12 @@
   },
   {
    "c": "United States",
-   "sac": 1,
+   "sac": 2,
    "nug": 2,
    "sanc": true,
    "arms": false,
-   "trend": "retrenching",
-   "pos": "Broadest sanctions programme (2021–24) and the BURMA Act. Since 2025: aid freeze, RFA/VOA cuts, selective delistings, tariff-driven correspondence with the junta, and the Min Zin detention case with China."
+   "trend": "re-engaging",
+   "pos": "Broadest sanctions programme (2021–24) and the BURMA Act. Since 2025: aid freeze, RFA/VOA cuts, selective delistings, tariff-driven correspondence with the junta, and the Min Zin detention case with China. Since September 2026: direct talks with the junta and a new interests-first strategy."
   },
   {
    "c": "European Union",
@@ -1188,7 +1390,7 @@
   },
   {
    "h": "ASEAN's exclusion formula is eroding rather than breaking",
-   "p": "The non-political-representative rule has held at every summit since October 2021, but the substance moved elsewhere: Thailand's informal ministerial track (from Dec 2022), the Mae Sot corridor, Malaysia's dual engagement, and the Philippine chair's 2026 review. Watch whether the post-election government is seated at the 2026 summits."
+   "p": "The non-political-representative rule has held at every summit since October 2021, but the substance moved elsewhere: Thailand's informal ministerial track (from Dec 2022), the Mae Sot corridor, Malaysia's dual engagement, and the Philippine chair's 2026 review. Watch whether the post-election government is seated at the 2026 summits. In October 2026 Anwar hosted Min Aung Hlaing in Putrajaya and pledged to work toward Myanmar's full reintegration, and Thailand is lobbying to restore its seat before the next summit."
   },
   {
    "h": "The NUG won legislatures, not governments",
@@ -1200,7 +1402,7 @@
   },
   {
    "h": "Sanctions plateaued in 2024 and the US pulled back in 2025",
-   "p": "Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe."
+   "p": "Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe. Since September 2026 Washington has gone further: direct talks with Min Aung Hlaing's government, another delisting, and a strategy that puts scam centres, rare earths and a detained American ahead of democracy."
   },
   {
    "h": "Humanitarian policy is now border policy",
@@ -1305,6 +1507,15 @@
      39.9
     ],
     "what": "SCO summit and 3 September parade; meets Xi and Putin"
+   },
+   {
+    "d": "2026-10",
+    "city": "Putrajaya",
+    "ll": [
+     101.69,
+     2.93
+    ],
+    "what": "Official visit; Anwar pledges to work toward full ASEAN reintegration"
    }
   ],
   "visitors": [

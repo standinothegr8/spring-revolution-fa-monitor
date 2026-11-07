@@ -326,7 +326,7 @@ footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--line);
   <div class="stamp">
     <div class="live"><span data-i18n="feed_updated">Feed updated</span> <span class="mono" id="stamp">…</span></div>
     <div id="stamp-note" data-i18n="times_note">All times Myanmar Standard Time (UTC+6:30)</div>
-    <div class="byline"><span data-i18n="by">by Stan</span> · <span class="mono">v1.0</span></div>
+    <div class="byline"><span data-i18n="by">by Stan</span> · <span class="mono">v1.1</span></div>
   </div>
 </header>
 
@@ -509,7 +509,7 @@ footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--line);
 
 <footer>
   <span data-i18n="foot">Compiled from public reporting; each item links to its original publisher. Tags are automated.</span>
-  <span><span data-i18n="by">by Stan</span> · <span class="mono">v1.0</span> · <span id="foot-src"></span></span>
+  <span><span data-i18n="by">by Stan</span> · <span class="mono">v1.1</span> · <span id="foot-src"></span></span>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
@@ -938,7 +938,7 @@ footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--line);
     svg.append("circle").attr("class", "node home").attr("r", 5).attr("cx", proj(home)[0]).attr("cy", proj(home)[1]);
     svg.append("text").attr("class", "big").attr("x", proj(home)[0] - 8).attr("y", proj(home)[1] + 14).attr("text-anchor", "end").text(DIP.geo.capital.name);
     attachTips(el.closest(".map-card"), g.select("circle"));
-    $("#travel-note").textContent = travelMode === "trips" ? t("trips_note", "{n} trips abroad to {c} cities in five and a half years", { n: DIP.geo.trips.length, c: byCity.length }) : t("visitors_note", "{n} senior visitors since the coup", { n: DIP.geo.visitors.length });
+    $("#travel-note").textContent = travelMode === "trips" ? t("trips_note", "{n} trips abroad to {c} cities since the coup", { n: DIP.geo.trips.length, c: byCity.length }) : t("visitors_note", "{n} senior visitors since the coup", { n: DIP.geo.visitors.length });
     // side
     const side = $("#travel-side");
     if (travelMode === "trips") {

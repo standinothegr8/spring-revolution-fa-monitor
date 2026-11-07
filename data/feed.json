@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-01T05:12:22Z",
+ "generated_at": "2026-11-07T18:08:46Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,27 +19,27 @@
   },
   {
    "id": "dvb",
-   "items": 13
+   "items": 21
   },
   {
    "id": "frontier",
-   "items": 9
+   "items": 7
   },
   {
    "id": "irrawaddy",
-   "items": 14
+   "items": 24
   },
   {
    "id": "isp",
-   "items": 5
+   "items": 9
   },
   {
    "id": "karen",
-   "items": 8
+   "items": 10
   },
   {
    "id": "myanmarnow",
-   "items": 9
+   "items": 16
   },
   {
    "id": "rfa",
@@ -47,10 +47,330 @@
   },
   {
    "id": "shan",
-   "items": 2
+   "items": 3
   }
  ],
  "items": [
+  {
+   "id": "f94188daa1",
+   "title": "RECONFIGURING SHAN STATE: A Sequenced Approach to Administrative Reform in a Federal Democratic Union",
+   "link": "https://english.shannews.org/archives/30424",
+   "date": "2026-11-07T16:19:24Z",
+   "summary": "An awareness-building report on armed competition over administrative status in Shan State and a sequenced path to federal reform.",
+   "source": "shan"
+  },
+  {
+   "id": "79375be4c4",
+   "title": "Myanmar Regime Plans April Vote in 55 Constituencies Despite Continued Clashes",
+   "link": "https://www.irrawaddy.com/news/politics/myanmar-regime-plans-april-vote-in-55-constituencies-despite-continued-clashes.html",
+   "date": "2026-11-06T12:52:03Z",
+   "summary": "The junta plans to extend voting into areas it recently retook, though its control remains limited and many conflict-hit areas stay excluded.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "fbf3e96c49",
+   "title": "For Myanmar's Buddhists, the pursuit of inner peace turns deadly as military targets monasteries",
+   "link": "https://myanmar-now.org/en/news/for-myanmars-buddhists-the-pursuit-of-inner-peace-turns-deadly-as-military-targets-monasteries/",
+   "date": "2026-11-06T11:31:02Z",
+   "summary": "Feature on junta attacks that have hit monasteries, which are central to Buddhist communities.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "27be09c75c",
+   "title": "UK-based consumer goods giant Unilever confirms departure from Myanmar",
+   "link": "https://myanmar-now.org/en/news/uk-based-consumer-goods-giant-unilever-confirms-departure-from-myanmar/",
+   "date": "2026-11-06T11:23:14Z",
+   "summary": "No reason was given; some believe the company struggled to get import licenses as the regime tightens restrictions.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "e649e434d6",
+   "title": "Over 2m Myanmar Migrants in Thailand Reject Regime's Identity Document",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/over-2m-myanmar-migrants-in-thailand-reject-regimes-identity-document.html",
+   "date": "2026-11-06T10:23:59Z",
+   "summary": "A boycott of the junta's new identity certificate process is growing, with workers, Thai labor groups and politicians calling for extraction centers to be scrapped.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "8ecfaa2c66",
+   "title": "China Wields Carrot and Stick at Beijing Meet, Regime Seeks Elections in Shan, and More",
+   "link": "https://www.irrawaddy.com/news/china-briefing/china-wields-carrot-and-stick-at-beijing-meet-regime-seeks-elections-in-shan-and-more.html",
+   "date": "2026-11-06T10:07:49Z",
+   "summary": "Weekly roundup; reports say China has lifted trade restrictions with areas held by friendly armed groups, cementing the status quo there.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "29b9d33a6c",
+   "title": "Arakan Army Faces Second Front at Bangladesh Border",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/arakan-army-faces-second-front-at-bangladesh-border.html",
+   "date": "2026-11-06T09:17:09Z",
+   "summary": "Junta-recruited Rohingya armed groups keep causing disruption in Maungdaw even after the army's withdrawal.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "8d2c1c1dfd",
+   "title": "Myanmar to hold by-elections in April, including in areas where fighting persists",
+   "link": "https://english.dvb.no/myanmar-to-hold-by-elections-in-april-including-in-areas-where-fighting-persists/",
+   "date": "2026-11-06T09:15:16Z",
+   "summary": "April 4 by-elections will cover 55 constituencies, some in towns recently retaken by the military and some in areas still in conflict.",
+   "source": "dvb"
+  },
+  {
+   "id": "6d3f147e11",
+   "title": "Airstrike on Sagaing hospital kills Myanmar doctor, medical student",
+   "link": "https://myanmar-now.org/en/news/airstrike-on-sagaing-hospital-kills-myanmar-doctor-medical-student/",
+   "date": "2026-11-06T09:05:31Z",
+   "summary": "Days after a Rakhine clinic strike killed five, a junta air attack on a hospital killed a doctor and a medical student.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "be4d603c85",
+   "title": "'Moment of Disgust': Charles Santiago slams Malaysia for hosting Min Aung Hlaing",
+   "link": "https://english.dvb.no/moment-of-disgust-charles-santiago-slams-malaysia-for-hosting-min-aung-hlaing/",
+   "date": "2026-11-06T09:04:43Z",
+   "summary": "A former Malaysian lawmaker criticizes Malaysia's hosting of the junta leader and its deportations of Myanmar nationals.",
+   "source": "dvb"
+  },
+  {
+   "id": "d0e59a31fe",
+   "title": "Myanmar military and KNU exchange blame over shelling on Thai territory",
+   "link": "https://myanmar-now.org/en/news/myanmar-military-and-knu-exchange-blame-over-shelling-on-thai-territory/",
+   "date": "2026-11-06T08:08:28Z",
+   "summary": "Thailand's defense chief summoned the Myanmar military attache after artillery fire damaged buildings and injured a Thai woman in late October.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "e1101b8e06",
+   "title": "Three Female Students Killed in Junta Drone Attack on Karen Bible School",
+   "link": "https://karennews.org/2026/11/three-female-students-killed-in-junta-drone-attack-on-karen-bible-school/",
+   "date": "2026-11-06T04:50:09Z",
+   "summary": "Junta forces launched coordinated airstrikes and drone attacks on November 3, killing three students at a Bible school.",
+   "source": "karen"
+  },
+  {
+   "id": "56e7d92d70",
+   "title": "KNU Says Relations With Thailand Unchanged Despite Myanmar Junta Warnings",
+   "link": "https://karennews.org/2026/11/knu-says-relations-with-thailand-unchanged-despite-myanmar-junta-warnings/",
+   "date": "2026-11-06T04:40:52Z",
+   "summary": "The junta sent a warning letter to the Township Border Committee urging Thai border authorities to curb ties with the KNU.",
+   "source": "karen"
+  },
+  {
+   "id": "7cf226986d",
+   "title": "After fleeing persecution in Myanmar, Rohingya struggle to belong in Malaysia",
+   "link": "https://english.dvb.no/after-fleeing-persecution-in-myanmar-rohingya-struggle-to-belong-in-malaysia/",
+   "date": "2026-11-06T03:16:30Z",
+   "summary": "Rohingya refugees in Malaysia face detention fears, limited access to mosques and loss of community ties.",
+   "source": "dvb"
+  },
+  {
+   "id": "563b3436b4",
+   "title": "Belarus, Myanmar's financial crisis and the search for regime survival",
+   "link": "https://english.dvb.no/belarus-myanmars-financial-crisis-and-the-search-for-regime-survival/",
+   "date": "2026-11-05T22:51:57Z",
+   "summary": "Opinion piece on the junta's cooperation with Belarus, covering loans, energy plans and whether they strengthen the regime.",
+   "source": "dvb"
+  },
+  {
+   "id": "024b6a9a5e",
+   "title": "Unilever to sell Myanmar joint venture stake, deal expected to close in 2027",
+   "link": "https://english.dvb.no/unilever-to-sell-myanmar-joint-venture-stake-deal-expected-to-close-in-2027/",
+   "date": "2026-11-05T22:11:52Z",
+   "summary": "Unilever agreed to sell its stake in its Myanmar joint venture to an affiliate of its local partner, with completion expected in 2027.",
+   "source": "dvb"
+  },
+  {
+   "id": "5dc2db6ed7",
+   "title": "Japan denies seeking Myanmar's removal from FATF blacklist",
+   "link": "https://english.dvb.no/japan-denies-seeking-myanmars-removal-from-fatf-blacklist/",
+   "date": "2026-11-05T22:05:22Z",
+   "summary": "Japan's Finance Ministry rejected a Reuters report; Myanmar remains listed after the October FATF meeting.",
+   "source": "dvb"
+  },
+  {
+   "id": "ce3fe0ca42",
+   "title": "Myanmar migrants in Thailand petition NUG for ID; NLD calls on ASEAN not to undermine democracy",
+   "link": "https://english.dvb.no/myanmar-migrants-in-thailand-petition-nug-for-id-nld-calls-on-asean-not-to-undermine-democracy/",
+   "date": "2026-11-05T21:43:00Z",
+   "summary": "Migrants gathered over 1.2 million signatures asking the NUG for identity documents; the NLD urged ASEAN not to legitimize the military leadership.",
+   "source": "dvb"
+  },
+  {
+   "id": "730615757c",
+   "title": "China eases trade restrictions at select border gates in Kachin and Shan states",
+   "link": "https://myanmar-now.org/en/news/china-eases-trade-restrictions-at-select-border-gates-in-kachin-and-shan-states/",
+   "date": "2026-11-05T11:39:55Z",
+   "summary": "China relaxed limits at some border gates late last month, but not at the TNLA's sole gate or two key KIA gates.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "6ae3cbca20",
+   "title": "Hurry Up With Our Investment Projects, China tells Myanmar Regime",
+   "link": "https://www.irrawaddy.com/news/myanmar-china-watch/hurry-up-with-our-investment-projects-china-tells-myanmar-regime.html",
+   "date": "2026-11-05T09:24:52Z",
+   "summary": "Beijing is reportedly growing exasperated that the junta keeps asking for money and support without delivering on its promises.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "1025044dff",
+   "title": "Military recaptures Ngapyi Island village as fighting with Arakan Army continues",
+   "link": "https://english.dvb.no/military-recaptures-ngapyi-island-village-as-fighting-with-arakan-army-continues/",
+   "date": "2026-11-05T08:06:07Z",
+   "summary": "Regime forces reportedly retook a village on Ngapyi Island while fighting continues; the Arakan Army says the island remains under its control.",
+   "source": "dvb"
+  },
+  {
+   "id": "437a99a462",
+   "title": "Kyat Slump Disrupts Thai Border Trade as Import Costs Rise",
+   "link": "https://www.irrawaddy.com/business/kyat-slump-disrupts-thai-border-trade-as-import-costs-rise.html",
+   "date": "2026-11-05T06:30:38Z",
+   "summary": "The kyat's sharp fall against the baht and dollar has halted some border deals and raised fears of further inflation.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "132db72bff",
+   "title": "Thai Foreign Minister to Visit Myanmar Ahead of ASEAN Summit",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/thai-foreign-minister-to-visit-myanmar-ahead-of-asean-summit.html",
+   "date": "2026-11-05T05:01:39Z",
+   "summary": "Bangkok wants Myanmar's participation restored in high-level ASEAN meetings despite border tensions and doubts about the junta's legitimacy.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "c3b769550f",
+   "title": "Myanmar's NUG Warns US Against Prioritizing Its Interests Over Peace",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmars-nug-warns-us-against-prioritizing-its-interests-over-peace.html",
+   "date": "2026-11-04T13:08:53Z",
+   "summary": "The civilian opposition says the new US strategy could push democracy and federalism aside for economic interests and closer junta ties.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "04e0afbecf",
+   "title": "Is Myanmar's Regime Preparing Another 'Summit Surprise'?",
+   "link": "https://www.irrawaddy.com/opinion/editorial/is-myanmars-regime-preparing-another-summit-surprise.html",
+   "date": "2026-11-04T09:52:09Z",
+   "summary": "Editorial ahead of an ASEAN leaders' meeting, recalling the junta's record of escalating attacks on civilians around regional summits.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "1cd8482a55",
+   "title": "Top UN court to rule Nov 19 on Myanmar/Rohingya genocide case",
+   "link": "https://myanmar-now.org/en/news/top-un-court-to-rule-nov-19-on-myanmar-rohingya-genocide-case/",
+   "date": "2026-11-04T05:53:15Z",
+   "summary": "After seven years of deliberation, the ICJ will issue its verdict on whether Myanmar committed genocide against the Rohingya.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "bae093b088",
+   "title": "Thailand's New Deals with Myanmar and Washington's Changing Priorities",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/thailands-new-deals-with-myanmar-and-washingtons-changing-priorities.html",
+   "date": "2026-11-04T05:24:48Z",
+   "summary": "Thai cooperation with Myanmar and renewed US engagement could strengthen the junta's intelligence and its monitoring of opponents.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "31d9aa77da",
+   "title": "Myanmar opposition forces hopeful that U.S. strategy could bring about peace",
+   "link": "https://www.rfa.org/english/myanmar/2026/11/04/myanmar-washington-strategy-strategy-rare-earth-burma/",
+   "date": "2026-11-04T02:15:38Z",
+   "summary": "Washington's framework includes peacemaking to increase regional influence and provide access to rare earths.",
+   "source": "rfa"
+  },
+  {
+   "id": "4b0953b6cc",
+   "title": "US prioritises own interests over Myanmar's democracy in new strategy statement",
+   "link": "https://myanmar-now.org/en/news/us-prioritises-own-interests-over-myanmars-democracy-in-new-strategy-statement/",
+   "date": "2026-11-03T11:51:24Z",
+   "summary": "A new US document spells out what Washington wants from Myanmar while playing down the country's political aspirations.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "36fab1dcf3",
+   "title": "Myanmar military airstrikes on two schools kill seven, including children",
+   "link": "https://myanmar-now.org/en/news/myanmar-military-airstrikes-on-two-schools-kill-seven-including-children/",
+   "date": "2026-11-03T11:43:42Z",
+   "summary": "Strikes on two schools, which international law protects, have left people feeling there are no safe places left.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "73348a996c",
+   "title": "Min Zin's freedom must be first on the Trump-Xi summit agenda",
+   "link": "https://ispmyanmar.com/min-zins-freedom-must-be-first-on-the-trump-xi-summit-agenda/",
+   "date": "2026-11-03T10:14:00Z",
+   "summary": "As the summit between President Trump and China's Xi Jinping gets under way, the case of detained American scholar Min Zin should come first.",
+   "source": "isp"
+  },
+  {
+   "id": "cc995e7f5b",
+   "title": "Women's League of Burma Urges International Support for Locally Led Women, Peace, and Security Initiatives",
+   "link": "https://karennews.org/2026/11/womens-league-of-burma-urges-international-support-for-locally-led-women-peace-and-security-initiatives/",
+   "date": "2026-11-02T06:18:51Z",
+   "summary": "Addressing delegates on October 26, the WLB called for direct international support to locally led initiatives.",
+   "source": "karen"
+  },
+  {
+   "id": "e74d3bd0e1",
+   "title": "Educated Youth Needed for Kawthoolei Administration, KNU Says",
+   "link": "https://karennews.org/2026/10/educated-youth-needed-for-kawthoolei-administration-knu-says/",
+   "date": "2026-10-30T14:00:49Z",
+   "summary": "KNU spokesperson highlighted human resource gaps in Kawthoolei's administration.",
+   "source": "karen"
+  },
+  {
+   "id": "6612c2ddd8",
+   "title": "Property Prices Surge in DKBA Territory as Businesses, Scam Hubs Relocate",
+   "link": "https://karennews.org/2026/10/property-prices-surge-in-dkba-territory-as-businesses-scam-hubs-relocate/",
+   "date": "2026-10-29T15:42:10Z",
+   "summary": "Sonseemyaing, south of Myawaddy, has seen a property boom as businesses and scam hubs move into DKBA territory.",
+   "source": "karen"
+  },
+  {
+   "id": "9701885a21",
+   "title": "Thai Border Villagers Protest Stray Artillery Shells Fired From Myanmar",
+   "link": "https://karennews.org/2026/10/thai-border-villagers-protest-stray-artillery-shells-fired-from-myanmar/",
+   "date": "2026-10-29T15:31:33Z",
+   "summary": "Demonstrators from four village wards presented five demands to Thai authorities after shells landed on Thai soil.",
+   "source": "karen"
+  },
+  {
+   "id": "7fff4b8adb",
+   "title": "Declining Humanitarian Aid Forces Student Dropouts in Thai-Myanmar Border Refugee Camps",
+   "link": "https://karennews.org/2026/10/declining-humanitarian-aid-forces-student-dropouts-in-thai-myanmar-border-refugee-camps/",
+   "date": "2026-10-25T15:05:12Z",
+   "summary": "Cuts by The Border Consortium have deepened household hardship in the camps and pushed students out of school.",
+   "source": "karen"
+  },
+  {
+   "id": "c73b11954f",
+   "title": "Dr. Cynthia Maung Accepts Okinawa Peace Prize, Calls for Urgent Safeguards for Civilians and Health Workers",
+   "link": "https://karennews.org/2026/10/dr-cynthia-maung-accepts-okinawa-peace-prize-calls-for-urgent-safeguards-for-civilians-and-health-workers/",
+   "date": "2026-10-21T04:52:45Z",
+   "summary": "Accepting the 13th Okinawa Peace Prize in Naha, she called for protection of civilians and health workers.",
+   "source": "karen"
+  },
+  {
+   "id": "33575ac8b3",
+   "title": "US adds wrongful detention warning to China travel advisory, citing risks to Americans",
+   "link": "https://ispmyanmar.com/us-adds-wrongful-detention-warning-to-china-travel-advisory-citing-risks-to-americans/",
+   "date": "2026-10-20T07:14:00Z",
+   "summary": "The US State Department on October 19 added a wrongful-detention risk designation to its China travel advisory, following the detention of Min Zin.",
+   "source": "isp"
+  },
+  {
+   "id": "ecc945db96",
+   "title": "Democracy groups urge China to free U.S. analyst Min Zin",
+   "link": "https://ispmyanmar.com/democracy-groups-urge-china-to-free-u-s-analyst-min-zin/",
+   "date": "2026-10-19T05:38:00Z",
+   "summary": "Democracy groups urge China to free U.S. analyst Min Zin.",
+   "source": "isp"
+  },
+  {
+   "id": "a231382f7e",
+   "title": "What should Myanmar expect from Singapore's ASEAN Chairmanship?",
+   "link": "https://ispmyanmar.com/what-should-myanmar-expect-from-singapores-asean-chairmanship/",
+   "date": "2026-10-19T04:39:42Z",
+   "summary": "The significance of Singapore's chairmanship will depend on what benchmarks ASEAN can develop and enforce on Myanmar.",
+   "source": "isp"
+  },
   {
    "id": "406f487025",
    "title": "KIA captures hill-top outpost as fighting resumes in Mongmit",
@@ -188,14 +508,6 @@
    "source": "myanmarnow"
   },
   {
-   "id": "106696d5b4",
-   "title": "Malaysia starts sending Myanmar migrants home",
-   "link": "https://www.frontiermyanmar.net/en/malaysia-starts-sending-myanmar-migrants-home/",
-   "date": "2026-09-30T02:16:10Z",
-   "summary": "Malaysia began sending back around 1,500 Myanmar nationals on Tuesday, the government confirmed, as it launched a scheme that rights groups say may endanger migrants by returning them to the war-torn country.",
-   "source": "frontier"
-  },
-  {
    "id": "8a52be4171",
    "title": "Thailand's government approves emergency funding after deadly floods that impacted millions",
    "link": "https://english.dvb.no/thailands-government-approves-emergency-funding-after-deadly-floods-that-impacted-millions/",
@@ -226,6 +538,14 @@
    "date": "2026-09-30T01:30:37Z",
    "summary": "Regime troops have destroyed 866 small-scale oil wells and refineries operated by residents in Pakokku and Myaing townships since Sept. 18.",
    "source": "dvb"
+  },
+  {
+   "id": "106696d5b4",
+   "title": "Malaysia starts sending Myanmar migrants home",
+   "link": "https://www.frontiermyanmar.net/en/malaysia-starts-sending-myanmar-migrants-home/",
+   "date": "2026-09-30T00:00:00Z",
+   "summary": "Malaysia began sending back around 1,500 Myanmar nationals on Tuesday, the government confirmed, as it launched a scheme that rights groups say may endanger migrants by returning them to the war-torn country.",
+   "source": "frontier"
   },
   {
    "id": "43edfc9eab",
@@ -279,7 +599,7 @@
    "id": "d369a57dcc",
    "title": "From city to jungle: Yangon nurse opens clinic in war-torn Karenni State",
    "link": "https://www.frontiermyanmar.net/en/from-city-to-jungle-yangon-nurse-opens-clinic-in-war-torn-karenni-state/",
-   "date": "2026-09-29T02:54:26Z",
+   "date": "2026-09-29T00:00:00Z",
    "summary": "In the remote mountains of Kayah State, a small clinic provides essential healthcare to people unable to access bigger hospitals.",
    "source": "frontier"
   },
@@ -287,7 +607,7 @@
    "id": "f6bfdb8393",
    "title": "Myanmar military airstrike kills 33 in market area",
    "link": "https://www.frontiermyanmar.net/en/myanmar-military-airstrike-kills-33-in-market-area/",
-   "date": "2026-09-29T02:14:08Z",
+   "date": "2026-09-29T00:00:00Z",
    "summary": "A regime airstrike on a market in western Myanmar killed 33 people on Monday and wounded 36 more, the Arakan Army, which controls the area, said in a statement.",
    "source": "frontier"
   },
@@ -351,7 +671,7 @@
    "id": "0bdf5d8336",
    "title": "Everyone's problem: Rare earths, toxic waters",
    "link": "https://www.frontiermyanmar.net/en/everyones-problem-rare-earths-toxic-waters/",
-   "date": "2026-09-28T01:59:08Z",
+   "date": "2026-09-28T00:00:00Z",
    "summary": "This edition examines the impact of rare earth mining in eastern Shan State and how unregulated industry pollution affects communities in Myanmar, Thailand and the wider Mekong region.",
    "source": "frontier"
   },
@@ -396,14 +716,6 @@
    "source": "irrawaddy"
   },
   {
-   "id": "1cf0ad8b61",
-   "title": "Min Aung Hlaing's interview",
-   "link": "https://www.frontiermyanmar.net/en/min-aung-hlaings-interview/",
-   "date": "2026-09-25T10:01:28Z",
-   "summary": "Min Aung Hlaing gives his first interview to a Western outlet since the coup, the MNDAA holds talks with the junta, and a report details women political prisoner abuse.",
-   "source": "frontier"
-  },
-  {
    "id": "865714514d",
    "title": "China Fires Warning Shots as Regime Jets Circle KIA's Border HQ",
    "link": "https://www.irrawaddy.com/news/burma/china-fires-warning-shots-as-regime-jets-circle-kias-border-hq.html",
@@ -428,10 +740,18 @@
    "source": "karen"
   },
   {
+   "id": "1cf0ad8b61",
+   "title": "Min Aung Hlaing's interview",
+   "link": "https://www.frontiermyanmar.net/en/min-aung-hlaings-interview/",
+   "date": "2026-09-25T00:00:00Z",
+   "summary": "Min Aung Hlaing gives his first interview to a Western outlet since the coup, the MNDAA holds talks with the junta, and a report details women political prisoner abuse.",
+   "source": "frontier"
+  },
+  {
    "id": "af39424cdc",
    "title": "Is the 'armed group' label still appropriate for the Arakan Army?",
    "link": "https://www.frontiermyanmar.net/en/is-the-armed-group-label-still-appropriate-for-the-arakan-army/",
-   "date": "2026-09-25T02:05:38Z",
+   "date": "2026-09-25T00:00:00Z",
    "summary": "With the Arakan Army now controlling most of Rakhine State as a de facto government, Dhaka should take note and not treat it as just another militant group.",
    "source": "frontier"
   },
@@ -439,7 +759,7 @@
    "id": "cbd42ce9f9",
    "title": "Malaysia's migrant return plan chills Myanmar Rohingya",
    "link": "https://www.frontiermyanmar.net/en/malaysias-migrant-return-plan-chills-myanmar-rohingya/",
-   "date": "2026-09-24T04:07:51Z",
+   "date": "2026-09-24T00:00:00Z",
    "summary": "As a Rohingya exile who abandoned his life in Malaysia to return to Myanmar, Ismail's bleak prospects may portend what awaits others caught in Kuala Lumpur's migrant crackdown.",
    "source": "frontier"
   },
@@ -466,86 +786,6 @@
    "date": "2026-09-24T00:00:00Z",
    "summary": "Magway Region experienced the highest concentration of airstrikes during General Ye Win Oo's five-month tenure, with schools and hospitals among civilian areas affected.",
    "source": "isp"
-  },
-  {
-   "id": "c1da4effae",
-   "title": "Myanmar coup leader claims 'lenient' on Suu Kyi: report",
-   "link": "https://myanmar-now.org/en/news/myanmar-coup-leader-claims-lenient-on-suu-kyi-report/",
-   "date": "2026-09-23T11:39:54Z",
-   "summary": "After 5 years of regime atrocities which has left thousands of civilians dead, junta leader Min Aung Hlaing said in a Time interview that he made every possible effort to prevent the situation from reaching this point",
-   "source": "myanmarnow"
-  },
-  {
-   "id": "7a5d010c0e",
-   "title": "Plainclothes Junta Units Step Up Forced Conscription Abductions in Karen State Capital",
-   "link": "https://karennews.org/2026/09/plainclothes-junta-units-step-up-forced-conscription-abductions-in-karen-state-capital/",
-   "date": "2026-09-23T08:26:12Z",
-   "summary": "The sudden spike in arbitrary arrests follows leaked directives ordering regional authorities to aggressively fulfill strict recruitment quotas for upcoming conscription cycles.",
-   "source": "karen"
-  },
-  {
-   "id": "2ed412875f",
-   "title": "Myanmar Junta Shells Karen State Villages Following Deadly Resistance Drone Strike",
-   "link": "https://karennews.org/2026/09/myanmar-junta-shells-karen-state-villages-following-deadly-resistance-drone-strike/",
-   "date": "2026-09-22T14:02:11Z",
-   "summary": "The KNLA and allied forces launched a drone strike against an artillery battalion near Kawkareik town; MOC 12 retaliated with heavy artillery on nearby villages.",
-   "source": "karen"
-  },
-  {
-   "id": "4ab00686bd",
-   "title": "An airstrike and a father's sorrow in Rakhine",
-   "link": "https://www.frontiermyanmar.net/en/an-airstrike-and-a-fathers-sorrow-in-rakhine/",
-   "date": "2026-09-22T02:28:57Z",
-   "summary": "A regime airstrike in Rakhine State's Kyauktaw Township in June killed eight civilians, including the wife and son of Ko Sithu Hein.",
-   "source": "frontier"
-  },
-  {
-   "id": "9f8a4a8fc4",
-   "title": "'Modern day slavery:' Myanmar's military swells ranks through corruption and deceit",
-   "link": "https://www.rfa.org/english/myanmar/2026/09/20/burma-forced-conscription-human-trafficking/",
-   "date": "2026-09-20T00:00:00Z",
-   "summary": "Investigation reveals Myanmar military junta has trafficked thousands of young men through forced conscription since 2021 coup, involving corruption and human trafficking networks.",
-   "source": "rfa"
-  },
-  {
-   "id": "fb4f2ab50a",
-   "title": "Norway probes Telenor",
-   "link": "https://www.frontiermyanmar.net/en/norway-probes-telenor/",
-   "date": "2026-09-18T10:18:54Z",
-   "summary": "Norway investigating Telenor over alleged Myanmar crimes while the junta targets the UN envoy, and Malaysia seeks Rohingya repatriation talks.",
-   "source": "frontier"
-  },
-  {
-   "id": "563946cb96",
-   "title": "Cyber Scam Operations Relocate to DKBA-Controlled Territory Amid Escalating Border Clashes",
-   "link": "https://karennews.org/2026/09/cyber-scam-operations-relocate-to-dkba-controlled-territory-amid-escalating-border-clashes/",
-   "date": "2026-09-17T07:29:52Z",
-   "summary": "Escalating junta bombardments near the Thai border have forced Chinese syndicate operators to abandon their compounds for DKBA-held areas.",
-   "source": "karen"
-  },
-  {
-   "id": "fe428b18db",
-   "title": "Over 150 Junta Troops Killed in Strategic Karen State Town, KNU Says",
-   "link": "https://karennews.org/2026/09/over-150-junta-troops-killed-in-strategic-karen-state-town-knu-says/",
-   "date": "2026-09-15T08:31:47Z",
-   "summary": "Since early May, junta forces have launched offensives along the Hpapun-Kamarmaung Road to retake Hpapun Town.",
-   "source": "karen"
-  },
-  {
-   "id": "824d63985d",
-   "title": "Myanmar Junta Destroyed 34 Schools in Karen Territory Over Two Years, KNU Says",
-   "link": "https://karennews.org/2026/09/myanmar-junta-destroyed-34-schools-in-karen-territory-over-two-years-knu-says/",
-   "date": "2026-09-14T03:42:53Z",
-   "summary": "Attacks between September 2024 and September 2026 across all seven KNU districts involved repeated airstrikes and artillery shelling, the Karen Education and Culture Department said.",
-   "source": "karen"
-  },
-  {
-   "id": "3669ea6c1e",
-   "title": "Myanmar Militia Relocating Chinese Scam Operations to KNU Territory Near Thai Border",
-   "link": "https://karennews.org/2026/09/myanmar-militia-relocating-chinese-scam-operations-to-knu-territory-near-thai-border/",
-   "date": "2026-09-14T03:38:52Z",
-   "summary": "The KNA, formerly the junta-aligned Border Guard Force, is providing armed escorts to transport scam operators into territory where KNU Brigade 7 operates.",
-   "source": "karen"
   }
  ]
 }
