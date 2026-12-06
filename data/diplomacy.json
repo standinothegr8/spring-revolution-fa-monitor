@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-08",
+ "as_of": "2026-12-06",
  "events": [
   {
    "d": "2021-02-01",
@@ -1172,6 +1172,212 @@
    "t": "Junta schedules 4 April by-elections in 55 constituencies, including contested areas",
    "n": "Extends voting to towns recently retaken; many conflict-hit areas remain excluded.",
    "s": "DVB; Irrawaddy"
+  },
+  {
+   "d": "2026-11-09",
+   "who": "INTL",
+   "cp": [
+    "Bangladesh"
+   ],
+   "k": "meeting",
+   "t": "Bangladesh confirms it is talking to both the regime and the Arakan Army on the Rohingya crisis",
+   "n": "Dhaka later appealed for global action on repatriation as the refugee population reached 1.5 million.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-10",
+   "who": "NUG",
+   "cp": [
+    "South Korea",
+    "France"
+   ],
+   "k": "visit",
+   "t": "Resistance coalition SCEF visits South Korea; NUG foreign minister heads to the Paris Peace Forum",
+   "n": "A side meeting with President Macron was being prepared; its outcome is not confirmed.",
+   "s": "DVB (citing BBC)"
+  },
+  {
+   "d": "2026-11-13",
+   "who": "INTL",
+   "cp": [
+    "Thailand"
+   ],
+   "k": "statement",
+   "t": "Thailand offers to mediate between the regime and two ethnic armed groups",
+   "n": "The KNU and KNPP replied that they would join Thai-brokered talks only through the SCEF coalition.",
+   "s": "DVB; Karen News"
+  },
+  {
+   "d": "2026-11-15",
+   "who": "INTL",
+   "cp": [
+    "ASEAN",
+    "Philippines"
+   ],
+   "k": "multilateral",
+   "t": "ASEAN's Manila summit keeps Myanmar's leader and foreign minister barred",
+   "n": "Myanmar was represented by a director-general; leaders said full representation could return gradually with sustained progress on the Five-Point Consensus.",
+   "s": "DVB (AP, Reuters)"
+  },
+  {
+   "d": "2026-11-16",
+   "who": "INTL",
+   "cp": [
+    "India"
+   ],
+   "k": "aid",
+   "t": "Nearly 15,000 Myanmar refugees deported from India are stranded on the Sagaing border",
+   "n": "India's deportations add a third front to the returns already under way from Malaysia and Thailand.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-18",
+   "who": "SAC",
+   "cp": [
+    "ASEAN"
+   ],
+   "k": "statement",
+   "t": "Min Aung Hlaing accuses ASEAN of unfair treatment after the summit",
+   "n": "The complaint followed the decision to keep his government's senior officials out of leaders' meetings.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-18",
+   "who": "INTL",
+   "cp": [
+    "Malaysia",
+    "UNHCR"
+   ],
+   "k": "aid",
+   "t": "Malaysia has deported over 12,000 Myanmar nationals since January; UNHCR pauses registration",
+   "n": "The government took over refugee registration on 19 November; a further 1,500 returns were planned in December despite objections.",
+   "s": "DVB; Myanmar Now"
+  },
+  {
+   "d": "2026-11-19",
+   "who": "INTL",
+   "cp": [
+    "ICJ",
+    "The Gambia"
+   ],
+   "k": "legal",
+   "t": "ICJ rules 9–6 that Myanmar committed genocide against the Rohingya",
+   "n": "The final judgment orders safe return, reparations and prosecutions, and cannot be appealed.",
+   "s": "DVB (AP)"
+  },
+  {
+   "d": "2026-11-19",
+   "who": "INTL",
+   "cp": [
+    "United Kingdom"
+   ],
+   "k": "sanction",
+   "t": "UK expels Myanmar's defence attaché, then sanctions five senior officers",
+   "n": "London also announced plans for an aviation fuel export ban and more aid, and requested a UN Security Council meeting.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-20",
+   "who": "SAC",
+   "cp": [
+    "ICJ"
+   ],
+   "k": "statement",
+   "t": "Regime calls the genocide ruling unfair and says it will not fully comply",
+   "n": "A spokeswoman cited the split vote; on 27 November Min Aung Hlaing said Myanmar would refuse to fully carry out the court's orders.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-21",
+   "who": "NUG",
+   "cp": [
+    "KNU"
+   ],
+   "k": "statement",
+   "t": "NUG and KNU welcome the ICJ ruling and urge a halt to arms and aviation fuel for the regime",
+   "n": "Foreign Minister Zin Mar Aung called the judgment a turning point.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-27",
+   "who": "SAC",
+   "cp": [
+    "Vietnam",
+    "Cambodia",
+    "Laos",
+    "Thailand"
+   ],
+   "k": "visit",
+   "t": "Min Aung Hlaing attends the CLMV and ACMECS summits in Hanoi",
+   "n": "His second trip to an ASEAN capital in two months, a week after the genocide ruling; analysts called the summits symbolic.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-29",
+   "who": "INTL",
+   "cp": [
+    "Thailand"
+   ],
+   "k": "sanction",
+   "t": "Thailand to ban exports of chemicals used in Myanmar's rare earth mining",
+   "n": "Follows a Thai probe into river pollution from mines across the border in Shan State.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-11-30",
+   "who": "SAC",
+   "cp": [
+    "China"
+   ],
+   "k": "statement",
+   "t": "Junta suspends trade at a China border crossing as a dispute with Beijing deepens",
+   "n": "The closure came less than two weeks after Min Aung Hlaing rejected Chinese efforts to reopen the trade corridor.",
+   "s": "Myanmar Now"
+  },
+  {
+   "d": "2026-12-01",
+   "who": "INTL",
+   "cp": [
+    "United Nations"
+   ],
+   "k": "conflict",
+   "t": "UN 'appalled' as airstrikes kill more than 60 in a weekend after the genocide ruling",
+   "n": "Strikes hit a school, a wedding and homes; Amnesty called for a Security Council referral to the ICC and a halt to jet fuel supplies.",
+   "s": "Myanmar Now; Amnesty International"
+  },
+  {
+   "d": "2026-12-02",
+   "who": "INTL",
+   "cp": [
+    "United Nations"
+   ],
+   "k": "multilateral",
+   "t": "UN Credentials Committee defers again; Kyaw Moe Tun keeps Myanmar's seat",
+   "n": "The regime had revoked his status in September and put forward its own candidate.",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-12-03",
+   "who": "SAC",
+   "cp": [
+    "India"
+   ],
+   "k": "statement",
+   "t": "Junta seeks Indian mediation with Chin forces while stepping up bombing of Chin State",
+   "n": "It reportedly offered federalism and autonomy if Chin groups remain in Myanmar; fighters are sceptical.",
+   "s": "Myanmar Now"
+  },
+  {
+   "d": "2026-12-03",
+   "who": "INTL",
+   "cp": [
+    "China",
+    "United States"
+   ],
+   "k": "legal",
+   "t": "China moves detained US scholar Min Zin to a criminal detention facility",
+   "n": "Six months after his arrest in Yunnan, no charges have been disclosed, the State Department says.",
+   "s": "DVB (Reuters); ISP-Myanmar"
   }
  ],
  "positions": [
@@ -1181,8 +1387,8 @@
    "nug": 1,
    "sanc": false,
    "arms": true,
-   "trend": "deepening",
-   "pos": "Stability and border interests first. Brokered the 2024–25 northern ceasefires, pressed MNDAA and TNLA to the table, hosted Min Aung Hlaing twice in 2025 and backed the election. Enforces its border by force when needed (Laiza, Sep 2026)."
+   "trend": "deepening, with friction",
+   "pos": "Stability and border interests first. Brokered the 2024–25 northern ceasefires, pressed MNDAA and TNLA to the table, hosted Min Aung Hlaing twice in 2025 and backed the election. Enforces its border by force when needed (Laiza, Sep 2026). Late 2026 brought friction: the junta closed a border crossing after rejecting Chinese terms for reopening the trade corridor."
   },
   {
    "c": "Russia",
@@ -1209,7 +1415,7 @@
    "sanc": false,
    "arms": true,
    "trend": "normalising",
-   "pos": "Act East, Kaladan project and Manipur–Chin border security. Modi met Min Aung Hlaing at BIMSTEC (2025); observers sent to the election. Working-level contact with the Arakan Army and Chin groups."
+   "pos": "Act East, Kaladan project and Manipur–Chin border security. Modi met Min Aung Hlaing at BIMSTEC (2025); observers sent to the election. Working-level contact with the Arakan Army and Chin groups. Late 2026: mass pushbacks of refugees to Sagaing, while the junta sought Indian mediation with Chin forces."
   },
   {
    "c": "Bangladesh",
@@ -1226,8 +1432,8 @@
    "nug": 2,
    "sanc": false,
    "arms": false,
-   "trend": "eroding consensus",
-   "pos": "Five-Point Consensus plus leader-level exclusion since Oct 2021. Envoys meet the junta each year; Indonesia and Malaysia have also engaged the NUG. The 2026 'elected' government tests whether exclusion holds."
+   "trend": "holding, under strain",
+   "pos": "Five-Point Consensus plus leader-level exclusion since Oct 2021. Envoys meet the junta each year; Indonesia and Malaysia have also engaged the NUG. The 2026 'elected' government tests whether exclusion holds. November 2026: the Manila summit kept the bar on Myanmar's leader and foreign minister, with a gradual return tied to progress."
   },
   {
    "c": "Malaysia",
@@ -1267,12 +1473,12 @@
   },
   {
    "c": "Vietnam",
-   "sac": 2,
+   "sac": 3,
    "nug": 0,
    "sanc": false,
    "arms": false,
    "trend": "steady",
-   "pos": "Non-interference; attends Thai-led informal tracks."
+   "pos": "Non-interference; attends Thai-led informal tracks. Hosted Min Aung Hlaing at the CLMV and ACMECS summits in Hanoi in November 2026."
   },
   {
    "c": "Singapore",
@@ -1334,8 +1540,8 @@
    "nug": 2,
    "sanc": true,
    "arms": false,
-   "trend": "steady",
-   "pos": "UNSC penholder on Myanmar; steady sanctions; hosts an NUG office; ICJ intervener."
+   "trend": "hardening",
+   "pos": "UNSC penholder on Myanmar; steady sanctions; hosts an NUG office; ICJ intervener. After the ICJ genocide ruling it expelled the defence attaché, sanctioned five officers and began work on a jet fuel export ban."
   },
   {
    "c": "Australia",
@@ -1379,8 +1585,8 @@
    "nug": 2,
    "sanc": false,
    "arms": false,
-   "trend": "stalled",
-   "pos": "Kyaw Moe Tun keeps Myanmar's seat by annual deferral. Resolution 2669 (2022) was the high point; Special Envoy Bishop and Special Rapporteur Currie now focus on Rohingya return conditions and airstrikes."
+   "trend": "accountability reopened",
+   "pos": "Kyaw Moe Tun keeps Myanmar's seat by annual deferral. Resolution 2669 (2022) was the high point; Special Envoy Bishop and Special Rapporteur Currie now focus on Rohingya return conditions and airstrikes. The ICJ ruled in November 2026 that Myanmar committed genocide; the Credentials Committee again left the seat with Kyaw Moe Tun."
   }
  ],
  "trends": [
@@ -1390,7 +1596,7 @@
   },
   {
    "h": "ASEAN's exclusion formula is eroding rather than breaking",
-   "p": "The non-political-representative rule has held at every summit since October 2021, but the substance moved elsewhere: Thailand's informal ministerial track (from Dec 2022), the Mae Sot corridor, Malaysia's dual engagement, and the Philippine chair's 2026 review. Watch whether the post-election government is seated at the 2026 summits. In October 2026 Anwar hosted Min Aung Hlaing in Putrajaya and pledged to work toward Myanmar's full reintegration, and Thailand is lobbying to restore its seat before the next summit."
+   "p": "The non-political-representative rule has held at every summit since October 2021, but the substance moved elsewhere: Thailand's informal ministerial track (from Dec 2022), the Mae Sot corridor, Malaysia's dual engagement, and the Philippine chair's 2026 review. Watch whether the post-election government is seated at the 2026 summits. In October 2026 Anwar hosted Min Aung Hlaing in Putrajaya and pledged to work toward Myanmar's full reintegration, and Thailand is lobbying to restore its seat before the next summit. The Manila summit (15–17 November) held the line: Myanmar's leader and foreign minister stayed barred, with a gradual return promised only for sustained progress, and Min Aung Hlaing called the treatment unfair."
   },
   {
    "h": "The NUG won legislatures, not governments",
@@ -1402,11 +1608,11 @@
   },
   {
    "h": "Sanctions plateaued in 2024 and the US pulled back in 2025",
-   "p": "Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe. Since September 2026 Washington has gone further: direct talks with Min Aung Hlaing's government, another delisting, and a strategy that puts scam centres, rare earths and a detained American ahead of democracy."
+   "p": "Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe. Since September 2026 Washington has gone further: direct talks with Min Aung Hlaing's government, another delisting, and a strategy that puts scam centres, rare earths and a detained American ahead of democracy. The ICJ's 19 November ruling that Myanmar committed genocide reopened the accountability track: Britain expelled the defence attaché, sanctioned five officers and is preparing a jet fuel ban, while the regime said it would not fully comply."
   },
   {
    "h": "Humanitarian policy is now border policy",
-   "p": "Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs."
+   "p": "Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs. By late 2026 returns were running on three borders at once: over 12,000 deportations from Malaysia since January, some 15,000 people pushed back from India, and a growing identity-document standoff in Thailand."
   }
  ],
  "geo": {
@@ -1516,6 +1722,15 @@
      2.93
     ],
     "what": "Official visit; Anwar pledges to work toward full ASEAN reintegration"
+   },
+   {
+    "d": "2026-11",
+    "city": "Hanoi",
+    "ll": [
+     105.85,
+     21.03
+    ],
+    "what": "CLMV and ACMECS summits, a week after the ICJ genocide ruling"
    }
   ],
   "visitors": [

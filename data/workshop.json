@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-08",
+ "as_of": "2026-12-06",
  "playbooks": [
   {
    "actor": "China",
@@ -178,28 +178,22 @@
  ],
  "calendar": [
   {
-   "when": "Mid-Nov 2026",
-   "what": "ASEAN Summit in Manila under the Philippine chair",
-   "why": "First summit since Anwar's pledge on reintegration and Thailand's push to restore Myanmar's seat; watch who represents Myanmar.",
+   "when": "7 Dec 2026",
+   "what": "UN Security Council meeting on Myanmar",
+   "why": "Requested by the UK after the ICJ genocide ruling and the wave of airstrikes; tests whether China and Russia allow any follow-up.",
+   "tbc": false
+  },
+  {
+   "when": "Dec 2026",
+   "what": "UN General Assembly vote on the annual Myanmar resolution",
+   "why": "First text since the genocide judgment; language on compliance, returns and the election will signal how far states are willing to go.",
    "tbc": true
   },
   {
-   "when": "19 Nov 2026",
-   "what": "ICJ judgment in The Gambia v. Myanmar",
-   "why": "Final ruling on whether Myanmar committed genocide against the Rohingya; a binding judgment that states will be asked to act on.",
-   "tbc": false
-  },
-  {
-   "when": "Nov 2026",
-   "what": "UN General Assembly Third Committee resolution on Myanmar",
-   "why": "Annual text; language on the election and on Rohingya return conditions is negotiated in October.",
-   "tbc": false
-  },
-  {
-   "when": "Nov–Dec 2026",
-   "what": "UN Credentials Committee report",
-   "why": "Decides whether Kyaw Moe Tun keeps the seat for another year; needs a member-state coalition lined up beforehand.",
-   "tbc": false
+   "when": "From Dec 2026",
+   "what": "Compliance with the ICJ judgment",
+   "why": "The court ordered safe return, reparations and prosecutions; the regime says it will not fully comply, so enforcement falls to states and the Security Council.",
+   "tbc": true
   },
   {
    "when": "Dec 2026",

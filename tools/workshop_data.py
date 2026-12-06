@@ -48,10 +48,9 @@ PLAYBOOKS = [
 ]
 
 CALENDAR = [
- {"when":"Mid-Nov 2026","what":"ASEAN Summit in Manila under the Philippine chair","why":"First summit since Anwar's pledge on reintegration and Thailand's push to restore Myanmar's seat; watch who represents Myanmar.","tbc":True},
- {"when":"19 Nov 2026","what":"ICJ judgment in The Gambia v. Myanmar","why":"Final ruling on whether Myanmar committed genocide against the Rohingya; a binding judgment that states will be asked to act on.","tbc":False},
- {"when":"Nov 2026","what":"UN General Assembly Third Committee resolution on Myanmar","why":"Annual text; language on the election and on Rohingya return conditions is negotiated in October.","tbc":False},
- {"when":"Nov–Dec 2026","what":"UN Credentials Committee report","why":"Decides whether Kyaw Moe Tun keeps the seat for another year; needs a member-state coalition lined up beforehand.","tbc":False},
+ {"when":"7 Dec 2026","what":"UN Security Council meeting on Myanmar","why":"Requested by the UK after the ICJ genocide ruling and the wave of airstrikes; tests whether China and Russia allow any follow-up.","tbc":False},
+ {"when":"Dec 2026","what":"UN General Assembly vote on the annual Myanmar resolution","why":"First text since the genocide judgment; language on compliance, returns and the election will signal how far states are willing to go.","tbc":True},
+ {"when":"From Dec 2026","what":"Compliance with the ICJ judgment","why":"The court ordered safe return, reparations and prosecutions; the regime says it will not fully comply, so enforcement falls to states and the Security Council.","tbc":True},
  {"when":"Dec 2026","what":"Anniversary of the first election phase (28 Dec)","why":"Junta will market one year of the 'elected' government; a moment for coordinated non-recognition statements.","tbc":False},
  {"when":"Jan 2027","what":"ASEAN Foreign Ministers' Retreat; Singapore prepares its 2027 chair year","why":"Envoy mandate and Myanmar approach for the next year are set here.","tbc":True},
  {"when":"1 Feb 2027","what":"Sixth anniversary of the coup","why":"Traditional date for coordinated Western sanctions and statements; the last round without a fresh package would signal fatigue.","tbc":False},
@@ -168,7 +167,7 @@ FEDERALISM = {
  },
 }
 
-out = {"as_of":"2026-11-08","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
+out = {"as_of":"2026-12-06","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
        "note":"Forward-looking analysis for the Outlook tab: actor profiles, calendar, scenarios, federalism notes and glossary. The AGENDA and PROMPTS blocks in the source file are kept for reference and are not published. The playbooks are interpretations, not reporting; calendar items marked TBC have no confirmed date."}
 dst = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),"..","data","workshop.json")
 json.dump(out, open(dst,"w"), ensure_ascii=False, indent=1)
