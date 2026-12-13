@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-13",
  "events": [
   {
    "d": "2021-02-01",
@@ -1335,6 +1335,19 @@
    "s": "Myanmar Now"
   },
   {
+   "d": "2026-12",
+   "who": "INTL",
+   "cp": [
+    "United Nations",
+    "China",
+    "United Kingdom"
+   ],
+   "k": "multilateral",
+   "t": "UN Security Council meets on Myanmar after the genocide ruling; China backs the regime",
+   "n": "The UK requested the meeting after the ICJ judgment and a wave of airstrikes.",
+   "s": "Irrawaddy"
+  },
+  {
    "d": "2026-12-01",
    "who": "INTL",
    "cp": [
@@ -1378,6 +1391,128 @@
    "t": "China moves detained US scholar Min Zin to a criminal detention facility",
    "n": "Six months after his arrest in Yunnan, no charges have been disclosed, the State Department says.",
    "s": "DVB (Reuters); ISP-Myanmar"
+  },
+  {
+   "d": "2026-12-07",
+   "who": "INTL",
+   "cp": [
+    "Malaysia"
+   ],
+   "k": "aid",
+   "t": "Malaysia begins a second round of sea repatriations; over 14,000 returned this year",
+   "n": "1,450 people arrived in Yangon by sea on 12 December; Anwar defended ties with the regime as UNHCR and rights groups warned returns are unsafe.",
+   "s": "Frontier Myanmar; DVB"
+  },
+  {
+   "d": "2026-12-08",
+   "who": "INTL",
+   "cp": [
+    "United Nations"
+   ],
+   "k": "statement",
+   "t": "UN human rights chief urges Myanmar to break the 'cycle of impunity' after the genocide ruling",
+   "n": "",
+   "s": "Frontier Myanmar"
+  },
+  {
+   "d": "2026-12-08",
+   "who": "INTL",
+   "cp": [
+    "Thailand"
+   ],
+   "k": "legal",
+   "t": "Thailand detains a senior Arakan Army officer; groups warn against handing him to the regime",
+   "n": "Thailand's human rights commission warned of torture or enforced disappearance; the Thai prime minister denied reports of a prisoner swap.",
+   "s": "RFA; Myanmar Now; Frontier Myanmar"
+  },
+  {
+   "d": "2026-12-08",
+   "who": "SAC",
+   "cp": [
+    "Russia"
+   ],
+   "k": "arms",
+   "t": "Junta adds new Russian tanks to its armoured corps",
+   "n": "Russia remains the regime's main arms supplier.",
+   "s": "Myanmar Now"
+  },
+  {
+   "d": "2026-12-09",
+   "who": "INTL",
+   "cp": [
+    "Taiwan"
+   ],
+   "k": "arms",
+   "t": "Amnesty and Justice For Myanmar urge Taiwan to stop machine-tool exports that feed the military's arms factories",
+   "n": "The groups link Taiwanese CNC machine tools to weapons production.",
+   "s": "Amnesty International; Irrawaddy"
+  },
+  {
+   "d": "2026-12-10",
+   "who": "SAC",
+   "cp": [
+    "United Nations",
+    "Rohingya"
+   ],
+   "k": "statement",
+   "t": "Regime rejects a UN Human Rights Council push to enforce the genocide ruling as 'propaganda'",
+   "n": "The resolution addressed Rohingya rights and reparations; the regime demanded a Myanmar-led process.",
+   "s": "Irrawaddy"
+  },
+  {
+   "d": "2026-12-10",
+   "who": "NUG",
+   "cp": [
+    "India"
+   ],
+   "k": "statement",
+   "t": "NUG warns Indian separatist groups not to fight alongside the junta",
+   "n": "Follows clashes in which fighters allegedly from a Meitei militia were killed in military uniforms.",
+   "s": "Myanmar Now"
+  },
+  {
+   "d": "2026-12-11",
+   "who": "SAC",
+   "cp": [
+    "Thailand"
+   ],
+   "k": "statement",
+   "t": "Junta steps up seizures of 'illegal' imports from Thailand as relations sour",
+   "n": "Traders expect worse shortages and inflation.",
+   "s": "Irrawaddy"
+  },
+  {
+   "d": "2026-12-11",
+   "who": "INTL",
+   "cp": [
+    "Thailand"
+   ],
+   "k": "legal",
+   "t": "Thailand accused of 'transnational repression' over the detention of a Myanmar migrant leader",
+   "n": "",
+   "s": "DVB"
+  },
+  {
+   "d": "2026-12-11",
+   "who": "INTL",
+   "cp": [
+    "United Nations"
+   ],
+   "k": "statement",
+   "t": "UN reports opium poppy cultivation at a 21-year high",
+   "n": "UNODC puts cultivation up 9% to 58,100 hectares, driven by conflict, poverty and displacement.",
+   "s": "DVB; Irrawaddy; Myanmar Now"
+  },
+  {
+   "d": "2026-12-12",
+   "who": "INTL",
+   "cp": [
+    "China"
+   ],
+   "k": "legal",
+   "t": "478 Chinese scam workers arrested in Myawaddy are repatriated to China",
+   "n": "They were detained in the junta's 27 November raid; over 800 Thai nationals were moved to four prisons.",
+   "s": "Karen News"
   }
  ],
  "positions": [
@@ -1388,7 +1523,7 @@
    "sanc": false,
    "arms": true,
    "trend": "deepening, with friction",
-   "pos": "Stability and border interests first. Brokered the 2024–25 northern ceasefires, pressed MNDAA and TNLA to the table, hosted Min Aung Hlaing twice in 2025 and backed the election. Enforces its border by force when needed (Laiza, Sep 2026). Late 2026 brought friction: the junta closed a border crossing after rejecting Chinese terms for reopening the trade corridor."
+   "pos": "Stability and border interests first. Brokered the 2024–25 northern ceasefires, pressed MNDAA and TNLA to the table, hosted Min Aung Hlaing twice in 2025 and backed the election. Enforces its border by force when needed (Laiza, Sep 2026). Late 2026 brought friction: the junta closed a border crossing after rejecting Chinese terms for reopening the trade corridor. At the UN Security Council meeting after the genocide ruling it again shielded the regime."
   },
   {
    "c": "Russia",
@@ -1406,7 +1541,7 @@
    "sanc": false,
    "arms": false,
    "trend": "normalising",
-   "pos": "Border security, migrants and trade drive policy. Ran a parallel informal track from Dec 2022, opened the Mae Sot corridor (2024), hosted BIMSTEC with Min Aung Hlaing (2025). Quiet contacts with EROs and the NUG."
+   "pos": "Border security, migrants and trade drive policy. Ran a parallel informal track from Dec 2022, opened the Mae Sot corridor (2024), hosted BIMSTEC with Min Aung Hlaing (2025). Quiet contacts with EROs and the NUG. December 2026: detained a senior Arakan Army officer and a migrant leader, drawing warnings from rights groups, while the junta cracked down on imports from Thailand."
   },
   {
    "c": "India",
@@ -1442,7 +1577,7 @@
    "sanc": false,
    "arms": false,
    "trend": "normalising",
-   "pos": "As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks. In October 2026 Anwar hosted Min Aung Hlaing and pledged to work toward Myanmar's full ASEAN reintegration."
+   "pos": "As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks. In October 2026 Anwar hosted Min Aung Hlaing and pledged to work toward Myanmar's full ASEAN reintegration. By December 2026 more than 14,000 people had been returned, including by sea, and Anwar publicly defended his ties with the regime."
   },
   {
    "c": "Indonesia",
@@ -1586,7 +1721,7 @@
    "sanc": false,
    "arms": false,
    "trend": "accountability reopened",
-   "pos": "Kyaw Moe Tun keeps Myanmar's seat by annual deferral. Resolution 2669 (2022) was the high point; Special Envoy Bishop and Special Rapporteur Currie now focus on Rohingya return conditions and airstrikes. The ICJ ruled in November 2026 that Myanmar committed genocide; the Credentials Committee again left the seat with Kyaw Moe Tun."
+   "pos": "Kyaw Moe Tun keeps Myanmar's seat by annual deferral. Resolution 2669 (2022) was the high point; Special Envoy Bishop and Special Rapporteur Currie now focus on Rohingya return conditions and airstrikes. The ICJ ruled in November 2026 that Myanmar committed genocide; the Credentials Committee again left the seat with Kyaw Moe Tun. In December the UN rights chief urged an end to impunity and the Human Rights Council pressed for the ruling to be enforced; the regime called it propaganda."
   }
  ],
  "trends": [
@@ -1612,7 +1747,7 @@
   },
   {
    "h": "Humanitarian policy is now border policy",
-   "p": "Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs. By late 2026 returns were running on three borders at once: over 12,000 deportations from Malaysia since January, some 15,000 people pushed back from India, and a growing identity-document standoff in Thailand."
+   "p": "Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs. By late 2026 returns were running on three borders at once: over 12,000 deportations from Malaysia since January, some 15,000 people pushed back from India, and a growing identity-document standoff in Thailand. In December Malaysia began sea repatriations as its total passed 14,000, and Thailand detained a senior Arakan Army officer and a Myanmar migrant leader."
   }
  ],
  "geo": {

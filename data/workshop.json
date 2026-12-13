@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-13",
  "playbooks": [
   {
    "actor": "China",
@@ -177,12 +177,6 @@
   }
  ],
  "calendar": [
-  {
-   "when": "7 Dec 2026",
-   "what": "UN Security Council meeting on Myanmar",
-   "why": "Requested by the UK after the ICJ genocide ruling and the wave of airstrikes; tests whether China and Russia allow any follow-up.",
-   "tbc": false
-  },
   {
    "when": "Dec 2026",
    "what": "UN General Assembly vote on the annual Myanmar resolution",

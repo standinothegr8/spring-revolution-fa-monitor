@@ -48,7 +48,6 @@ PLAYBOOKS = [
 ]
 
 CALENDAR = [
- {"when":"7 Dec 2026","what":"UN Security Council meeting on Myanmar","why":"Requested by the UK after the ICJ genocide ruling and the wave of airstrikes; tests whether China and Russia allow any follow-up.","tbc":False},
  {"when":"Dec 2026","what":"UN General Assembly vote on the annual Myanmar resolution","why":"First text since the genocide judgment; language on compliance, returns and the election will signal how far states are willing to go.","tbc":True},
  {"when":"From Dec 2026","what":"Compliance with the ICJ judgment","why":"The court ordered safe return, reparations and prosecutions; the regime says it will not fully comply, so enforcement falls to states and the Security Council.","tbc":True},
  {"when":"Dec 2026","what":"Anniversary of the first election phase (28 Dec)","why":"Junta will market one year of the 'elected' government; a moment for coordinated non-recognition statements.","tbc":False},
@@ -167,7 +166,7 @@ FEDERALISM = {
  },
 }
 
-out = {"as_of":"2026-12-06","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
+out = {"as_of":"2026-12-13","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
        "note":"Forward-looking analysis for the Outlook tab: actor profiles, calendar, scenarios, federalism notes and glossary. The AGENDA and PROMPTS blocks in the source file are kept for reference and are not published. The playbooks are interpretations, not reporting; calendar items marked TBC have no confirmed date."}
 dst = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),"..","data","workshop.json")
 json.dump(out, open(dst,"w"), ensure_ascii=False, indent=1)

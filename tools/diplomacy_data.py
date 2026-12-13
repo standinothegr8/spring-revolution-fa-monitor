@@ -151,15 +151,29 @@ ev("2026-12-02","INTL",["United Nations"],"multilateral","UN Credentials Committ
 ev("2026-12-03","SAC",["India"],"statement","Junta seeks Indian mediation with Chin forces while stepping up bombing of Chin State","It reportedly offered federalism and autonomy if Chin groups remain in Myanmar; fighters are sceptical.","Myanmar Now")
 ev("2026-12-03","INTL",["China","United States"],"legal","China moves detained US scholar Min Zin to a criminal detention facility","Six months after his arrest in Yunnan, no charges have been disclosed, the State Department says.","DVB (Reuters); ISP-Myanmar")
 
+# ---------------------------------------------------------------- v1.3: December 2026
+ev("2026-12","INTL",["United Nations","China","United Kingdom"],"multilateral","UN Security Council meets on Myanmar after the genocide ruling; China backs the regime","The UK requested the meeting after the ICJ judgment and a wave of airstrikes.","Irrawaddy")
+ev("2026-12-07","INTL",["Malaysia"],"aid","Malaysia begins a second round of sea repatriations; over 14,000 returned this year","1,450 people arrived in Yangon by sea on 12 December; Anwar defended ties with the regime as UNHCR and rights groups warned returns are unsafe.","Frontier Myanmar; DVB")
+ev("2026-12-08","INTL",["United Nations"],"statement","UN human rights chief urges Myanmar to break the 'cycle of impunity' after the genocide ruling","","Frontier Myanmar")
+ev("2026-12-08","INTL",["Thailand"],"legal","Thailand detains a senior Arakan Army officer; groups warn against handing him to the regime","Thailand's human rights commission warned of torture or enforced disappearance; the Thai prime minister denied reports of a prisoner swap.","RFA; Myanmar Now; Frontier Myanmar")
+ev("2026-12-08","SAC",["Russia"],"arms","Junta adds new Russian tanks to its armoured corps","Russia remains the regime's main arms supplier.","Myanmar Now")
+ev("2026-12-09","INTL",["Taiwan"],"arms","Amnesty and Justice For Myanmar urge Taiwan to stop machine-tool exports that feed the military's arms factories","The groups link Taiwanese CNC machine tools to weapons production.","Amnesty International; Irrawaddy")
+ev("2026-12-10","SAC",["United Nations","Rohingya"],"statement","Regime rejects a UN Human Rights Council push to enforce the genocide ruling as 'propaganda'","The resolution addressed Rohingya rights and reparations; the regime demanded a Myanmar-led process.","Irrawaddy")
+ev("2026-12-10","NUG",["India"],"statement","NUG warns Indian separatist groups not to fight alongside the junta","Follows clashes in which fighters allegedly from a Meitei militia were killed in military uniforms.","Myanmar Now")
+ev("2026-12-11","SAC",["Thailand"],"statement","Junta steps up seizures of 'illegal' imports from Thailand as relations sour","Traders expect worse shortages and inflation.","Irrawaddy")
+ev("2026-12-11","INTL",["Thailand"],"legal","Thailand accused of 'transnational repression' over the detention of a Myanmar migrant leader","","DVB")
+ev("2026-12-11","INTL",["United Nations"],"statement","UN reports opium poppy cultivation at a 21-year high","UNODC puts cultivation up 9% to 58,100 hectares, driven by conflict, poverty and displacement.","DVB; Irrawaddy; Myanmar Now")
+ev("2026-12-12","INTL",["China"],"legal","478 Chinese scam workers arrested in Myawaddy are repatriated to China","They were detained in the junta's 27 November raid; over 800 Thai nationals were moved to four prisons.","Karen News")
+
 # ---------------------------------------------------------------- country positions (as of Sep 2026)
 # sac / nug: 0 none · 1 working-level or informal · 2 ministerial or official · 3 head of state/government
 P = [
  {"c":"China","sac":3,"nug":1,"sanc":False,"arms":True,"trend":"deepening, with friction",
-  "pos":"Stability and border interests first. Brokered the 2024–25 northern ceasefires, pressed MNDAA and TNLA to the table, hosted Min Aung Hlaing twice in 2025 and backed the election. Enforces its border by force when needed (Laiza, Sep 2026). Late 2026 brought friction: the junta closed a border crossing after rejecting Chinese terms for reopening the trade corridor."},
+  "pos":"Stability and border interests first. Brokered the 2024–25 northern ceasefires, pressed MNDAA and TNLA to the table, hosted Min Aung Hlaing twice in 2025 and backed the election. Enforces its border by force when needed (Laiza, Sep 2026). Late 2026 brought friction: the junta closed a border crossing after rejecting Chinese terms for reopening the trade corridor. At the UN Security Council meeting after the genocide ruling it again shielded the regime."},
  {"c":"Russia","sac":3,"nug":0,"sanc":False,"arms":True,"trend":"deepening",
   "pos":"Closest partner: arms, aviation, nuclear SMR deal (2025), Dawei port. Putin–Min Aung Hlaing meetings in 2022, 2025 (twice)."},
  {"c":"Thailand","sac":3,"nug":1,"sanc":False,"arms":False,"trend":"normalising",
-  "pos":"Border security, migrants and trade drive policy. Ran a parallel informal track from Dec 2022, opened the Mae Sot corridor (2024), hosted BIMSTEC with Min Aung Hlaing (2025). Quiet contacts with EROs and the NUG."},
+  "pos":"Border security, migrants and trade drive policy. Ran a parallel informal track from Dec 2022, opened the Mae Sot corridor (2024), hosted BIMSTEC with Min Aung Hlaing (2025). Quiet contacts with EROs and the NUG. December 2026: detained a senior Arakan Army officer and a migrant leader, drawing warnings from rights groups, while the junta cracked down on imports from Thailand."},
  {"c":"India","sac":3,"nug":1,"sanc":False,"arms":True,"trend":"normalising",
   "pos":"Act East, Kaladan project and Manipur–Chin border security. Modi met Min Aung Hlaing at BIMSTEC (2025); observers sent to the election. Working-level contact with the Arakan Army and Chin groups. Late 2026: mass pushbacks of refugees to Sagaing, while the junta sought Indian mediation with Chin forces."},
  {"c":"Bangladesh","sac":2,"nug":0,"sanc":False,"arms":False,"trend":"pragmatic",
@@ -167,7 +181,7 @@ P = [
  {"c":"ASEAN","sac":2,"nug":2,"sanc":False,"arms":False,"trend":"holding, under strain",
   "pos":"Five-Point Consensus plus leader-level exclusion since Oct 2021. Envoys meet the junta each year; Indonesia and Malaysia have also engaged the NUG. The 2026 'elected' government tests whether exclusion holds. November 2026: the Manila summit kept the bar on Myanmar's leader and foreign minister, with a gradual return tied to progress."},
  {"c":"Malaysia","sac":3,"nug":2,"sanc":False,"arms":False,"trend":"normalising",
-  "pos":"As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks. In October 2026 Anwar hosted Min Aung Hlaing and pledged to work toward Myanmar's full ASEAN reintegration."},
+  "pos":"As 2025 chair Anwar met both Min Aung Hlaing and the NUG. In 2026 began repatriating Myanmar nationals and sought Rohingya return talks. In October 2026 Anwar hosted Min Aung Hlaing and pledged to work toward Myanmar's full ASEAN reintegration. By December 2026 more than 14,000 people had been returned, including by sea, and Anwar publicly defended his ties with the regime."},
  {"c":"Indonesia","sac":1,"nug":2,"sanc":False,"arms":False,"trend":"steady",
   "pos":"Architect of inclusive 'quiet diplomacy' in 2023, engaging the NUG and EROs. Keeps the junta at arm's length."},
  {"c":"Cambodia","sac":3,"nug":0,"sanc":False,"arms":False,"trend":"steady",
@@ -189,7 +203,7 @@ P = [
  {"c":"Norway","sac":0,"nug":1,"sanc":False,"arms":False,"trend":"watch","pos":"Peace-process legacy donor; Telenor probe opened Sep 2026."},
  {"c":"Belarus","sac":3,"nug":0,"sanc":False,"arms":True,"trend":"steady","pos":"Sole vote against the 2021 UNGA resolution; arms and election observers."},
  {"c":"United Nations","sac":1,"nug":2,"sanc":False,"arms":False,"trend":"accountability reopened",
-  "pos":"Kyaw Moe Tun keeps Myanmar's seat by annual deferral. Resolution 2669 (2022) was the high point; Special Envoy Bishop and Special Rapporteur Currie now focus on Rohingya return conditions and airstrikes. The ICJ ruled in November 2026 that Myanmar committed genocide; the Credentials Committee again left the seat with Kyaw Moe Tun."},
+  "pos":"Kyaw Moe Tun keeps Myanmar's seat by annual deferral. Resolution 2669 (2022) was the high point; Special Envoy Bishop and Special Rapporteur Currie now focus on Rohingya return conditions and airstrikes. The ICJ ruled in November 2026 that Myanmar committed genocide; the Credentials Committee again left the seat with Kyaw Moe Tun. In December the UN rights chief urged an end to impunity and the Human Rights Council pressed for the ruling to be enforced; the regime called it propaganda."},
 ]
 
 TRENDS = [
@@ -198,7 +212,7 @@ TRENDS = [
  {"h":"The NUG won legislatures, not governments","p":"Parliamentary recognitions (French Senate, European Parliament, US BURMA Act), a dozen representative offices and a retained UN seat are real assets, but no state has recognised the NUG and only Indonesia and Malaysia have engaged it at leader or ministerial level. As the war became EAO-led (Arakan Army, KIA, TNLA), foreign capitals increasingly deal with armed groups directly, and the NUG only began serious China outreach in 2026."},
  {"h":"China has become the arbiter of the north","p":"Beijing's tools are visible in sequence: Kunming talks, the Haigeng ceasefire, detaining MNDAA's leader, closing border gates, forcing the Lashio handover, and now steering MNDAA into the junta's legislature (Sep 2026), while firing warning shots to keep the war away from its border at Laiza."},
  {"h":"Sanctions plateaued in 2024 and the US pulled back in 2025","p":"Coordinated US–UK–EU–Canada–Australia rounds targeted conglomerates, state banks, jet fuel and arms brokers through 2024. Since January 2025 the United States has cut aid and Burmese-language media, delisted some junta-linked businessmen and exchanged letters with Min Aung Hlaing over tariffs; the regime now openly asks Washington for relief. The EU and UK keep listing, and accountability advances slowly through the ICJ merits phase, the ICC warrant request, Argentina's warrants and Norway's Telenor probe. Since September 2026 Washington has gone further: direct talks with Min Aung Hlaing's government, another delisting, and a strategy that puts scam centres, rare earths and a detained American ahead of democracy. The ICJ's 19 November ruling that Myanmar committed genocide reopened the accountability track: Britain expelled the defence attaché, sanctioned five officers and is preparing a jet fuel ban, while the regime said it would not fully comply."},
- {"h":"Humanitarian policy is now border policy","p":"Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs. By late 2026 returns were running on three borders at once: over 12,000 deportations from Malaysia since January, some 15,000 people pushed back from India, and a growing identity-document standoff in Thailand."},
+ {"h":"Humanitarian policy is now border policy","p":"Conscription (2024) turned Thailand and Malaysia into the main pressure valves; both are shifting from tolerance to returns (Malaysia's 2026 programme). Bangladesh deals with the Arakan Army as the de facto authority on its frontier. Aid funding collapsed after the US freeze just as airstrike casualties reached post-coup highs. By late 2026 returns were running on three borders at once: over 12,000 deportations from Malaysia since January, some 15,000 people pushed back from India, and a growing identity-document standoff in Thailand. In December Malaysia began sea repatriations as its total passed 14,000, and Thailand detained a senior Arakan Army officer and a Myanmar migrant leader."},
 ]
 
 
@@ -278,7 +292,7 @@ GEO = {
  },
 }
 
-out = {"as_of":"2026-12-06","events":sorted(E,key=lambda e:e["d"]),"positions":P,"trends":TRENDS,"geo":GEO,
+out = {"as_of":"2026-12-13","events":sorted(E,key=lambda e:e["d"]),"positions":P,"trends":TRENDS,"geo":GEO,
        "note":"Curated from public reporting through September 2026. Dates given to the month where the day is not firmly established. Verify against the cited source before quoting."}
 dst = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),"..","data","diplomacy.json")
 json.dump(out, open(dst,"w"), ensure_ascii=False, indent=1)

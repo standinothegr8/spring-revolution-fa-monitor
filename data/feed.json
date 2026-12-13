@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:51:20Z",
+ "generated_at": "2026-12-13T21:00:37Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -7,11 +7,11 @@
   },
   {
    "id": "amnesty",
-   "items": 1
+   "items": 2
   },
   {
    "id": "asean",
-   "items": 0
+   "items": 1
   },
   {
    "id": "crisisgroup",
@@ -19,38 +19,382 @@
   },
   {
    "id": "dvb",
-   "items": 17
+   "items": 25
   },
   {
    "id": "frontier",
-   "items": 0
+   "items": 8
   },
   {
    "id": "irrawaddy",
-   "items": 18
+   "items": 28
   },
   {
    "id": "isp",
-   "items": 4
+   "items": 7
   },
   {
    "id": "karen",
-   "items": 13
-  },
-  {
-   "id": "myanmarnow",
    "items": 15
   },
   {
+   "id": "myanmarnow",
+   "items": 23
+  },
+  {
    "id": "rfa",
-   "items": 3
+   "items": 4
   },
   {
    "id": "shan",
-   "items": 2
+   "items": 3
   }
  ],
  "items": [
+  {
+   "id": "dca0d41a9c",
+   "title": "THE ILLUSION OF COMPLIANCE: How Myanmar's Junta is Playing Both Sides on the ICJ Ruling",
+   "link": "https://english.shannews.org/archives/30609",
+   "date": "2026-12-13T13:10:56Z",
+   "summary": "Analysis of the junta's response to the 19 November ICJ genocide ruling.",
+   "source": "shan"
+  },
+  {
+   "id": "4d10036f39",
+   "title": "As Myanmar ultranationalists mobilize, so do nationalists in Thailand",
+   "link": "https://english.dvb.no/as-myanmar-ultranationalists-mobilize-so-do-nationalists-in-thailand/",
+   "date": "2026-12-12T23:26:00Z",
+   "summary": "Opinion on Ma Ba Tha and Myanmar nationalist groups operating in Thailand.",
+   "source": "dvb"
+  },
+  {
+   "id": "7ea0fc2f0a",
+   "title": "Karen women group expands safe house network for violence survivors to 15",
+   "link": "https://karennews.org/2026/12/karen-women-group-expands-safe-house-network-for-violence-survivors-to-15/",
+   "date": "2026-12-12T09:57:51Z",
+   "summary": "The facilities offer emergency shelter to women and girls.",
+   "source": "karen"
+  },
+  {
+   "id": "4f87f1cfe5",
+   "title": "Human rights groups urge international community to cut ties with junta",
+   "link": "https://karennews.org/2026/12/human-rights-groups-urge-international-community-to-cut-ties-with-junta/",
+   "date": "2026-12-12T09:52:37Z",
+   "summary": "Human Rights Day appeals cite the ICJ genocide ruling.",
+   "source": "karen"
+  },
+  {
+   "id": "398ac91edf",
+   "title": "478 Chinese Scam Workers Arrested in Myawaddy Repatriated, Over 800 Thai Nationals Transferred to Four Prisons",
+   "link": "https://karennews.org/2026/12/478-chinese-scam-workers-arrested-in-myawaddy-repatriated-over-800-thai-nationals-transferred-to-four-prisons/",
+   "date": "2026-12-12T09:48:08Z",
+   "summary": "Follows the 27 November junta raid on scam compounds in Myawaddy's Ward 5.",
+   "source": "karen"
+  },
+  {
+   "id": "21a77c9716",
+   "title": "More than 2,000 attend funeral of former KNLA commander-in-chief Gen. Saw Johnny",
+   "link": "https://karennews.org/2026/12/more-than-2000-attend-funeral-of-former-knla-commander-in-chief-gen-saw-johnny/",
+   "date": "2026-12-12T09:44:20Z",
+   "summary": "Saw Johnny, 79, died on 2 December.",
+   "source": "karen"
+  },
+  {
+   "id": "cd444d86e2",
+   "title": "Malaysia hails China's 'fairer' trade as major Beijing-backed rail link opens",
+   "link": "https://english.dvb.no/malaysia-hails-chinas-fairer-trade-as-major-beijing-backed-rail-link-op/",
+   "date": "2026-12-12T09:13:39Z",
+   "summary": "Anwar praised China's trade approach at the opening of the East Coast Rail Link.",
+   "source": "dvb"
+  },
+  {
+   "id": "47cd7e8ee6",
+   "title": "Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation despite safety concerns",
+   "link": "https://english.dvb.no/1450-myanmar-nationals-arrive-from-malaysia-in-2nd-sea-based-repatriation-despite-safety-concerns/",
+   "date": "2026-12-12T08:50:29Z",
+   "summary": "1,450 people returned by sea arrived in Yangon; the UN refugee agency and rights groups warn conditions remain unsafe.",
+   "source": "dvb"
+  },
+  {
+   "id": "275500912f",
+   "title": "Myanmar kept its voice at the UN. Now Washington needs to hear from us",
+   "link": "https://english.dvb.no/myanmar-kept-its-voice-at-the-un-now-washington-needs-to-hear-from-us/",
+   "date": "2026-12-11T23:00:00Z",
+   "summary": "Guest column urging Myanmar Americans to ask Congress who the US envoy's 'all stakeholders' includes.",
+   "source": "dvb"
+  },
+  {
+   "id": "02ce7af0ff",
+   "title": "Thai prime minister survives confidence vote after opponents accuse him of abusing power",
+   "link": "https://english.dvb.no/thai-prime-minister-survives-confidence-vote-after-opponents-accuse-him-of-abusing-power/",
+   "date": "2026-12-11T21:03:00Z",
+   "summary": "The prime minister survived a no-confidence vote.",
+   "source": "dvb"
+  },
+  {
+   "id": "f54b8558fe",
+   "title": "Min Aung Hlaing Calls for Corruption-Free Myanmar as Graft Worsens Under His Rule",
+   "link": "https://www.irrawaddy.com/news/burma/min-aung-hlaing-calls-for-corruption-free-myanmar-as-graft-worsens-under-his-rule.html",
+   "date": "2026-12-11T11:53:23Z",
+   "summary": "Civil servants rejected the regime chief's anti-graft appeal, citing widespread bribery, low pay and rising living costs.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "f99f17f757",
+   "title": "Myanmar Regime Outpost Falls as Battle Rages Around Chinese Pipelines",
+   "link": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-outpost-falls-as-battle-rages-around-chinese-pipelines.html",
+   "date": "2026-12-11T11:02:13Z",
+   "summary": "Mandalay resistance units destroyed a guard post at an offtake station during heavy fighting in the energy corridor.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "fae6e268b3",
+   "title": "Scammers Penetrate Military Enclave, China and India Covet Kachin's Riches, and More",
+   "link": "https://www.irrawaddy.com/news/china-briefing/scammers-penetrate-military-enclave-china-and-india-covet-kachins-riches-and-more.html",
+   "date": "2026-12-11T10:26:02Z",
+   "summary": "Weekly China briefing: China backed the junta at the UN Security Council, and Taiwan faces scrutiny over machine tools used for weapons.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "d0ef83ec6b",
+   "title": "Myanmar junta arrests 26 people, including aid workers and displaced civilians, near Shwebo",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-arrests-26-people-including-aid-workers-and-displaced-civilians-near-shwebo/",
+   "date": "2026-12-11T10:24:46Z",
+   "summary": "A strike committee group drove through a military checkpoint north of the town and was arrested.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "db0276272d",
+   "title": "Myanmar Regime Intensifies Crackdown on 'Illegal' Imports from Thailand",
+   "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-intensifies-crackdown-on-illegal-imports-from-thailand.html",
+   "date": "2026-12-11T10:17:26Z",
+   "summary": "Traders say seizures and harassment at the border will worsen shortages and inflation as cross-border relations sour.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "271e698a63",
+   "title": "Myanmar Regime Grants Oil Licenses in War-Torn Anyar Belt",
+   "link": "https://www.irrawaddy.com/business/myanmar-regime-grants-oil-licenses-in-war-torn-anyar-belt.html",
+   "date": "2026-12-11T10:10:38Z",
+   "summary": "The junta granted 13 concessions for fields on the Mandalay-Magwe border, a conflict zone where drillers have struggled.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "376b8ec852",
+   "title": "Thailand accused of 'transnational repression' over detention of Myanmar migrant leader",
+   "link": "https://english.dvb.no/thailand-accused-of-transnational-repression-over-detention-of-myanmar-migrant-leader/",
+   "date": "2026-12-11T09:27:48Z",
+   "summary": "A legal helper for a detained activist says Thai authorities are working with the military against him.",
+   "source": "dvb"
+  },
+  {
+   "id": "653fcca05d",
+   "title": "ASEAN and Morocco Advance Cooperation at the 3rd ASEAN-Morocco Joint Sectoral Cooperation Committee Meeting",
+   "link": "https://asean.org/asean-and-morocco-advance-cooperation-at-the-3rd-asean-morocco-joint-sectoral-cooperation-committee-meeting/",
+   "date": "2026-12-11T08:40:21Z",
+   "summary": "A Morocco-supported agribusiness project covers Cambodia, Lao PDR, Myanmar and Viet Nam.",
+   "source": "asean"
+  },
+  {
+   "id": "acfec72d38",
+   "title": "Thailand detains AA official",
+   "link": "https://www.frontiermyanmar.net/en/thailand-detains-aa-official/",
+   "date": "2026-12-11T07:47:32Z",
+   "summary": "",
+   "source": "frontier"
+  },
+  {
+   "id": "429dca5500",
+   "title": "Malaysia states over 14,000 Myanmar migrants repatriated; PM defends ties with regime",
+   "link": "https://english.dvb.no/malaysia-states-over-14000-myanmar-migrants-repatriated-pm-defends-ties-with-regime/",
+   "date": "2026-12-11T06:26:34Z",
+   "summary": "Anwar defends relations with the junta, which enabled more than 14,000 repatriations.",
+   "source": "dvb"
+  },
+  {
+   "id": "608aadf681",
+   "title": "Myanmar junta plans by-elections but rejects calls for scrutiny of military votes",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-plans-by-elections-but-rejects-calls-for-scrutiny-of-military-votes/",
+   "date": "2026-12-11T06:05:18Z",
+   "summary": "The regime's elections chief says parties wanting to scrutinise advance votes should join troops on the front lines.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "1370f0c2c1",
+   "title": "Myanmar Opium Poppy Farms Expand to Two-Decade Record: UN",
+   "link": "https://www.irrawaddy.com/news/burma/myanmar-opium-poppy-farms-expand-to-two-decade-record-un.html",
+   "date": "2026-12-11T04:24:17Z",
+   "summary": "The UN attributes rising poppy cultivation to conflict, poverty and displacement.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "6a2416697f",
+   "title": "Myanmar opium poppy cultivation hits a 21-year high during civil war turmoil, according to UN",
+   "link": "https://english.dvb.no/myanmar-opium-poppy-cultivation-hits-a-21-year-high-during-civil-war-turmoil-according-to-un/",
+   "date": "2026-12-10T23:59:28Z",
+   "summary": "A UNODC report says cultivation rose 9% to 58,100 hectares, a 21-year high.",
+   "source": "dvb"
+  },
+  {
+   "id": "437ae792b4",
+   "title": "NUG warns Indian separatist groups against fighting alongside Myanmar junta",
+   "link": "https://myanmar-now.org/en/news/nug-warns-indian-separatist-groups-against-fighting-alongside-myanmar-junta/",
+   "date": "2026-12-10T11:16:40Z",
+   "summary": "The warning follows clashes in which fighters in military uniforms, allegedly from an Indian Meitei militia, were killed.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "2e67626935",
+   "title": "Myanmar Regime Rejects UN Push to Enforce Genocide Ruling as 'Propaganda'",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-regime-rejects-un-push-to-enforce-genocide-ruling-as-propaganda.html",
+   "date": "2026-12-10T10:12:03Z",
+   "summary": "The junta dismissed a Human Rights Council resolution on Rohingya rights and reparations, demanding a Myanmar-led process.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "35dbdc670b",
+   "title": "Myanmar junta airstrike kills two as Sagaing-Kachin border offensive intensifies",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-airstrike-kills-two-as-sagaing-kachin-border-offensive-intensifies/",
+   "date": "2026-12-10T10:12:00Z",
+   "summary": "More than a month of heavy fighting along the Shwegu-Myitkyina highway as the junta tries to cut this supply route.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "16ed1bd766",
+   "title": "Hunted by the Myanmar navy: The fishermen of war-torn Rakhine State",
+   "link": "https://myanmar-now.org/en/news/hunted-by-the-myanmar-navy-the-fishermen-of-war-torn-rakhine-state/",
+   "date": "2026-12-10T07:49:56Z",
+   "summary": "Feature on coastal fishermen in a state the military has largely lost to the Arakan Army.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "1e21548b10",
+   "title": "Myanmar junta torches houses and displaces 1,000 in Tanintharyi campaign",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-torches-houses-and-displaces-1000-in-tanintharyi-campaign/",
+   "date": "2026-12-09T11:16:40Z",
+   "summary": "Over 300 troops entered villages south of Launglon, displacing communities still recovering from September flooding.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "6f31be91d4",
+   "title": "Taiwan Urged to Halt Export of Weapon-Making Tools to Myanmar",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/taiwan-urged-to-halt-export-of-weapon-making-tools-to-myanmar.html",
+   "date": "2026-12-09T10:56:44Z",
+   "summary": "Amnesty International and Justice For Myanmar call for an end to trade that supports the military's war machine.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "9e86e4fd0f",
+   "title": "Thai PM denies reports of prisoner swap involving senior AA leader",
+   "link": "https://myanmar-now.org/en/news/thai-pm-denies-reports-of-prisoner-swap-involving-senior-aa-leader/",
+   "date": "2026-12-09T09:42:40Z",
+   "summary": "Thailand's human rights commission warns the detained officer could face torture or enforced disappearance if extradited.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "77930e90f9",
+   "title": "Yangon Garment Workers 'Forced to Sign Wage Freeze' at LC Waikiki Supplier",
+   "link": "https://www.irrawaddy.com/news/burma/yangon-garment-workers-forced-to-sign-wage-freeze-at-lc-waikiki-supplier.html",
+   "date": "2026-12-09T09:42:17Z",
+   "summary": "Workers at a Chinese-owned factory say no-raise pledges and illegal overtime rates leave them struggling.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "f3d0bc09df",
+   "title": "Arakan's Financial Isolation: The Limits of Territorial Autonomy",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/arakans-financial-isolation-the-limits-of-territorial-autonomy.html",
+   "date": "2026-12-09T09:32:00Z",
+   "summary": "Opinion: territorial control shapes who governs Arakan, while access to money increasingly decides whether people can survive.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "3cb3ff4227",
+   "title": "Myanmar junta makes territorial gains near Rakhine State capital",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-makes-territorial-gains-near-rakhine-state-capital/",
+   "date": "2026-12-09T07:22:36Z",
+   "summary": "The regime claims two villages on an island near Sittwe in its counteroffensive against the Arakan Army.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "d8303e8b8a",
+   "title": "Over 293 Civilians Killed in Massacres Within Eight Months in Myanmar",
+   "link": "https://ispmyanmar.com/2026mp039/",
+   "date": "2026-12-09T04:25:22Z",
+   "summary": "At least 15 massacre incidents since General Ye Win Oo became Commander-in-Chief.",
+   "source": "isp"
+  },
+  {
+   "id": "8eabbaa9b2",
+   "title": "World Bank cuts Myanmar growth outlook on Iran war, El Niño",
+   "link": "https://www.frontiermyanmar.net/en/world-bank-cuts-myanmar-growth-outlook-on-iran-war-el-nino/",
+   "date": "2026-12-09T02:15:16Z",
+   "summary": "",
+   "source": "frontier"
+  },
+  {
+   "id": "248351d1c7",
+   "title": "Taiwan: Restrict supply of weapon-making machine tools to Myanmar",
+   "link": "https://www.amnesty.org/en/latest/news/2026/12/taiwan-restrict-supply-of-weapon-making-machine-tools-to-myanmar/",
+   "date": "2026-12-09T02:00:00Z",
+   "summary": "Amnesty and Justice For Myanmar urge Taiwan to restrict exports of CNC machine tools used in Myanmar military arms production.",
+   "source": "amnesty"
+  },
+  {
+   "id": "e8b462b956",
+   "title": "Thailand urged to release detained Myanmar rebel leader",
+   "link": "https://www.rfa.org/english/myanmar/2026/12/08/thailand-myanmar-arakan-army-leader/",
+   "date": "2026-12-08T22:05:35Z",
+   "summary": "Civil society groups warn the Arakan Army commander could face torture if handed to the Myanmar military.",
+   "source": "rfa"
+  },
+  {
+   "id": "1803391b57",
+   "title": "Myanmar junta upgrades its armoured corps with new Russian tanks",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-upgrades-its-armoured-corps-with-new-russian-tanks/",
+   "date": "2026-12-08T11:21:19Z",
+   "summary": "Questions remain about how the new purchases will be used, since tanks have performed poorly in Myanmar's conflict.",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "e2fe029f0a",
+   "title": "A Massacre Every Five Days: Myanmar's Deadly November",
+   "link": "https://ispmyanmar.com/2026cst-03/",
+   "date": "2026-12-08T08:21:15Z",
+   "summary": "In November 2026, military offensives resulted in at least six massacre incidents.",
+   "source": "isp"
+  },
+  {
+   "id": "5bfab13204",
+   "title": "Myanmar Junta steps up airstrikes as fighting intensifies in southern Myawaddy",
+   "link": "https://karennews.org/2026/12/myanmar-junta-steps-up-airstrikes-as-fighting-intensifies-in-southern-myawaddy/",
+   "date": "2026-12-08T06:44:37Z",
+   "summary": "Reinforcements arrive as the resistance besieges junta troops at Wawlay.",
+   "source": "karen"
+  },
+  {
+   "id": "e6e2bcaced",
+   "title": "Myanmar must break 'cycle of impunity' after genocide ruling: UN rights chief",
+   "link": "https://www.frontiermyanmar.net/en/myanmar-must-break-cycle-of-impunity-after-genocide-ruling-un-rights-chief/",
+   "date": "2026-12-08T02:24:34Z",
+   "summary": "",
+   "source": "frontier"
+  },
+  {
+   "id": "b57c0d7b51",
+   "title": "Myanmar nationals adjust to life in Japan",
+   "link": "https://www.frontiermyanmar.net/en/myanmar-nationals-adjust-to-life-in-japan/",
+   "date": "2026-12-07T04:20:03Z",
+   "summary": "",
+   "source": "frontier"
+  },
+  {
+   "id": "401d10b4e7",
+   "title": "Malaysia starts second round of repatriations to Myanmar",
+   "link": "https://www.frontiermyanmar.net/en/malaysia-starts-second-round-of-repatriations-to-myanmar/",
+   "date": "2026-12-07T02:51:50Z",
+   "summary": "",
+   "source": "frontier"
+  },
   {
    "id": "028e82c338",
    "title": "THE DECEPTION OF LEGITIMACY: Why Recognition Cannot Save Myanmar's Democracy",
@@ -136,7 +480,7 @@
    "title": "Myanmar's war reaches the dinner table as onion prices surge sixfold",
    "link": "https://www.rfa.org/english/myanmar/2026/12/04/myanmar-onion-prices-top-20000/",
    "date": "2026-12-04T07:39:52Z",
-   "summary": "Onion prices have risen sixfold in a year as war disrupts farming, fuel and transport.",
+   "summary": "Rising onion costs add stress to household food budgets.",
    "source": "rfa"
   },
   {
@@ -168,7 +512,7 @@
    "title": "Statement on the Six Months of Wrongful Detention of Min Zin",
    "link": "https://ispmyanmar.com/statement-on-the-six-months-of-wrongful-detention-of-min-zin/",
    "date": "2026-12-04T03:07:09Z",
-   "summary": "Six months into Min Zin's detention in China he has reportedly been moved to criminal detention; ISP demands his unconditional release.",
+   "summary": "After six months of solitary confinement under RSDL, Min Zin was moved to criminal detention.",
    "source": "isp"
   },
   {
@@ -212,11 +556,27 @@
    "source": "irrawaddy"
   },
   {
+   "id": "2863dc03de",
+   "title": "Monks protest ICJ ruling",
+   "link": "https://www.frontiermyanmar.net/en/monks-protest-icj-ruling/",
+   "date": "2026-12-03T08:48:31Z",
+   "summary": "",
+   "source": "frontier"
+  },
+  {
+   "id": "1c52c11417",
+   "title": "Territorial Control by Resistance Forces and MAF Counteroffensives",
+   "link": "https://ispmyanmar.com/2026mp038/",
+   "date": "2026-12-03T07:40:00Z",
+   "summary": "Since April 2025 the military has launched counteroffensives to recapture lost territories.",
+   "source": "isp"
+  },
+  {
    "id": "d38fd69cc3",
    "title": "Offensive Push, Limited Gains: Reassessing MAF's Counteroffensive",
    "link": "https://ispmyanmar.com/2026st-05/",
    "date": "2026-12-03T07:30:20Z",
-   "summary": "The military's multi-front counteroffensives have recaptured little territory.",
+   "summary": "The military has expanded deployments and operational capacity, with limited gains.",
    "source": "isp"
   },
   {
@@ -260,12 +620,12 @@
    "source": "karen"
   },
   {
-   "id": "17282374bb",
+   "id": "6a064d2bea",
    "title": "UN 'appalled' by unabated Myanmar violence after genocide ruling",
-   "link": "https://myanmar-now.org/en/news/un-appalled-by-unabated-myanmar-violence-after-genocide-ruling/",
-   "date": "2026-12-01T05:26:45Z",
-   "summary": "The junta killed at least 60 people over a weekend in airstrikes on a school, a wedding, homes and a road rest-stop.",
-   "source": "myanmarnow"
+   "link": "https://www.frontiermyanmar.net/en/un-appalled-by-unabated-myanmar-violence-after-genocide-ruling/",
+   "date": "2026-12-01T02:45:00Z",
+   "summary": "",
+   "source": "frontier"
   },
   {
    "id": "68540a5317",
@@ -298,6 +658,14 @@
    "date": "2026-11-30T06:00:00Z",
    "summary": "At the CLMV and ACMECS summits in Hanoi the regime leader backed a regional dry-port corridor.",
    "source": "dvb"
+  },
+  {
+   "id": "4e28f82b78",
+   "title": "A Trump card in Myanmar? US' transactional engagement",
+   "link": "https://www.frontiermyanmar.net/en/a-trump-card-in-myanmar-us-transactional-engagement/",
+   "date": "2026-11-30T03:48:16Z",
+   "summary": "",
+   "source": "frontier"
   },
   {
    "id": "928b011814",
@@ -609,30 +977,6 @@
    "link": "https://karennews.org/2026/10/educated-youth-needed-for-kawthoolei-administration-knu-says/",
    "date": "2026-10-30T14:00:49Z",
    "summary": "KNU spokesperson highlighted human resource gaps in Kawthoolei's administration.",
-   "source": "karen"
-  },
-  {
-   "id": "6612c2ddd8",
-   "title": "Property Prices Surge in DKBA Territory as Businesses, Scam Hubs Relocate",
-   "link": "https://karennews.org/2026/10/property-prices-surge-in-dkba-territory-as-businesses-scam-hubs-relocate/",
-   "date": "2026-10-29T15:42:10Z",
-   "summary": "Sonseemyaing, south of Myawaddy, has seen a property boom as businesses and scam hubs move into DKBA territory.",
-   "source": "karen"
-  },
-  {
-   "id": "9701885a21",
-   "title": "Thai Border Villagers Protest Stray Artillery Shells Fired From Myanmar",
-   "link": "https://karennews.org/2026/10/thai-border-villagers-protest-stray-artillery-shells-fired-from-myanmar/",
-   "date": "2026-10-29T15:31:33Z",
-   "summary": "Demonstrators from four village wards presented five demands to Thai authorities after shells landed on Thai soil.",
-   "source": "karen"
-  },
-  {
-   "id": "7fff4b8adb",
-   "title": "Declining Humanitarian Aid Forces Student Dropouts in Thai-Myanmar Border Refugee Camps",
-   "link": "https://karennews.org/2026/10/declining-humanitarian-aid-forces-student-dropouts-in-thai-myanmar-border-refugee-camps/",
-   "date": "2026-10-25T15:05:12Z",
-   "summary": "Cuts by The Border Consortium have deepened household hardship in the camps and pushed students out of school.",
    "source": "karen"
   }
  ]
