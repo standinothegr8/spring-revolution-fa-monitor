@@ -15,6 +15,7 @@ English and Burmese; light and dark. By Stan · v1.0.
 - `data/i18n-my.json` — Burmese translations (from `tools/i18n_my.py`)
 - `data/world-110m.json`, `data/asia-50m.json` — basemaps (world-atlas, simplified)
 - `tools/sources.json` — source directory and feed URLs
+- `tools/fetch_feeds.py` — fetches every feed into `raw/` (standard library; used by the daily Action)
 - `tools/build_feed.py` — merges `raw/<source>.jsonl` pulls into `data/feed.json`
 - `tools/REFRESH.md` — refresh procedure
 
@@ -25,6 +26,11 @@ Static site; no build step. On Vercel, import the repository and deploy with the
 
 ## Refreshing the feed
 
+Automatic: `.github/workflows/refresh-feed.yml` runs daily (and on demand from the Actions tab). It runs
+`tools/fetch_feeds.py` and `tools/build_feed.py` and commits `data/feed.json` when it changes; Vercel redeploys on
+the push. A weekly Claude task drafts new log entries, profile updates and Burmese translations as a pull request.
+
+Manual: 
 From a machine with open internet, fetch each `feed` URL in `tools/sources.json`, write one JSON object per
 item to `raw/<id>.jsonl` (`{"title","link","date","summary"}`), then run
 `python3 tools/build_feed.py raw data/feed.json` and commit `data/feed.json`.

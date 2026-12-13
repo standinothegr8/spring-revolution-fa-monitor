@@ -10,7 +10,14 @@ The page (`index.html`) is static. It reads two files published beside it:
 Classification into themes and actors happens in the page's own JavaScript, so the
 feed file only needs raw items.
 
-## Procedure (run from a Claude session that can use WebFetch and the Artifact tool)
+## Automation (from v1.3)
+
+- Daily: GitHub Action `Refresh live wire` fetches the feeds with `tools/fetch_feeds.py`, rebuilds
+  `data/feed.json` and commits it. Sources that fail on a given day keep their earlier items.
+- Weekly: a scheduled Claude task refreshes the analysis (log entries, positions, trends, calendar, Burmese)
+  and opens a pull request for review. Merge it to publish.
+
+## Manual procedure (run from a Claude session that can use WebFetch and the Artifact tool)
 
 1. Read the artifact (`Artifact` action `read`, then `read` with `path: tools/sources.json`,
    `path: tools/build_feed.py`).
