@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:46:02Z",
+ "generated_at": "2026-12-15T16:50:22Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -7,7 +7,7 @@
   },
   {
    "id": "amnesty",
-   "items": 2
+   "items": 3
   },
   {
    "id": "asean",
@@ -15,11 +15,11 @@
   },
   {
    "id": "crisisgroup",
-   "items": 0
+   "items": 1
   },
   {
    "id": "dvb",
-   "items": 35
+   "items": 45
   },
   {
    "id": "frontier",
@@ -27,7 +27,7 @@
   },
   {
    "id": "irrawaddy",
-   "items": 30
+   "items": 38
   },
   {
    "id": "isp",
@@ -39,7 +39,7 @@
   },
   {
    "id": "myanmarnow",
-   "items": 23
+   "items": 26
   },
   {
    "id": "rfa",
@@ -51,6 +51,182 @@
   }
  ],
  "items": [
+  {
+   "id": "cf5ddb2879",
+   "title": "Min Aung Hlaing Urges AA to Abandon Armed Struggle as Airstrikes Continue",
+   "link": "https://www.irrawaddy.com/news/politics/min-aung-hlaing-urges-aa-to-abandon-armed-struggle-as-airstrikes-continue.html",
+   "date": "2026-12-15T11:42:15Z",
+   "summary": "The regime chief used his Rakhine State Day message to call for political dialogue even as his forces intensified their attacks on Arakan Army-controlled areas.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "3342e2ebd6",
+   "title": "The UNSC on Myanmar, and a Senior AA Leader in Thai Custody",
+   "link": "https://www.irrawaddy.com/video/the-unsc-on-myanmar-and-a-senior-aa-leader-in-thai-custody.html",
+   "date": "2026-12-15T11:11:29Z",
+   "summary": "This week our editors discuss the international impact of Myanmar’s military regime, at the UN Security Council and in Thailand, where one of its staunchest enemies has been arrested.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "bf616f903b",
+   "title": "Myanmar Regime Retakes Kanpetlet After Seven-Month Offensive",
+   "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-retakes-kanpetlet-after-seven-month-offensive.html",
+   "date": "2026-12-15T10:59:01Z",
+   "summary": "Chin resistance forces withdrew from the mountaintop town following the deployment of reinforcements by the regime, whose offensive remains stalled near Mindat.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "17c63d8698",
+   "title": "Meta Can No Longer Ignore Rohingya Reparations After the ICJ Genocide Ruling",
+   "link": "https://www.amnesty.org/en/latest/news/2026/12/meta-can-no-longer-ignore-rohingya-reparations-after-the-icj-genocide-ruling/",
+   "date": "2026-12-15T10:29:20Z",
+   "summary": "On Nov. 19, the International Court of Justice (ICJ) found that Myanmar authorities committed genocide against the Rohingya people in 2017. The ruling is a historic recognition of the atrocities commi",
+   "source": "amnesty"
+  },
+  {
+   "id": "ccae4f79fb",
+   "title": "Sexual servitude on Myanmar’s rare-earth frontier",
+   "link": "https://myanmar-now.org/en/news/sexual-servitude-on-myanmars-rare-earth-frontier/",
+   "date": "2026-12-15T10:26:58Z",
+   "summary": "Mine workers in a Pangwa rare earth mine reveal a prolific system of sexual abuse targeting women and girls, with coerced sexual relations reportedly becoming an unofficial condition of employment",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "ceddb62102",
+   "title": "Myanmar Tops Global Conflict Index Ahead of Gaza, Ukraine",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-tops-global-conflict-index-ahead-of-gaza-ukraine.html",
+   "date": "2026-12-15T09:55:49Z",
+   "summary": "Violence has escalated in Myanmar despite the military regime’s rebrand as a civilian government, making it the most war-torn country in the world in 2026.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "f502e9aca6",
+   "title": "Myanmar junta takes key resistance-held town in southern Chin State",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-takes-key-resistance-held-town-in-southern-chin-state/",
+   "date": "2026-12-15T09:52:16Z",
+   "summary": "Photos released by the regime show junta troops celebrating the recapture in front of the town’s major public hospital, several high schools, and an auditor’s office",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "72569e7549",
+   "title": "Danish embassy in Yangon holds farewell reception ahead of end-of-month closure",
+   "link": "https://english.dvb.no/danish-embassy-in-yangon-holds-farewell-reception-ahead-of-end-of-month-closure/",
+   "date": "2026-12-15T09:30:00Z",
+   "summary": "The Embassy of Denmark in Yangon announced on Friday that it had hosted a farewell reception ahead of its permanent closure at the end of the month, concluding 12 years of resident diplomatic operatio",
+   "source": "dvb"
+  },
+  {
+   "id": "d612933841",
+   "title": "Control over Kanpetlet contested between military and Chin resistance forces",
+   "link": "https://english.dvb.no/control-of-kanpetlet-contested-between-military-and-chin-resistance-forces/",
+   "date": "2026-12-15T08:57:13Z",
+   "summary": "Frontline sources in southern Chin State’s Kanpetlet Township told DVB on Tuesday that Myanmar’s military regained control of the town nearly seven months after launching a major counteroffensive. Loc",
+   "source": "dvb"
+  },
+  {
+   "id": "8697bde438",
+   "title": "Kachin Forces Beat Back Myanmar Regime Advance in Battle for Bhamo",
+   "link": "https://www.irrawaddy.com/news/war-against-the-junta/kachin-forces-beat-back-myanmar-regime-advance-in-battle-for-bhamo.html",
+   "date": "2026-12-15T07:54:42Z",
+   "summary": "The Kachin Independence Army has seized a handful of military outposts after the regime launched a fresh two-pronged offensive to secure the strategic port town on the Irrawaddy.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "c02b91190c",
+   "title": "DVB Peacock Film Festival 2026 [in photos]",
+   "link": "https://english.dvb.no/dvb-peacock-film-festival-2026-in-photos/",
+   "date": "2026-12-15T07:41:33Z",
+   "summary": "More than 150,000 viewers tuned in to watch 30 films across four categories at the DVB Peacock Film Festival 2026 from Dec. 11-13, culminating in an awards ceremony on the final day. Winners of the DV",
+   "source": "dvb"
+  },
+  {
+   "id": "7ac2993bfe",
+   "title": "Min Aung Hlaing urges armed groups to ‘abandon armed struggle’ on 52nd Rakhine State Day",
+   "link": "https://english.dvb.no/min-aung-hlaing-urges-armed-groups-to-abandon-armed-struggle-on-52nd-rakhine-state-day/",
+   "date": "2026-12-15T07:18:03Z",
+   "summary": "Regime leader Min Aung Hlaing marked the 52nd Rakhine State Day on Tuesday by releasing a message that stated parts of Arakan State had suffered socioeconomic “setbacks” due to armed conflict and “ter",
+   "source": "dvb"
+  },
+  {
+   "id": "3a61c7a82d",
+   "title": "CNG shortage disrupts Yangon Bus Service after gas pipeline fault reported",
+   "link": "https://english.dvb.no/cng-shortage-disrupts-yangon-bus-service-after-gas-pipeline-fault/",
+   "date": "2026-12-15T07:12:22Z",
+   "summary": "A shortage of compressed natural gas (CNG) has disrupted the Yangon Bus Service (YBS), forcing public buses to spend longer hours queuing for fuel and compounding strain on a commuter network already",
+   "source": "dvb"
+  },
+  {
+   "id": "b28c0334af",
+   "title": "UN Probe Detects Hate Speech Spike Since Myanmar Genocide Ruling",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/un-probe-detects-hate-speech-spike-since-myanmar-genocide-ruling.html",
+   "date": "2026-12-15T05:05:54Z",
+   "summary": "UN investigators urged social media companies to preserve posts inciting violence against the Rohingya as potential evidence of international crimes.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "c5f6347cb1",
+   "title": "Myanmar regime plans to engage resistance; Tokyo’s development aid linked to Naypyidaw",
+   "link": "https://english.dvb.no/myanmar-regime-prepares-new-plan-to-engage-resistance-tokyos-development-aid-linked-to-naypyidaw/",
+   "date": "2026-12-15T03:05:10Z",
+   "summary": "Myanmar regime prepares new plan to engage resistance Regime leader Min Aung Hlaing’s administration is drawing up a new peace plan that would open talks with resistance forces even as it keeps fighti",
+   "source": "dvb"
+  },
+  {
+   "id": "06b558a052",
+   "title": "Secretary-General António Guterres reflects on a decade leading the UN",
+   "link": "https://english.dvb.no/secretary-general-antonio-guterres-reflects-on-a-decade-leading-the-un/",
+   "date": "2026-12-15T02:12:51Z",
+   "summary": "As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the worl",
+   "source": "dvb"
+  },
+  {
+   "id": "092eedf24d",
+   "title": "IIMM warns of surge in online hate speech in Myanmar inciting violence against Rohingya",
+   "link": "https://english.dvb.no/iimm-warns-of-surge-in-online-hate-speech-in-myanmar-inciting-violence-against-rohingya/",
+   "date": "2026-12-15T02:07:37Z",
+   "summary": "The United Nations Independent Investigative Mechanism for Myanmar (IIMM) warned on Monday of a “worrisome increase” in social media posts containing hate speech and inciting violence against the Rohi",
+   "source": "dvb"
+  },
+  {
+   "id": "792740d478",
+   "title": "What could come next in the United Nations leadership crisis?",
+   "link": "https://english.dvb.no/what-could-come-next-in-the-united-nations-leadership-crisis/",
+   "date": "2026-12-14T23:24:00Z",
+   "summary": "Diplomats see this week’s G20 leaders summit as a last chance for major powers to break a months-long deadlock over a successor to Antonio Guterres as United Nations chief after ten rounds of inconclu",
+   "source": "dvb"
+  },
+  {
+   "id": "9fd911c20c",
+   "title": "I am a Rohingya doctor who had nothing to offer refugees in Bangladesh",
+   "link": "https://english.dvb.no/i-am-a-rohingya-doctor-who-had-nothing-to-offer-refugees-in-bangladesh/",
+   "date": "2026-12-14T23:11:12Z",
+   "summary": "Guest contributor Dr. Rafia Noor I trained to be a healthcare professional because I believed healing was something you could put in your hands and give to another person. Then I walked through the re",
+   "source": "dvb"
+  },
+  {
+   "id": "662a45aabd",
+   "title": "KNU designates Indigenous-managed conservation area in Southern Myanmar’s Tanintharyi Region",
+   "link": "https://karennews.org/2026/12/knu-designates-indigenous-managed-conservation-area-in-southern-myanmars-tanintharyi-region/",
+   "date": "2026-12-14T23:10:27Z",
+   "summary": "The territory contains some of Myanmar’s largest remaining intact forests. Under the KNU’s administrative framework, it falls within Myeik-Dawei District, the operational area of KNU Brigade 4. KNU CE",
+   "source": "karen"
+  },
+  {
+   "id": "7021dfe740",
+   "title": "War and economic hardship drive Myanmar youth into the online scam industry",
+   "link": "https://myanmar-now.org/en/news/war-and-economic-hardship-drive-myanmar-youth-into-the-online-scam-industry/",
+   "date": "2026-12-14T11:42:20Z",
+   "summary": "Young people deprived of employment opportunities and looking to escape conscription are turning to an illicit business for survival",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "ebbfe6ea36",
+   "title": "At Least 44 Foreign Firms Exit Myanmar Since Junta Rebrand in April",
+   "link": "https://www.irrawaddy.com/business/at-least-44-foreign-firms-exit-myanmar-since-junta-rebrand-in-april.html",
+   "date": "2026-12-14T10:31:32Z",
+   "summary": "Exodus of foreign ventures accelerates amid import curbs, power cuts and currency controls since coup leader Min Aung Hlaing installed himself as president.",
+   "source": "irrawaddy"
+  },
   {
    "id": "a7cf4663ff",
    "title": "US and China urged to secure Min Zin’s ‘immediate and unconditional’ release after 6 months in detention",
@@ -90,6 +266,14 @@
    "date": "2026-12-14T07:45:28Z",
    "summary": "At least 10 regime troops were either killed or injured in a drone attack carried out by the Kachin Independence Army (KIA) on a regime outpost in Sagaing Region’s Mawlu Township on Saturday. Mawlu, l",
    "source": "dvb"
+  },
+  {
+   "id": "cc047fff01",
+   "title": "The Wrong Kind of Technology Transfer: How Criminal Industries Take Root in Myanmar",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/the-wrong-kind-of-technology-transfer-how-criminal-industries-take-root-in-myanmar.html",
+   "date": "2026-12-14T07:43:57Z",
+   "summary": "While legitimate industrial know-how remains difficult to access, criminal expertise spreads across borders, taking root where institutions and economies are weak.",
+   "source": "irrawaddy"
   },
   {
    "id": "ff0fd3de1c",
@@ -266,6 +450,14 @@
    "date": "2026-12-11T21:03:00Z",
    "summary": "The prime minister survived a no-confidence vote.",
    "source": "dvb"
+  },
+  {
+   "id": "1b18f82234",
+   "title": "What Future for the Rohingya After the ICJ Genocide Ruling?",
+   "link": "https://www.crisisgroup.org/pod/asia-pacific/myanmar/what-future-rohingya-after-icj-genocide-ruling",
+   "date": "2026-12-11T15:41:35Z",
+   "summary": "What Future for the Rohingya After the ICJ Genocide Ruling? hschaub Fri, 12/11/2026 - 16:41 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States",
+   "source": "crisisgroup"
   },
   {
    "id": "f54b8558fe",
@@ -1145,14 +1337,6 @@
    "link": "https://karennews.org/2026/11/womens-league-of-burma-urges-international-support-for-locally-led-women-peace-and-security-initiatives/",
    "date": "2026-11-02T06:18:51Z",
    "summary": "Addressing delegates on October 26, the WLB called for direct international support to locally led initiatives.",
-   "source": "karen"
-  },
-  {
-   "id": "e74d3bd0e1",
-   "title": "Educated Youth Needed for Kawthoolei Administration, KNU Says",
-   "link": "https://karennews.org/2026/10/educated-youth-needed-for-kawthoolei-administration-knu-says/",
-   "date": "2026-10-30T14:00:49Z",
-   "summary": "KNU spokesperson highlighted human resource gaps in Kawthoolei's administration.",
    "source": "karen"
   }
  ]
