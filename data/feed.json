@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:50:22Z",
+ "generated_at": "2026-12-16T10:13:08Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 45
+   "items": 50
   },
   {
    "id": "frontier",
@@ -27,19 +27,19 @@
   },
   {
    "id": "irrawaddy",
-   "items": 38
+   "items": 39
   },
   {
    "id": "isp",
-   "items": 13
+   "items": 14
   },
   {
    "id": "karen",
-   "items": 16
+   "items": 17
   },
   {
    "id": "myanmarnow",
-   "items": 26
+   "items": 27
   },
   {
    "id": "rfa",
@@ -51,6 +51,78 @@
   }
  ],
  "items": [
+  {
+   "id": "b75b0b6fb6",
+   "title": "Anyar Trapped in War-Torn Combat Zone: Fragmented Governance with Factions, Militias, and Local Strongmen",
+   "link": "https://ispmyanmar.com/anyar-trapped-in-war-torn-combat-zone/",
+   "date": "2026-12-16T10:06:55Z",
+   "summary": "This paper examines the operational capacity and challenges facing the interim administration in Anyar (parts of Sagaing, Magway and Mandalay regions and Naypyitaw), as well as the financial and judic",
+   "source": "isp"
+  },
+  {
+   "id": "0804e87389",
+   "title": "Bangkok urges Naypyidaw to show leniency toward 827 Thais detained during Myawaddy raids",
+   "link": "https://english.dvb.no/bangkok-urges-naypyidaw-to-show-leniency-toward-827-thais-detained-during-myawaddy-raids/",
+   "date": "2026-12-16T08:28:39Z",
+   "summary": "Thailand’s Minister of Foreign Affairs Sihasak Puangketkaew told the media in Bangkok on Tuesday that he expected to discuss the cases of 827 Thai nationals detained in Myanmar for alleged involvement",
+   "source": "dvb"
+  },
+  {
+   "id": "8b68c20d54",
+   "title": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies",
+   "link": "https://english.dvb.no/from-asia-to-latin-america-small-merchants-are-riding-the-cashless-boom-across-emerging-economies/",
+   "date": "2026-12-16T08:08:57Z",
+   "summary": "Cashless payments are booming, especially in emerging economies where digital wallets and use of QR code payments are increasingly common and helping to bring more business from both tourists and loca",
+   "source": "dvb"
+  },
+  {
+   "id": "191fa1f99d",
+   "title": "US sanctions Laos-based internet provider supporting Myanmar scam compounds",
+   "link": "https://myanmar-now.org/en/news/us-sanctions-laos-based-internet-provider-supporting-myanmar-scam-compounds/",
+   "date": "2026-12-16T05:52:32Z",
+   "summary": "The company’s Chinese owner has also been charged as part of an operation to dismantle communications infrastructure used by scam compounds along the Thai-Myanmar border",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "b213d8a564",
+   "title": "Pro-regime Karen armed groups meet in Karen State in bid to broker KNU ceasefire with military",
+   "link": "https://english.dvb.no/pro-regime-karen-armed-groups-meet-in-karen-state-in-bid-to-broker-knu-ceasefire/",
+   "date": "2026-12-16T05:44:09Z",
+   "summary": "Pro-regime ethnic Karen armed groups held talks in Karen State’s Kawkareik Township on Dec. 10-11 to discuss how to broker a ceasefire between the Karen National Union (KNU) and the regime’s National",
+   "source": "dvb"
+  },
+  {
+   "id": "e010e262cb",
+   "title": "Thailand Bids Grand Farewell to Late Queen Mother Sirikit",
+   "link": "https://www.irrawaddy.com/news/asia/thailand-bids-grand-farewell-to-late-queen-mother-sirikit.html",
+   "date": "2026-12-16T05:03:45Z",
+   "summary": "Thousands of black-clad mourners lined the streets of Bangkok as King Vajiralongkorn led elaborate royal funeral rituals steeped in centuries of tradition.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "2128399355",
+   "title": "KNPC plans to mediate talks between KNU and junta",
+   "link": "https://karennews.org/2026/12/knpc-plans-to-mediate-talks-between-knu-and-junta/",
+   "date": "2026-12-16T03:46:50Z",
+   "summary": "Committee members discussed facilitating dialogue during the KNPC’s first executive committee meeting in Htawtkawkoe, Hpa-An Township—the headquarters of the Karen National Union/Karen National Libera",
+   "source": "karen"
+  },
+  {
+   "id": "55c1538eba",
+   "title": "Military claims control over Chin State’s Kanpetlet amid fighting between regime and resistance",
+   "link": "https://english.dvb.no/military-claims-control-over-chin-states-kanpetlet-amid-fighting-between-regime-and-resistance-forces/",
+   "date": "2026-12-16T02:26:00Z",
+   "summary": "Military claims control over Chin State’s Kanpetlet town The regime’s Ministry of Information reported on Tuesday that the military regained complete control of Chin State’s Kanpetlet Township after n",
+   "source": "dvb"
+  },
+  {
+   "id": "621151cebe",
+   "title": "Rainbow resilience: LGBT+ in Myanmar’s Spring Revolution",
+   "link": "https://english.dvb.no/rainbow-resilience-lgbt-in-myanmars-spring-revolution/",
+   "date": "2026-12-15T22:35:43Z",
+   "summary": "Guest contributor Waso “For me, self-care means helping others. Whenever I see people who are less fortunate than me, I feel the urge to help them.” Ko Kyaw is a 30-year-old gay man, currently living",
+   "source": "dvb"
+  },
   {
    "id": "cf5ddb2879",
    "title": "Min Aung Hlaing Urges AA to Abandon Armed Struggle as Airstrikes Continue",
