@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:17:01Z",
+ "generated_at": "2026-12-18T02:22:17Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 51
+   "items": 60
   },
   {
    "id": "frontier",
@@ -27,19 +27,19 @@
   },
   {
    "id": "irrawaddy",
-   "items": 42
+   "items": 47
   },
   {
    "id": "isp",
-   "items": 14
+   "items": 15
   },
   {
    "id": "karen",
-   "items": 17
+   "items": 18
   },
   {
    "id": "myanmarnow",
-   "items": 27
+   "items": 28
   },
   {
    "id": "rfa",
@@ -51,6 +51,150 @@
   }
  ],
  "items": [
+  {
+   "id": "06e7407e58",
+   "title": "ICJ genocide ruling ‘opens a doorway to justice,’ says Fortify Rights senior director",
+   "link": "https://english.dvb.no/icj-genocide-ruling-opens-a-doorway-to-justice-says-fortify-rights-senior-director/",
+   "date": "2026-12-18T00:14:49Z",
+   "summary": "Benedict Rogers, senior director at Fortify Rights, told DVB that the International Court of Justice’s (ICJ) landmark Nov. 19 ruling finding Myanmar responsible for genocide against the Rohingya is a",
+   "source": "dvb"
+  },
+  {
+   "id": "b7c2d49dd5",
+   "title": "Aung San Suu Kyi: The Realities of Power in Burma’s Authoritarian Legacy (review)",
+   "link": "https://english.dvb.no/aung-san-suu-kyi-the-realities-of-power-in-burmas-authoritarian-legacy-review/",
+   "date": "2026-12-17T23:25:00Z",
+   "summary": "Guest contributor Seán Donal Barry On my first visit to Myanmar in May 2015, I emerged onto a street in Mawlamyine to find people gathered along its sides and police clearing the road under the midday",
+   "source": "dvb"
+  },
+  {
+   "id": "c69d88c463",
+   "title": "Myanmar Junta steps up aerial surveillance in Karen State",
+   "link": "https://karennews.org/2026/12/myanmar-junta-steps-up-aerial-surveillance-in-karen-state/",
+   "date": "2026-12-17T15:02:53Z",
+   "summary": "The surveillance covers Nabu Sub-township in Hpa-An District, the Myawaddy-Kawkareik mountain road in Dooplaya District, and areas around Shwe Kokko in Myawaddy Township. Since December 2, Karen resis",
+   "source": "karen"
+  },
+  {
+   "id": "074bf3dc66",
+   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
+   "link": "https://english.dvb.no/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/",
+   "date": "2026-12-17T13:16:43Z",
+   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and perman",
+   "source": "dvb"
+  },
+  {
+   "id": "a5f31684ec",
+   "title": "Myanmar Regime Maps Out National Peace Conference Amid Ongoing Atrocities",
+   "link": "https://www.irrawaddy.com/news/politics/myanmar-regime-maps-out-national-peace-conference-amid-ongoing-atrocities.html",
+   "date": "2026-12-17T12:06:19Z",
+   "summary": "Regime’s pledge to bring remaining armed groups and political stakeholders to the table is dismissed by analysts as ‘empty talk.’",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "6712870c99",
+   "title": "Arakan Army Rejects Myanmar Regime Boss’ Demand to Lay Down Arms",
+   "link": "https://www.irrawaddy.com/news/burma/arakan-army-rejects-myanmar-regime-boss-demand-to-lay-down-arms.html",
+   "date": "2026-12-17T11:34:52Z",
+   "summary": "Ethnic group says there can be no talk of peace until the putschist regime stops killing civilians including children across their home state of Rakhine.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "bede000691",
+   "title": "Myanmar junta has yet to invite KIA, AA to planned February peace conference",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-has-yet-to-invite-kia-aa-to-planned-february-peace-conference/",
+   "date": "2026-12-17T10:09:12Z",
+   "summary": "Myanmar’s military junta has yet to invite two of its main battlefield opponents, the Kachin Independence Army (KIA) and the Arakan Army (AA), to a planned peace conference scheduled for early next ye",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "4aebd223e3",
+   "title": "Fly-by-Night Korean Entrepreneur Leaves 350 Myanmar Garment Workers in the Lurch",
+   "link": "https://www.irrawaddy.com/business/fly-by-night-korean-entrepreneur-leaves-350-myanmar-garment-workers-in-the-lurch.html",
+   "date": "2026-12-17T09:46:23Z",
+   "summary": "Kim Shin-yong was manufacturing garments for international brands Topvalu, Tigora, Terranova and Macron in Yangon before she shuttered her factory and fled.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "6cc242e2ea",
+   "title": "Living with dignity under threat of airstrikes: The crisis for disabled residents of Rakhine State",
+   "link": "https://english.dvb.no/living-with-dignity-under-threat-of-airstrikes-the-crisis-for-disabled-residents-of-rakhine-state/",
+   "date": "2026-12-17T09:06:18Z",
+   "summary": "Humanitarian aid workers in Arakan State told DVB that an unknown number of people with disabilities living in towns seized by the Arakan Army (AA) are in urgent need of assistive devices to alert the",
+   "source": "dvb"
+  },
+  {
+   "id": "ae9c36d4a9",
+   "title": "Mosaic Explained: Anti-Muslim violence in Myanmar",
+   "link": "https://english.dvb.no/mosaic-explained-anti-muslim-violence-in-myanmar/",
+   "date": "2026-12-17T08:00:10Z",
+   "summary": "In the latest episode of Mosaic Explained: From Ethnic Riots to the Machinery of State Violence, we give a brief history of anti-Muslim movements in Myanmar. The post Mosaic Explained: Anti-Muslim vio",
+   "source": "dvb"
+  },
+  {
+   "id": "33620c5129",
+   "title": "Myanmar’s New Peace Plan: More Doors, the Same Gatekeeper?",
+   "link": "https://www.irrawaddy.com/opinion/analysis/myanmars-new-peace-plan-more-doors-the-same-gatekeeper.html",
+   "date": "2026-12-17T07:46:47Z",
+   "summary": "The regime’s proposed peace framework offers multiple routes into negotiations but leaves fundamental questions about political representation and control unresolved.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "6a489338a4",
+   "title": "Insein Prison authorities accused of restricting healthcare and demanding bribes",
+   "link": "https://english.dvb.no/families-accuse-insein-prison-authorities-of-restricting-healthcare-and-demanding-bribes/",
+   "date": "2026-12-17T06:31:38Z",
+   "summary": "Families of political prisoners arrested for opposing Myanmar’s February 2021 military coup and held at Yangon’s Insein Prison have accused prison authorities of restricting access to medical care for",
+   "source": "dvb"
+  },
+  {
+   "id": "d9a1f0e1f2",
+   "title": "Vietnam hosts Myanmar weapons pavilion as Taiwan tools found in defense plants",
+   "link": "https://english.dvb.no/vietnam-hosts-myanmar-weapons-pavilion-as-taiwan-tools-found-in-defense-plants/",
+   "date": "2026-12-17T05:37:18Z",
+   "summary": "Advocacy groups have intensified scrutiny of the regional and international supply chains sustaining Myanmar’s military arms industry, condemning Vietnam for hosting a sanctioned regime weapons pavili",
+   "source": "dvb"
+  },
+  {
+   "id": "b283f57500",
+   "title": "EU Parliament Calls for More Myanmar Sanctions After Genocide Verdict",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/eu-parliament-calls-for-more-myanmar-sanctions-after-genocide-verdict.html",
+   "date": "2026-12-17T05:06:17Z",
+   "summary": "European lawmakers also demanded increased humanitarian funding for the Rohingya, urging that aid reach their communities directly.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "79e70bba2d",
+   "title": "Myanmar’s Growing Narco Economy’s Spillover Effect Destabilizing India’s Northeast",
+   "link": "https://ispmyanmar.com/myanmars-growing-narco-economys-spillover-effect-destabilizing-indias-northeast/",
+   "date": "2026-12-17T04:36:50Z",
+   "summary": "Raw and semi-processed opium finds its way into Myanmar's local and regional markets whilst a sizeable portion of the harvest is refined into heroin. Its negative impact will be felt in India's northe",
+   "source": "isp"
+  },
+  {
+   "id": "43db2ddd16",
+   "title": "Municipal workers demolish 100 homes along Yangon-Pyay railway",
+   "link": "https://english.dvb.no/municipal-workers-demolish-100-homes-along-yangon-pyay-railway/",
+   "date": "2026-12-17T04:05:10Z",
+   "summary": "More than 1,000 residents of Yangon’s Shwepyitha Township saw their homes demolished by municipal workers on Saturday following an order by regime authorities to clear settlements along the historic Y",
+   "source": "dvb"
+  },
+  {
+   "id": "561003e5f2",
+   "title": "Residents still afraid to return home after deadly airstrike in Bilin",
+   "link": "https://karennews.org/2026/12/residents-still-afraid-to-return-home-after-deadly-airstrike-in-bilin/",
+   "date": "2026-12-17T03:32:47Z",
+   "summary": "Under the KNU’s administrative system, Bilin Township falls within Doo Tha Htu (Thaton) District. Around noon on December 11, junta warplanes dropped two 300-pound bombs on workers’ barracks at a gold",
+   "source": "karen"
+  },
+  {
+   "id": "d5b1fda7aa",
+   "title": "Rakhine and Chin held after return from Malaysia; Thailand wants leniency for 827 Thais detained in Myanmar",
+   "link": "https://english.dvb.no/rakhine-and-chin-held-after-return-from-malaysia-thailand-wants-leniency-for-827-detained-in-myanmar/",
+   "date": "2026-12-17T02:51:36Z",
+   "summary": "Rakhine and Chin held by military after return from Malaysia The family members of ethnic Rakhine and Chin, who were among the 1,450 Burma nationals deported from Malaysia on Dec. 7, told DVB that the",
+   "source": "dvb"
+  },
   {
    "id": "0c49344832",
    "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
@@ -1434,14 +1578,6 @@
    "date": "2026-11-03T10:14:00Z",
    "summary": "As the summit between President Trump and China's Xi Jinping gets under way, the case of detained American scholar Min Zin should come first.",
    "source": "isp"
-  },
-  {
-   "id": "cc995e7f5b",
-   "title": "Women's League of Burma Urges International Support for Locally Led Women, Peace, and Security Initiatives",
-   "link": "https://karennews.org/2026/11/womens-league-of-burma-urges-international-support-for-locally-led-women-peace-and-security-initiatives/",
-   "date": "2026-11-02T06:18:51Z",
-   "summary": "Addressing delegates on October 26, the WLB called for direct international support to locally led initiatives.",
-   "source": "karen"
   }
  ]
 }
