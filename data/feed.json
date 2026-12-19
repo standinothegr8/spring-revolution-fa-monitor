@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:22:17Z",
+ "generated_at": "2026-12-19T02:14:10Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 60
+   "items": 66
   },
   {
    "id": "frontier",
@@ -27,11 +27,11 @@
   },
   {
    "id": "irrawaddy",
-   "items": 47
+   "items": 50
   },
   {
    "id": "isp",
-   "items": 15
+   "items": 14
   },
   {
    "id": "karen",
@@ -51,6 +51,94 @@
   }
  ],
  "items": [
+  {
+   "id": "7cd2cd8a40",
+   "title": "The freedom to move and the right to belong",
+   "link": "https://english.dvb.no/the-freedom-to-move-and-the-right-to-belong/",
+   "date": "2026-12-18T23:33:00Z",
+   "summary": "Guest contributors Assoc. Prof. Dr. Abd. Rahim Romle and Prof. Dr. Hijattulah Abdul Jabbar As Southeast Asian nations prepare a new ASEAN Enabling Masterplan for persons with disabilities, what might",
+   "source": "dvb"
+  },
+  {
+   "id": "490ea64b85",
+   "title": "UK Law Firms Accused of Helping Myanmar Cronies Silence Critics",
+   "link": "https://www.irrawaddy.com/news/burma/uk-law-firms-accused-of-helping-myanmar-cronies-silence-critics.html",
+   "date": "2026-12-18T13:45:30Z",
+   "summary": "Democracy for Sale reports that legal letters sent by London-based Schillings and Carter-Ruck bear hallmarks of SLAPP-style threats to deter scrutiny of regime-linked tycoons.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "69868e5f0f",
+   "title": "Behind military lines: A secret journey through Myanmar’s northern borderlands",
+   "link": "https://myanmar-now.org/en/news/behind-military-lines-a-secret-journey-through-myanmars-northern-borderlands/",
+   "date": "2026-12-18T10:22:26Z",
+   "summary": "A frequent visitor to Muse, on the Myanmar-China border, returns after three years of war that have reshaped the region",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "ad3823b4e5",
+   "title": "Beyond the ICJ Ruling: Arakan’s Test of Justice and Reconciliation",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/beyond-the-icj-ruling-arakans-test-of-justice-and-reconciliation.html",
+   "date": "2026-12-18T10:12:30Z",
+   "summary": "The ULA/AA’s growing territorial authority brings with it a responsibility to protect minority rights, ensure equal participation and foster reconciliation.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "4bb6826079",
+   "title": "All Show, No Goods: Chinese Consumer Expo Lets Myanmar Shoppers Down",
+   "link": "https://www.irrawaddy.com/business/all-show-no-goods-chinese-consumer-expo-lets-myanmar-shoppers-down.html",
+   "date": "2026-12-18T09:18:51Z",
+   "summary": "From cookware to electric cars, few of the goods on display in Naypyitaw were actually for sale, price tags were missing, or the waiting period was several months.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "800c88ecb4",
+   "title": "With time running out, UN fails to agree on new Secretary-General for 11th time",
+   "link": "https://english.dvb.no/with-time-running-out-un-fails-to-agree-on-new-secretary-general-for-11th-time/",
+   "date": "2026-12-18T08:21:12Z",
+   "summary": "With time running out, the United Nations Security Council failed for an 11th time Wednesday to agree on a candidate to succeed António Guterres, who concludes his 10-year stint as secretary-general a",
+   "source": "dvb"
+  },
+  {
+   "id": "aa1fdcb820",
+   "title": "Chinese trade expo goods arrive by sea as Myanmar military loses control of 80% of border gates",
+   "link": "https://english.dvb.no/chinese-trade-expo-goods-arrive-by-sea-as-myanmar-military-loses-control-of-80-of-border-gates/",
+   "date": "2026-12-18T07:54:11Z",
+   "summary": "A Myanmar-China trade expo aimed at boosting bilateral trade is being held in Naypyidaw from Dec. 16-20, as Myanmar’s military no longer directly controls most border gates along the country’s frontie",
+   "source": "dvb"
+  },
+  {
+   "id": "e5270331c8",
+   "title": "341 journalists imprisoned worldwide in 2026: press rights group",
+   "link": "https://myanmar-now.org/en/news/341-journalists-imprisoned-worldwide-in-2026-press-rights-group/",
+   "date": "2026-12-18T07:44:24Z",
+   "summary": "Myanmar was again counted among the world’s worst offenders, with 15 journalists behind bars, according to the Committee to Protect Journalists",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "3c2e6fcb46",
+   "title": "Myanmar remains one of world’s worst jailer of journalists despite releasing a dozen in amnesties",
+   "link": "https://english.dvb.no/myanmar-remains-one-of-worlds-worst-jailer-of-journalists-despite-releasing-a-dozen-in-amnesties-this-year/",
+   "date": "2026-12-18T03:20:59Z",
+   "summary": "Myanmar remains one of world’s worst jailer of journalists Burma’s military regime held 15 journalists in prison as of Dec. 1, ranking the country the eighth worst globally and second worst in Asia fo",
+   "source": "dvb"
+  },
+  {
+   "id": "c5920dc84e",
+   "title": "Chinese interests in Magway Region’s oil and gas industry",
+   "link": "https://english.dvb.no/chinese-interests-in-magway-regions-oil-and-gas-industry/",
+   "date": "2026-12-18T03:20:12Z",
+   "summary": "Chinese companies are widening their role in Magway Region’s oil industry, from crude production to a planned refinery project. Magway has 14 state-owned oil fields holding more than 650 million barre",
+   "source": "dvb"
+  },
+  {
+   "id": "3bd3c9eefd",
+   "title": "Myanmar ranks 8th-worst jailer of journalists worldwide with 15 behind bars: CPJ",
+   "link": "https://english.dvb.no/myanmar-ranks-8th-worst-jailer-of-journalists-worldwide-with-15-behind-bars-cpj/",
+   "date": "2026-12-18T03:18:51Z",
+   "summary": "Myanmar ranked as the world’s eighth-worst jailer of journalists and tied with Vietnam as Asia’s second-worst, with 15 journalists held behind bars as of Dec. 1, according to the annual prison census",
+   "source": "dvb"
+  },
   {
    "id": "06e7407e58",
    "title": "ICJ genocide ruling ‘opens a doorway to justice,’ says Fortify Rights senior director",
@@ -1554,30 +1642,6 @@
    "date": "2026-11-04T02:15:38Z",
    "summary": "Washington's framework includes peacemaking to increase regional influence and provide access to rare earths.",
    "source": "rfa"
-  },
-  {
-   "id": "4b0953b6cc",
-   "title": "US prioritises own interests over Myanmar's democracy in new strategy statement",
-   "link": "https://myanmar-now.org/en/news/us-prioritises-own-interests-over-myanmars-democracy-in-new-strategy-statement/",
-   "date": "2026-11-03T11:51:24Z",
-   "summary": "A new US document spells out what Washington wants from Myanmar while playing down the country's political aspirations.",
-   "source": "myanmarnow"
-  },
-  {
-   "id": "36fab1dcf3",
-   "title": "Myanmar military airstrikes on two schools kill seven, including children",
-   "link": "https://myanmar-now.org/en/news/myanmar-military-airstrikes-on-two-schools-kill-seven-including-children/",
-   "date": "2026-11-03T11:43:42Z",
-   "summary": "Strikes on two schools, which international law protects, have left people feeling there are no safe places left.",
-   "source": "myanmarnow"
-  },
-  {
-   "id": "73348a996c",
-   "title": "Min Zin's freedom must be first on the Trump-Xi summit agenda",
-   "link": "https://ispmyanmar.com/min-zins-freedom-must-be-first-on-the-trump-xi-summit-agenda/",
-   "date": "2026-11-03T10:14:00Z",
-   "summary": "As the summit between President Trump and China's Xi Jinping gets under way, the case of detained American scholar Min Zin should come first.",
-   "source": "isp"
   }
  ]
 }
