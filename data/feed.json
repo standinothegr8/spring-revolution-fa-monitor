@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:14:10Z",
+ "generated_at": "2026-12-20T01:56:59Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 66
+   "items": 67
   },
   {
    "id": "frontier",
@@ -27,7 +27,7 @@
   },
   {
    "id": "irrawaddy",
-   "items": 50
+   "items": 49
   },
   {
    "id": "isp",
@@ -35,15 +35,15 @@
   },
   {
    "id": "karen",
-   "items": 18
+   "items": 19
   },
   {
    "id": "myanmarnow",
-   "items": 28
+   "items": 27
   },
   {
    "id": "rfa",
-   "items": 7
+   "items": 6
   },
   {
    "id": "shan",
@@ -51,6 +51,38 @@
   }
  ],
  "items": [
+  {
+   "id": "fcff3410ef",
+   "title": "Children as young as 13 using drugs in Karen State, KHRG warns",
+   "link": "https://karennews.org/2026/12/children-as-young-as-13-using-drugs-in-karen-state-khrg-warns/",
+   "date": "2026-12-19T04:24:41Z",
+   "summary": "The district, as designated by the Karen National Union (KNU), covers Kawkareik, Kyainseikgyi and Myawaddy townships. Methamphetamine pills, commonly known as WY, are the most widely used and traded d",
+   "source": "karen"
+  },
+  {
+   "id": "8d11b45784",
+   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+   "link": "https://english.dvb.no/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says/",
+   "date": "2026-12-19T03:32:03Z",
+   "summary": "Members of the United Nations Security Council have failed to agree on a new U.N. secretary-general and ​have resolved to pick a caretaker to oversee the organisation, a senior diplomat said ‌on Frida",
+   "source": "dvb"
+  },
+  {
+   "id": "664c9850d3",
+   "title": "How Myanmar’s Generals Use Peace Talks to Divide and Rule",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/how-myanmars-generals-use-peace-talks-to-divide-and-rule.html",
+   "date": "2026-12-19T01:59:28Z",
+   "summary": "From business concessions to separate ceasefires, Myanmar’s generals have proved far better at dividing their opponents than at making peace.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "6e0146fd5a",
+   "title": "Regime Expo Exposes Beijing Friction, Conflict Tin Flows, and More",
+   "link": "https://www.irrawaddy.com/news/china-briefing/regime-expo-exposes-beijing-friction-conflict-tin-flows-and-more.html",
+   "date": "2026-12-19T01:29:33Z",
+   "summary": "Also this week, the U.S. stepped up efforts to degrade the tech infrastructure behind Chinese scam syndicates operating in Myanmar.",
+   "source": "irrawaddy"
+  },
   {
    "id": "7cd2cd8a40",
    "title": "The freedom to move and the right to belong",
@@ -1602,46 +1634,6 @@
    "date": "2026-11-05T05:01:39Z",
    "summary": "Bangkok wants Myanmar's participation restored in high-level ASEAN meetings despite border tensions and doubts about the junta's legitimacy.",
    "source": "irrawaddy"
-  },
-  {
-   "id": "c3b769550f",
-   "title": "Myanmar's NUG Warns US Against Prioritizing Its Interests Over Peace",
-   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmars-nug-warns-us-against-prioritizing-its-interests-over-peace.html",
-   "date": "2026-11-04T13:08:53Z",
-   "summary": "The civilian opposition says the new US strategy could push democracy and federalism aside for economic interests and closer junta ties.",
-   "source": "irrawaddy"
-  },
-  {
-   "id": "04e0afbecf",
-   "title": "Is Myanmar's Regime Preparing Another 'Summit Surprise'?",
-   "link": "https://www.irrawaddy.com/opinion/editorial/is-myanmars-regime-preparing-another-summit-surprise.html",
-   "date": "2026-11-04T09:52:09Z",
-   "summary": "Editorial ahead of an ASEAN leaders' meeting, recalling the junta's record of escalating attacks on civilians around regional summits.",
-   "source": "irrawaddy"
-  },
-  {
-   "id": "1cd8482a55",
-   "title": "Top UN court to rule Nov 19 on Myanmar/Rohingya genocide case",
-   "link": "https://myanmar-now.org/en/news/top-un-court-to-rule-nov-19-on-myanmar-rohingya-genocide-case/",
-   "date": "2026-11-04T05:53:15Z",
-   "summary": "After seven years of deliberation, the ICJ will issue its verdict on whether Myanmar committed genocide against the Rohingya.",
-   "source": "myanmarnow"
-  },
-  {
-   "id": "bae093b088",
-   "title": "Thailand's New Deals with Myanmar and Washington's Changing Priorities",
-   "link": "https://www.irrawaddy.com/opinion/guest-column/thailands-new-deals-with-myanmar-and-washingtons-changing-priorities.html",
-   "date": "2026-11-04T05:24:48Z",
-   "summary": "Thai cooperation with Myanmar and renewed US engagement could strengthen the junta's intelligence and its monitoring of opponents.",
-   "source": "irrawaddy"
-  },
-  {
-   "id": "31d9aa77da",
-   "title": "Myanmar opposition forces hopeful that U.S. strategy could bring about peace",
-   "link": "https://www.rfa.org/english/myanmar/2026/11/04/myanmar-washington-strategy-strategy-rare-earth-burma/",
-   "date": "2026-11-04T02:15:38Z",
-   "summary": "Washington's framework includes peacemaking to increase regional influence and provide access to rare earths.",
-   "source": "rfa"
   }
  ]
 }
