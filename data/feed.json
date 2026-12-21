@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:56:59Z",
+ "generated_at": "2026-12-21T02:09:02Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 67
+   "items": 62
   },
   {
    "id": "frontier",
@@ -27,7 +27,7 @@
   },
   {
    "id": "irrawaddy",
-   "items": 49
+   "items": 46
   },
   {
    "id": "isp",
@@ -39,7 +39,7 @@
   },
   {
    "id": "myanmarnow",
-   "items": 27
+   "items": 26
   },
   {
    "id": "rfa",
@@ -1562,78 +1562,6 @@
    "date": "2026-11-06T03:16:30Z",
    "summary": "Rohingya refugees in Malaysia face detention fears, limited access to mosques and loss of community ties.",
    "source": "dvb"
-  },
-  {
-   "id": "563b3436b4",
-   "title": "Belarus, Myanmar's financial crisis and the search for regime survival",
-   "link": "https://english.dvb.no/belarus-myanmars-financial-crisis-and-the-search-for-regime-survival/",
-   "date": "2026-11-05T22:51:57Z",
-   "summary": "Opinion piece on the junta's cooperation with Belarus, covering loans, energy plans and whether they strengthen the regime.",
-   "source": "dvb"
-  },
-  {
-   "id": "024b6a9a5e",
-   "title": "Unilever to sell Myanmar joint venture stake, deal expected to close in 2027",
-   "link": "https://english.dvb.no/unilever-to-sell-myanmar-joint-venture-stake-deal-expected-to-close-in-2027/",
-   "date": "2026-11-05T22:11:52Z",
-   "summary": "Unilever agreed to sell its stake in its Myanmar joint venture to an affiliate of its local partner, with completion expected in 2027.",
-   "source": "dvb"
-  },
-  {
-   "id": "5dc2db6ed7",
-   "title": "Japan denies seeking Myanmar's removal from FATF blacklist",
-   "link": "https://english.dvb.no/japan-denies-seeking-myanmars-removal-from-fatf-blacklist/",
-   "date": "2026-11-05T22:05:22Z",
-   "summary": "Japan's Finance Ministry rejected a Reuters report; Myanmar remains listed after the October FATF meeting.",
-   "source": "dvb"
-  },
-  {
-   "id": "ce3fe0ca42",
-   "title": "Myanmar migrants in Thailand petition NUG for ID; NLD calls on ASEAN not to undermine democracy",
-   "link": "https://english.dvb.no/myanmar-migrants-in-thailand-petition-nug-for-id-nld-calls-on-asean-not-to-undermine-democracy/",
-   "date": "2026-11-05T21:43:00Z",
-   "summary": "Migrants gathered over 1.2 million signatures asking the NUG for identity documents; the NLD urged ASEAN not to legitimize the military leadership.",
-   "source": "dvb"
-  },
-  {
-   "id": "730615757c",
-   "title": "China eases trade restrictions at select border gates in Kachin and Shan states",
-   "link": "https://myanmar-now.org/en/news/china-eases-trade-restrictions-at-select-border-gates-in-kachin-and-shan-states/",
-   "date": "2026-11-05T11:39:55Z",
-   "summary": "China relaxed limits at some border gates late last month, but not at the TNLA's sole gate or two key KIA gates.",
-   "source": "myanmarnow"
-  },
-  {
-   "id": "6ae3cbca20",
-   "title": "Hurry Up With Our Investment Projects, China tells Myanmar Regime",
-   "link": "https://www.irrawaddy.com/news/myanmar-china-watch/hurry-up-with-our-investment-projects-china-tells-myanmar-regime.html",
-   "date": "2026-11-05T09:24:52Z",
-   "summary": "Beijing is reportedly growing exasperated that the junta keeps asking for money and support without delivering on its promises.",
-   "source": "irrawaddy"
-  },
-  {
-   "id": "1025044dff",
-   "title": "Military recaptures Ngapyi Island village as fighting with Arakan Army continues",
-   "link": "https://english.dvb.no/military-recaptures-ngapyi-island-village-as-fighting-with-arakan-army-continues/",
-   "date": "2026-11-05T08:06:07Z",
-   "summary": "Regime forces reportedly retook a village on Ngapyi Island while fighting continues; the Arakan Army says the island remains under its control.",
-   "source": "dvb"
-  },
-  {
-   "id": "437a99a462",
-   "title": "Kyat Slump Disrupts Thai Border Trade as Import Costs Rise",
-   "link": "https://www.irrawaddy.com/business/kyat-slump-disrupts-thai-border-trade-as-import-costs-rise.html",
-   "date": "2026-11-05T06:30:38Z",
-   "summary": "The kyat's sharp fall against the baht and dollar has halted some border deals and raised fears of further inflation.",
-   "source": "irrawaddy"
-  },
-  {
-   "id": "132db72bff",
-   "title": "Thai Foreign Minister to Visit Myanmar Ahead of ASEAN Summit",
-   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/thai-foreign-minister-to-visit-myanmar-ahead-of-asean-summit.html",
-   "date": "2026-11-05T05:01:39Z",
-   "summary": "Bangkok wants Myanmar's participation restored in high-level ASEAN meetings despite border tensions and doubts about the junta's legitimacy.",
-   "source": "irrawaddy"
   }
  ]
 }
