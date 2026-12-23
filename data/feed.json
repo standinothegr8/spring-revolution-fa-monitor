@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:56:44Z",
+ "generated_at": "2026-12-23T03:21:03Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 67
+   "items": 69
   },
   {
    "id": "frontier",
@@ -27,7 +27,7 @@
   },
   {
    "id": "irrawaddy",
-   "items": 45
+   "items": 51
   },
   {
    "id": "isp",
@@ -35,7 +35,7 @@
   },
   {
    "id": "karen",
-   "items": 18
+   "items": 20
   },
   {
    "id": "myanmarnow",
@@ -47,13 +47,93 @@
   },
   {
    "id": "shan",
-   "items": 3
+   "items": 2
   }
  ],
  "items": [
   {
+   "id": "3be30f04a4",
+   "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+   "link": "https://english.dvb.no/catherine-pollard-a-career-behind-the-scenes-at-the-united-nations/",
+   "date": "2026-12-23T01:17:39Z",
+   "summary": "Catherine Pollard, a veteran U.N. official with decades of experience, has been recommended by the U.N. Security Council to serve as caretaker Secretary-General, a position that would make her the fir",
+   "source": "dvb"
+  },
+  {
+   "id": "dfdbc84804",
+   "title": "Junta launches offensive and steps up airstrikes along Karen–Mon State border",
+   "link": "https://karennews.org/2026/12/junta-launches-offensive-and-steps-up-airstrikes-along-karen-mon-state-border/",
+   "date": "2026-12-22T15:36:07Z",
+   "summary": "The junta’s objective is believed to be pushing along the Myaukkyarinn–Mudon–Kyaikmaraw and Kyainseikgyi–Kaletakhuntaing routes. Troops from Light Infantry Divisions 44 and 22 (LID 44 and 22), operati",
+   "source": "karen"
+  },
+  {
+   "id": "5097050356",
+   "title": "Min Aung Hlaing’s China Trade Fair",
+   "link": "https://www.irrawaddy.com/video/min-aung-hlaings-china-trade-fair.html",
+   "date": "2026-12-22T13:59:14Z",
+   "summary": "This week our editors discuss the consumer goods bonanza that never was, the disastrous China–Myanmar Investment and Trade Expo in Naypyitaw.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "d80b91476c",
+   "title": "Myanmar Regime Bombs Kill 24 as Coup Leader Preaches Christmas Peace",
+   "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html",
+   "date": "2026-12-22T12:19:52Z",
+   "summary": "Airstrikes take devastating toll on civilians across the country as Min Aung Hlaing makes peace talks plea over Christmas dinner in Yangon.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "d29b7d43f6",
+   "title": "A Karen Nation of the Heart",
+   "link": "https://www.irrawaddy.com/culture/books/a-karen-nation-of-the-heart.html",
+   "date": "2026-12-22T10:53:54Z",
+   "summary": "Saw Alwyn’s history of Kawthoolei shows that a nation state exists as much in the hearts of the people as in geographical boundaries, forged by centuries of suffering and aspiration.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "b4072c2723",
+   "title": "Myanmar Sentences 18 Thais to 27 Years in Prison Over Scams",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-sentences-18-thais-to-27-years-in-prison-over-scams.html",
+   "date": "2026-12-22T10:20:06Z",
+   "summary": "Thai police said the group was among 22 Thai nationals arrested in a November raid on a scam compound in the border town of Tachileik.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "ad1356a6e5",
+   "title": "Another Myanmar Garment Factory Shuts Amid H&M Exit",
+   "link": "https://www.irrawaddy.com/business/another-myanmar-garment-factory-shuts-amid-hm-exit.html",
+   "date": "2026-12-22T09:11:19Z",
+   "summary": "Nearly 500 workers face uncertain future as mounting allegations of post-coup labor violations accelerate the pullout of world’s second-largest fashion retailer.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "856ba028fb",
+   "title": "Myanmar Regime Battles ‘Friendly’ Ethnic Force in Southern Shan",
+   "link": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-battles-friendly-ethnic-force-in-southern-shan.html",
+   "date": "2026-12-22T07:19:33Z",
+   "summary": "Clashes erupt in Lawksawk only two days after the Restoration Council of Shan State/Shan State Army attended regime-orchestrated peace talks.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "abff8d28f6",
+   "title": "Thai authorities arrest suspect tied to island trafficking camps",
+   "link": "https://english.dvb.no/thai-authorities-arrest-suspect-tied-to-island-trafficking-camps/",
+   "date": "2026-12-22T06:02:42Z",
+   "summary": "Thai police have arrested a woman suspected of involvement in a human trafficking network that held at least 240 Bangladeshi and Rohingya migrants captive on ​islands off the coast of Thailand’s Krabi",
+   "source": "dvb"
+  },
+  {
+   "id": "3d60d93f93",
+   "title": "Telecom scams continue in Shwe Kokko despite crackdown",
+   "link": "https://karennews.org/2026/12/telecom-scams-continue-in-shwe-kokko-despite-crackdown/",
+   "date": "2026-12-22T04:21:23Z",
+   "summary": "After the junta demolished major scam compounds during its crackdown, many fraudsters relocated to residential wards, renting apartments and housing blocks to continue their operations, residents said",
+   "source": "karen"
+  },
+  {
    "id": "a128f8ecea",
-   "title": "UN Security Council recommends Catherine Pollard as Caretaker Secretary-General",
+   "title": "UN Security Council recommends Catherine Pollard as caretaker Secretary-General",
    "link": "https://english.dvb.no/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general/",
    "date": "2026-12-22T01:16:56Z",
    "summary": "The U.N. Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Gute",
@@ -117,7 +197,7 @@
   },
   {
    "id": "bdd4e3de0e",
-   "title": "Inside Myanmar’s legal network defending political prisoners [AUDIO]",
+   "title": "Inside Myanmar’s underground legal network defending political prisoners [AUDIO]",
    "link": "https://english.dvb.no/inside-myanmars-legal-network-defending-political-prisoners-audio/",
    "date": "2026-12-21T11:31:22Z",
    "summary": "Zar Li Aye, a lawyer from Myanmar’s Chin State, was presented with the International Bar Association’s (IBA) 2026 Award for Outstanding Contribution by a Legal Practitioner to Human Rights during the",
@@ -1570,14 +1650,6 @@
    "date": "2026-11-17T09:00:00Z",
    "summary": "Leaders in Manila kept the ban on Myanmar's leader and foreign minister, saying full representation could be restored gradually with sustained progress.",
    "source": "dvb"
-  },
-  {
-   "id": "f94188daa1",
-   "title": "RECONFIGURING SHAN STATE: A Sequenced Approach to Administrative Reform in a Federal Democratic Union",
-   "link": "https://english.shannews.org/archives/30424",
-   "date": "2026-11-07T16:19:24Z",
-   "summary": "An awareness-building report on armed competition over administrative status in Shan State and a sequenced path to federal reform.",
-   "source": "shan"
   }
  ]
 }
