@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T03:21:03Z",
+ "generated_at": "2026-12-24T03:17:59Z",
  "fetched": [
   {
    "id": "aljazeera",
-   "items": 0
+   "items": 1
   },
   {
    "id": "amnesty",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 69
+   "items": 72
   },
   {
    "id": "frontier",
@@ -27,7 +27,7 @@
   },
   {
    "id": "irrawaddy",
-   "items": 51
+   "items": 53
   },
   {
    "id": "isp",
@@ -39,7 +39,7 @@
   },
   {
    "id": "myanmarnow",
-   "items": 24
+   "items": 29
   },
   {
    "id": "rfa",
@@ -51,6 +51,70 @@
   }
  ],
  "items": [
+  {
+   "id": "282284d601",
+   "title": "UN General Assembly appoints Catherine Pollard as caretaker Secretary-General",
+   "link": "https://english.dvb.no/un-general-assembly-appoints-catherine-pollard-as-caretaker-secretary-general/",
+   "date": "2026-12-24T01:11:48Z",
+   "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on Jan. 1, 20",
+   "source": "dvb"
+  },
+  {
+   "id": "8f9bdf23f4",
+   "title": "ICJ genocide ruling and what comes next for Myanmar",
+   "link": "https://english.dvb.no/icj-genocide-ruling-and-what-comes-next-for-myanmar/",
+   "date": "2026-12-24T01:05:54Z",
+   "summary": "DVB English News speaks with Benedict Rogers, senior director at Fortify Rights, about the landmark Nov. 19 ruling by the International Court of Justice (ICJ) holding Myanmar responsible for genocide",
+   "source": "dvb"
+  },
+  {
+   "id": "e12989835c",
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
+   "date": "2026-12-23T23:37:15Z",
+   "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+   "source": "aljazeera"
+  },
+  {
+   "id": "745ca137cd",
+   "title": "Myanmar regime leader orders military to stop offensive for two days during Christmas",
+   "link": "https://english.dvb.no/myanmar-regime-leader-orders-military-to-stop-offensive-for-two-days-during-christmas/",
+   "date": "2026-12-23T23:05:28Z",
+   "summary": "Myanmar’s regime leader Min Aung Hlaing said on Wednesday that the country’s military will ​stop all offensive operations against resistance forces nationwide for two days starting on Dec. 24. The hal",
+   "source": "dvb"
+  },
+  {
+   "id": "8e1f979cde",
+   "title": "Regime-Aligned DKBA Chief Denies Role in Myanmar’s Scam Crisis",
+   "link": "https://www.irrawaddy.com/in-person/interview/regime-aligned-dkba-chief-denies-role-in-myanmars-scam-crisis.html",
+   "date": "2026-12-23T10:29:14Z",
+   "summary": "Speaking to The Irrawaddy, General Saw Shwe Wah hits back at Western sanctions imposed over cybercrime operations in Karen State, insisting his priority is peace.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "5557624315",
+   "title": "Myanmar military drone attack in Kachin’s jade capital kills four",
+   "link": "https://myanmar-now.org/en/news/myanmar-military-drone-attack-in-kachins-jade-capital-kills-four/",
+   "date": "2026-12-23T09:51:28Z",
+   "summary": "Four individuals were killed and a dozen injured after a junta drone exploded among a crowd searching for jade offcuts near a mining site in Hpakant Township",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "d334333453",
+   "title": "Extradited Chinese Scam Kingpin Arrives in U.S.",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/extradited-chinese-scam-kingpin-arrives-in-u-s.html",
+   "date": "2026-12-23T09:30:33Z",
+   "summary": "Washington says Su Yuanmiao, aka OK Brother, ran crypto scam centers in Myanmar’s Myawaddy under the protection of various ethnic militias.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "0b4412771d",
+   "title": "After losing their legs to landmines, two young women in Myanmar struggle to rebuild their lives",
+   "link": "https://myanmar-now.org/en/news/after-losing-their-legs-to-landmines-two-young-women-in-myanmar-struggle-to-rebuild-their-lives/",
+   "date": "2026-12-23T07:12:57Z",
+   "summary": "In war-torn Rakhine State, even routine tasks of gathering firewood and collecting vegetables can be fatal—a daily risk for those in Myanmar, which has recorded the world’s highest landmine toll for t",
+   "source": "myanmarnow"
+  },
   {
    "id": "3be30f04a4",
    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
@@ -84,6 +148,14 @@
    "source": "irrawaddy"
   },
   {
+   "id": "c778454716",
+   "title": "Thailand seeks China’s help after Myanmar junta ignores river pollution",
+   "link": "https://myanmar-now.org/en/news/thailand-seeks-chinas-help-after-myanmar-junta-ignores-river-pollution/",
+   "date": "2026-12-22T11:59:14Z",
+   "summary": "Thailand officials accompanied both junta and Chinese representatives to observe water collection and testing in Chiang Rai, before holding respective meetings with both sides",
+   "source": "myanmarnow"
+  },
+  {
    "id": "d29b7d43f6",
    "title": "A Karen Nation of the Heart",
    "link": "https://www.irrawaddy.com/culture/books/a-karen-nation-of-the-heart.html",
@@ -106,6 +178,22 @@
    "date": "2026-12-22T09:11:19Z",
    "summary": "Nearly 500 workers face uncertain future as mounting allegations of post-coup labor violations accelerate the pullout of world’s second-largest fashion retailer.",
    "source": "irrawaddy"
+  },
+  {
+   "id": "62085d78f7",
+   "title": "Four young siblings among 18 killed in Myanmar junta weekend airstrikes",
+   "link": "https://myanmar-now.org/en/news/four-young-siblings-among-18-killed-in-myanmar-junta-weekend-airstrikes/",
+   "date": "2026-12-22T07:43:04Z",
+   "summary": "The deadly attacks in Karenni and Rakhine states come as the junta intensifies its aerial bombing campaign despite promoting plans for a new peace process",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "c3f22f0fdd",
+   "title": "Myanmar junta intensifies Chin offensive in lead-up to Christmas, killing eight",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-intensifies-chin-offensive-in-lead-up-to-christmas-killing-eight/",
+   "date": "2026-12-22T07:35:20Z",
+   "summary": "The military’s recapture of Kanpetlet has intensified fighting in western Myanmar, threatening resistance strongholds and forcing civilians to flee as Christmas approaches",
+   "source": "myanmarnow"
   },
   {
    "id": "856ba028fb",
@@ -304,7 +392,7 @@
    "title": "Behind military lines: A secret journey through Myanmar’s northern borderlands",
    "link": "https://myanmar-now.org/en/news/behind-military-lines-a-secret-journey-through-myanmars-northern-borderlands/",
    "date": "2026-12-18T10:22:26Z",
-   "summary": "A frequent visitor to Muse, on the Myanmar-China border, returns after three years of war that have reshaped the region",
+   "summary": "Our reporter returns after three years of war that have reshaped the region",
    "source": "myanmarnow"
   },
   {
