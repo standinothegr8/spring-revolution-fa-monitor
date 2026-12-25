@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:17:59Z",
+ "generated_at": "2026-12-25T03:10:03Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 72
+   "items": 75
   },
   {
    "id": "frontier",
@@ -27,7 +27,7 @@
   },
   {
    "id": "irrawaddy",
-   "items": 53
+   "items": 57
   },
   {
    "id": "isp",
@@ -35,11 +35,11 @@
   },
   {
    "id": "karen",
-   "items": 20
+   "items": 21
   },
   {
    "id": "myanmarnow",
-   "items": 29
+   "items": 32
   },
   {
    "id": "rfa",
@@ -51,6 +51,94 @@
   }
  ],
  "items": [
+  {
+   "id": "d1e4f12d76",
+   "title": "Watched, Targeted, Silenced: Myanmar women under digital surveillance",
+   "link": "https://english.dvb.no/watched-targeted-silenced-myanmar-women-under-digital-surveillance/",
+   "date": "2026-12-25T01:18:36Z",
+   "summary": "Guest contributor Mya Before *Cherry goes out for a reporting trip, she thinks about what is on her phone. The journalist, who continues to work inside Myanmar, regularly clears messages, photographs",
+   "source": "dvb"
+  },
+  {
+   "id": "9cc0638dd2",
+   "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+   "link": "https://english.dvb.no/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
+   "date": "2026-12-25T00:25:41Z",
+   "summary": "Catherine Pollard won approval on Wednesday to lead the United Nations as caretaker secretary-general for two months, becoming the first woman in its 81-year history to take charge after a deeply divi",
+   "source": "dvb"
+  },
+  {
+   "id": "8c05fadd35",
+   "title": "How China exports its model of controlling online information in Myanmar, Cambodia and Vietnam",
+   "link": "https://english.dvb.no/how-china-exports-its-model-of-controlling-online-information-in-myanmar-cambodia-and-vietnam/",
+   "date": "2026-12-24T23:40:00Z",
+   "summary": "China is exporting its model of digital censorship and surveillance across Southeast Asia, deepening digital repression in Myanmar, Cambodia and Vietnam. Authorities in these countries are expanding t",
+   "source": "dvb"
+  },
+  {
+   "id": "612caeeffe",
+   "title": "Myanmar Regime Stops Short of Offering Statehood to Wa Ethnic Army",
+   "link": "https://www.irrawaddy.com/news/ethnic-issues/myanmar-regime-stops-short-of-offering-statehood-to-wa-ethnic-army.html",
+   "date": "2026-12-24T10:57:32Z",
+   "summary": "The central military regime instead proposes to make the United Wa State Army’s home region a “Union Territory” under the direct authority of the president.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "e1196f993c",
+   "title": "Min Aung Hlaing to Visit China Again for Mekong Summit",
+   "link": "https://www.irrawaddy.com/news/burma/min-aung-hlaing-to-visit-china-again-for-mekong-summit.html",
+   "date": "2026-12-24T10:44:33Z",
+   "summary": "The trip offers the regime chief another opportunity to bolster his international legitimacy despite his continued exclusion from ASEAN summits.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "ca271d9370",
+   "title": "Why Myanmar Won’t Comply With World Court’s Genocide Orders",
+   "link": "https://www.irrawaddy.com/opinion/analysis/why-myanmar-wont-comply-with-world-courts-genocide-orders.html",
+   "date": "2026-12-24T10:37:23Z",
+   "summary": "The putschist president who oversaw the 2017 Rohingya genocide has formed a panel to review the ICJ verdict — stacked with his own generals and allies.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "1459533fad",
+   "title": "Myanmar junta chief to visit China amid border trade disagreements",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-chief-to-visit-china-amid-border-trade-disagreements/",
+   "date": "2026-12-24T10:19:42Z",
+   "summary": "Min Aung Hlaing will make the trip as divisions persist between his regime and Beijing over the reopening of strategic trade routes through resistance-controlled territory",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "37c0320c46",
+   "title": "Myanmar junta announces Christmas truce amid escalating attacks on civilians",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-announces-christmas-truce-amid-escalating-attacks-on-civilians/",
+   "date": "2026-12-24T08:57:53Z",
+   "summary": "The regime’s announcement of a temporary ceasefire comes one day after an airstrike killed five women in a remote Karenni village, miles from the frontlines",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "7593da6cb1",
+   "title": "Alleged Myanmar scam boss extradited to US after Japan arrest",
+   "link": "https://myanmar-now.org/en/news/alleged-myanmar-scam-boss-extradited-to-us-after-japan-arrest/",
+   "date": "2026-12-24T05:52:22Z",
+   "summary": "US prosecutors have accused the Chinese national of leading a criminal syndicate running scam operations in both Myanmar and Cambodia",
+   "source": "myanmarnow"
+  },
+  {
+   "id": "c60c3dbf12",
+   "title": "DKBA Chief Vows to Crack Down on Telecom Scams Amid International Sanctions",
+   "link": "https://karennews.org/2026/12/dkba-chief-vows-to-crack-down-on-telecom-scams-amid-international-sanctions/",
+   "date": "2026-12-24T05:43:40Z",
+   "summary": "Saw Shwe Wah made the remarks on December 21 at a ceremony marking the DKBA’s 32nd anniversary at its headquarters in Sonseemyaing village, Myawaddy Township, Karen State. Addressing nearly 2,000 atte",
+   "source": "karen"
+  },
+  {
+   "id": "a63f0f69c6",
+   "title": "Myanmar Regime Leader Declares 36-Hour Christmas Ceasefire",
+   "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-leader-declares-36-hour-christmas-ceasefire.html",
+   "date": "2026-12-24T05:13:37Z",
+   "summary": "The regime chief said the military would suspend attacks to allow Christian communities to celebrate Christmas but reserved the right to self-defense.",
+   "source": "irrawaddy"
+  },
   {
    "id": "282284d601",
    "title": "UN General Assembly appoints Catherine Pollard as caretaker Secretary-General",
