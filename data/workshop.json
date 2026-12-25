@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-19",
  "playbooks": [
   {
    "actor": "China",
@@ -205,6 +205,12 @@
    "when": "1 Feb 2027",
    "what": "Sixth anniversary of the coup",
    "why": "Traditional date for coordinated Western sanctions and statements; the last round without a fresh package would signal fatigue.",
+   "tbc": false
+  },
+  {
+   "when": "12 Feb 2027",
+   "what": "Junta's national peace conference on the 80th Union Day",
+   "why": "The regime's new peace plan seeks talks while fighting continues; the KIA and AA have not been invited, and foreign attendance will show who lends it weight.",
    "tbc": false
   },
   {
