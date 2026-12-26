@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:10:03Z",
+ "generated_at": "2026-12-26T03:03:52Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -27,7 +27,7 @@
   },
   {
    "id": "irrawaddy",
-   "items": 57
+   "items": 61
   },
   {
    "id": "isp",
@@ -51,6 +51,38 @@
   }
  ],
  "items": [
+  {
+   "id": "c9fbcf834a",
+   "title": "Another Chinese Platform for Myanmar’s Dictator, Joining Beijing’s AI Initiative, and More",
+   "link": "https://www.irrawaddy.com/news/china-briefing/another-chinese-platform-for-myanmars-dictator-joining-beijings-ai-initiative-and-more.html",
+   "date": "2026-12-26T01:30:49Z",
+   "summary": "Also this week, there were signs of growing Chinese impatience about border trade, and Mekong countries marked the anniversary of anti-drug patrols in the Golden Triangle.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "c1eba8910e",
+   "title": "Regime Claims Recapture of Chin State’s Mindat After Seven-Month Grind",
+   "link": "https://www.irrawaddy.com/news/burma/regime-claims-recapture-of-chin-states-mindat-after-seven-month-grind.html",
+   "date": "2026-12-25T10:44:33Z",
+   "summary": "Strategic gateway to Arakan Army’s Paletwa stronghold reportedly falls after heavy airstrikes as southern Chin offensive inches forward.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "2726a7444b",
+   "title": "2026: A Year of Reckoning and Resilience for Myanmar",
+   "link": "https://www.irrawaddy.com/specials/2026-a-year-of-reckoning-and-resilience-for-myanmar.html",
+   "date": "2026-12-25T08:44:35Z",
+   "summary": "As the regime sought legitimacy abroad and resistance forces faced new challenges at home, Myanmar’s champions of justice and humanity earned global recognition.",
+   "source": "irrawaddy"
+  },
+  {
+   "id": "b61ae8f693",
+   "title": "Kyaw Han’s Detention and Arakan’s Struggle for Peaceful Coexistence",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/kyaw-hans-detention-and-arakans-struggle-for-peaceful-coexistence.html",
+   "date": "2026-12-25T06:33:04Z",
+   "summary": "Appeals for the detained ULA official’s release from diverse ethnic and religious communities highlight the importance of intercommunal reconciliation.",
+   "source": "irrawaddy"
+  },
   {
    "id": "d1e4f12d76",
    "title": "Watched, Targeted, Silenced: Myanmar women under digital surveillance",
