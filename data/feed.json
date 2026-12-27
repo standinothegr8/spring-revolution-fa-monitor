@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:03:52Z",
+ "generated_at": "2026-12-27T02:36:15Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 75
+   "items": 77
   },
   {
    "id": "frontier",
@@ -39,7 +39,7 @@
   },
   {
    "id": "myanmarnow",
-   "items": 32
+   "items": 33
   },
   {
    "id": "rfa",
@@ -51,6 +51,22 @@
   }
  ],
  "items": [
+  {
+   "id": "d5a5a201a2",
+   "title": "Myanmar regime leader to visit China ahead of planned peace conference",
+   "link": "https://english.dvb.no/myanmar-regime-leader-to-visit-china-ahead-of-planned-peace-conference/",
+   "date": "2026-12-26T06:09:46Z",
+   "summary": "Myanmar regime leader Min Aung Hlaing will visit China from Dec. 27-29 to attend the fifth Lancang-Mekong Cooperation (LMC) Leaders’ Meeting in the southern city of Guilin, Guangxi, underscoring close",
+   "source": "dvb"
+  },
+  {
+   "id": "839dd345c7",
+   "title": "Sheikh Hasina, Bangladesh’s ousted PM, plans to return home despite death sentence",
+   "link": "https://english.dvb.no/sheikh-hasina-bangladeshs-ousted-pm-plans-to-return-home-despite-death-sentence/",
+   "date": "2026-12-26T05:57:37Z",
+   "summary": "Sheikh Hasina, who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. ​She’s now planning to embark on another risky gamble: returni",
+   "source": "dvb"
+  },
   {
    "id": "c9fbcf834a",
    "title": "Another Chinese Platform for Myanmar’s Dictator, Joining Beijing’s AI Initiative, and More",
@@ -66,6 +82,14 @@
    "date": "2026-12-25T10:44:33Z",
    "summary": "Strategic gateway to Arakan Army’s Paletwa stronghold reportedly falls after heavy airstrikes as southern Chin offensive inches forward.",
    "source": "irrawaddy"
+  },
+  {
+   "id": "ce9ceb8337",
+   "title": "At least eight Myanmar military-owned businesses established since 2021",
+   "link": "https://myanmar-now.org/en/news/at-least-eight-myanmar-military-owned-businesses-established-since-2021/",
+   "date": "2026-12-25T10:10:46Z",
+   "summary": "Despite sanctions and boycotts, the military’s two largest conglomerates have entered into several new business ventures since the coup, ranging from gold mining operations to a new alcohol brand",
+   "source": "myanmarnow"
   },
   {
    "id": "2726a7444b",
