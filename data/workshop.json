@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-26",
  "playbooks": [
   {
    "actor": "China",
@@ -208,9 +208,9 @@
    "tbc": false
   },
   {
-   "when": "12 Feb 2027",
-   "what": "Junta's national peace conference on the 80th Union Day",
-   "why": "The regime's new peace plan seeks talks while fighting continues; the KIA and AA have not been invited, and foreign attendance will show who lends it weight.",
+   "when": "5–9 Feb 2027",
+   "what": "Junta's national peace conference before the 80th Union Day",
+   "why": "The regime's new peace plan seeks talks while fighting continues; the KIA and AA had not been invited as of mid-December, and foreign attendance will show who lends it weight.",
    "tbc": false
   },
   {

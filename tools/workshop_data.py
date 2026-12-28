@@ -53,7 +53,7 @@ CALENDAR = [
  {"when":"Dec 2026","what":"Anniversary of the first election phase (28 Dec)","why":"Junta will market one year of the 'elected' government; a moment for coordinated non-recognition statements.","tbc":False},
  {"when":"Jan 2027","what":"ASEAN Foreign Ministers' Retreat; Singapore prepares its 2027 chair year","why":"Envoy mandate and Myanmar approach for the next year are set here.","tbc":True},
  {"when":"1 Feb 2027","what":"Sixth anniversary of the coup","why":"Traditional date for coordinated Western sanctions and statements; the last round without a fresh package would signal fatigue.","tbc":False},
- {"when":"12 Feb 2027","what":"Junta's national peace conference on the 80th Union Day","why":"The regime's new peace plan seeks talks while fighting continues; the KIA and AA have not been invited, and foreign attendance will show who lends it weight.","tbc":False},
+ {"when":"5–9 Feb 2027","what":"Junta's national peace conference before the 80th Union Day","why":"The regime's new peace plan seeks talks while fighting continues; the KIA and AA had not been invited as of mid-December, and foreign attendance will show who lends it weight.","tbc":False},
  {"when":"Feb–Mar 2027","what":"UN Human Rights Council 60th session","why":"Special Rapporteur's report and the annual Myanmar resolution; IIMM briefing.","tbc":False},
  {"when":"4 Apr 2027","what":"Junta by-elections in 55 constituencies","why":"Extends the election to recently retaken towns; another test of whether neighbours treat the process as legitimate.","tbc":False},
  {"when":"By 30 Apr 2027","what":"EU renewal of Myanmar restrictive measures","why":"Annual decision; the moment to propose new listings (fuel, arms, post-election revenue).","tbc":False},
@@ -167,7 +167,7 @@ FEDERALISM = {
  },
 }
 
-out = {"as_of":"2026-12-19","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
+out = {"as_of":"2026-12-26","playbooks":PLAYBOOKS,"calendar":CALENDAR,"scenarios":SCENARIOS,"glossary":GLOSSARY,"canvas":CANVAS,"federalism":FEDERALISM,
        "note":"Forward-looking analysis for the Outlook tab: actor profiles, calendar, scenarios, federalism notes and glossary. The AGENDA and PROMPTS blocks in the source file are kept for reference and are not published. The playbooks are interpretations, not reporting; calendar items marked TBC have no confirmed date."}
 dst = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),"..","data","workshop.json")
 json.dump(out, open(dst,"w"), ensure_ascii=False, indent=1)
