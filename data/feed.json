@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:36:15Z",
+ "generated_at": "2026-12-28T02:52:42Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 77
+   "items": 80
   },
   {
    "id": "frontier",
@@ -51,6 +51,30 @@
   }
  ],
  "items": [
+  {
+   "id": "15f31c4c2d",
+   "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+   "link": "https://english.dvb.no/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it/",
+   "date": "2026-12-27T04:25:25Z",
+   "summary": "Bangladesh’s ousted and exiled former Prime ​Minister Sheikh Hasina said she would not be deterred by a death warrant ‌and would return home on Monday, while the government dismissed her plan as polit",
+   "source": "dvb"
+  },
+  {
+   "id": "7abcd3820b",
+   "title": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
+   "link": "https://english.dvb.no/thai-court-sentences-3-activists-to-2-years-each-for-defaming-the-monarchy/",
+   "date": "2026-12-27T04:07:14Z",
+   "summary": "A Thai criminal court on Thursday sentenced three pro-democracy activists to two years in prison each for violating the country’s strict lese-majeste law, which prohibits defaming the monarchy. The co",
+   "source": "dvb"
+  },
+  {
+   "id": "2a7e870cf3",
+   "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
+   "link": "https://english.dvb.no/thailand-acts-to-curb-toxic-runoff-from-rare-earth-mines-in-myanmar/",
+   "date": "2026-12-27T04:01:30Z",
+   "summary": "Reports of tap water laced with arsenic and other toxins, and the discovery of grossly mutated fish, have prompted Thailand to try to curb toxic runoff from mining in neighboring Myanmar and Laos. Run",
+   "source": "dvb"
+  },
   {
    "id": "d5a5a201a2",
    "title": "Myanmar regime leader to visit China ahead of planned peace conference",
