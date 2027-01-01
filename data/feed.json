@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:43:37Z",
+ "generated_at": "2027-01-01T03:49:27Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 88
+   "items": 91
   },
   {
    "id": "frontier",
@@ -31,7 +31,7 @@
   },
   {
    "id": "isp",
-   "items": 16
+   "items": 17
   },
   {
    "id": "karen",
@@ -51,6 +51,38 @@
   }
  ],
  "items": [
+  {
+   "id": "2209395fdb",
+   "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+   "link": "https://english.dvb.no/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers/",
+   "date": "2026-12-31T13:40:37Z",
+   "summary": "The United Nations rumbles into 2027 navigating unexplored waters, led by a caretaker secretary-general for the first time in 65 years because of the deadlock of major powers whose deepening divisions",
+   "source": "dvb"
+  },
+  {
+   "id": "212fee7c15",
+   "title": "Myanmar thanaka designated ‘intangible cultural heritage’",
+   "link": "https://english.dvb.no/unesco-designates-myanmar-thanaka-intangible-cultural-heritage/",
+   "date": "2026-12-31T10:06:34Z",
+   "summary": "Myanmar’s traditional thanaka culture was designated on the UNESCO Intangible Cultural Heritage of Humanity list in December 2026. From grinding stones (kyauk pyin) at home to daily sun protection and",
+   "source": "dvb"
+  },
+  {
+   "id": "004de455e5",
+   "title": "Nearly 90 people a week died or went missing from dangerous sea crossings in 2026, UNHCR states",
+   "link": "https://english.dvb.no/nearly-90-people-a-week-died-or-went-missing-from-dangerous-sea-crossings-in-2026-un-refugee-agency-says/",
+   "date": "2026-12-31T10:00:15Z",
+   "summary": "Nearly 90 people ​a week died or went missing during dangerous sea crossings in 2026, with a ‌particular rise along Mediterranean routes, data released by the U.N. High Commissioner for Refugees (UNHC",
+   "source": "dvb"
+  },
+  {
+   "id": "aba4b4cc50",
+   "title": "The Best of 2026: Our Audiences’ Top Picks",
+   "link": "https://ispmyanmar.com/the-best-of-2026-our-audiences-top-picks/",
+   "date": "2026-12-31T07:09:41Z",
+   "summary": "In 2026, ISP-Myanmar published a total of 670 research analysis and outputs. Among them, 168 were published in English. Explore our ten most-read English publications of the year. The post The Best of",
+   "source": "isp"
+  },
   {
    "id": "17e106e693",
    "title": "Myanmar’s Lost Decade and My Hopes for 2027",
