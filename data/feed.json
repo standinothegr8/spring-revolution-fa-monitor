@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:49:27Z",
+ "generated_at": "2027-01-02T03:31:26Z",
  "fetched": [
   {
    "id": "aljazeera",
@@ -19,7 +19,7 @@
   },
   {
    "id": "dvb",
-   "items": 91
+   "items": 90
   },
   {
    "id": "frontier",
@@ -2154,14 +2154,6 @@
    "date": "2026-11-18T18:39:27Z",
    "summary": "An activist who fled Myanmar’s 2017 military crackdown says a historic ruling must lead to real change for refugees",
    "source": "rfa"
-  },
-  {
-   "id": "ecb127b506",
-   "title": "ASEAN keeps Myanmar restrictions but opens path to political return",
-   "link": "https://english.dvb.no/asean-keeps-myanmar-restrictions-but-opens-path-to-political-return/",
-   "date": "2026-11-17T09:00:00Z",
-   "summary": "Leaders in Manila kept the ban on Myanmar's leader and foreign minister, saying full representation could be restored gradually with sustained progress.",
-   "source": "dvb"
   }
  ]
 }
